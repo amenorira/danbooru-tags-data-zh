@@ -1,12 +1,12 @@
 # danbooru-tags-data-zh
 
-Danbooru 标签的中文翻译数据库，收录截至 2026 年 8 月图片数量大于 50 的标签，译名以社区通用叫法为准。
+Danbooru 标签的中文翻译数据库，收录截至 2026 年 12 月的常用标签，译名以社区通用叫法为准。
 
 同一份数据同时发布在 [GitHub 仓库](https://github.com/amenorira/danbooru-tags-data-zh) 与 [HuggingFace 数据集](https://huggingface.co/datasets/ame-la/danbooru-tags-data-zh)，推送 GitHub 后由 Actions 自动同步。
 
 ## 覆盖范围
 
-- 收录 2026 年 8 月时图片数量大于 50 的标签
+- 收录 2026 年 8 月时图片数量大于 50 的标签，并于 2026 年 12 月补充热门标签（全分类 > 200、非画师 > 100、元标签 > 50）
 - 按分类收录：画师（artist）、作品/版权（copyright）、角色（character）、通用（general）、元标签（meta）
 - 另收录少量图数不足 50 的标签（含 Danbooru 已废弃者），这些是打标器（如 [pixai-tagger-v1.0](https://huggingface.co/pixai-labs/pixai-tagger-v1.0)）会输出、但尚未达到收录阈值的标签，用以保证打标结果全部可查
 - 另收录少量常用于打标的自定义补充标签（如 `three_quarter_view`），在 notes 中注明非 Danbooru 标签，count 填 0
@@ -15,11 +15,11 @@ Danbooru 标签的中文翻译数据库，收录截至 2026 年 8 月图片数�
 
 | 分类 | 标签数 |
 | --- | --- |
-| 画师 artist | 24881 |
-| 作品/版权 copyright | 8414 |
-| 角色 character | 35384 |
-| 通用 general | 30693 |
-| 元标签 meta | 580 |
+| 画师 artist | 24942 |
+| 作品/版权 copyright | 8506 |
+| 角色 character | 35713 |
+| 通用 general | 30974 |
+| 元标签 meta | 596 |
 
 ## 特点
 
@@ -43,7 +43,7 @@ tag, category, aliases, zh, count, notes
 | `category` | 标签分类：0 通用 / 1 画师 / 3 作品 / 4 角色 / 5 元标签 |
 | `aliases` | 该标签的常用别名，以 `\|` 分隔 |
 | `zh` | 简体中文译名；没有通用译名的（多见于画师）保留原名 |
-| `count` | 该标签的图片数量（2026 年 8 月）；自定义补充标签填 0，不代表实际图数 |
+| `count` | 该标签的图片数量（2026 年 8 月，新增条目为 2026 年 12 月）；自定义补充标签填 0，不代表实际图数 |
 | `notes` | 一句话说明该标签指什么；查不到可靠信息时留空 |
 
 画师类别的 `aliases` 在同一条记录内按 Unicode NFKC 和大小写折叠判重，保留一种原始写法，不改写署名本身；与该条 `tag` 完全相同的值不重复收录。检索时建议对 `tag`、`zh` 和各个别名采用相同的归一化规则。
