@@ -449,6 +449,7 @@ instrument_request,5,check_instrument,请求乐器,102,请求识别图中乐器�
 animatic,5,,动态分镜,100,动画制作中的简易动态分镜稿，用于预览节奏与演出
 book_cover_redraw,5,,书籍封面重绘,98,重绘书籍封面，多为恶搞
 emotelab_(medium),5,,EmoteLab,98,用EmoteLab制作的贴纸图
+heic-to-png_conversion,5,,HEIC转PNG,97,上传前由HEIC格式转换为PNG的图片
 bad_fandom_id,5,,错误Fandom ID,95,Fandom（原Wikia）来源链接已失效
 check_vehicle,5,,核对载具,95,载具已识别，但需要第二人复核确认
 constellation_request,5,,请求星座,95,请求识别图中星座、识别完后应移除的标签
@@ -473,6 +474,7 @@ bad_carrd_link,5,,错误Carrd链接,84,来源为Carrd图片直链，应填Carrd�
 check_weapon,5,,核对武器,84,武器已识别，但需要第二人复核确认
 alight_motion_(medium),5,,Alight Motion,83,用手机剪辑软件Alight Motion制作的补间动画
 bad_deviantart_link,5,,错误DeviantArt链接,83,来源为DeviantArt图片直链，缺少作品ID
+crepe_commission,5,crepe|Crepe约稿,Crepe约稿,82,通过韩国约稿平台Crepe（crepe.cm）委托创作的作品
 binding_discoloration,5,,装订变色,82,书页未贴合扫描仪造成的装订侧变色与模糊
 print_(medium),5,,版画,81,在木板、油毡板等材料上刻版、上墨，再转印到纸或布料等载体上的版画作品
 fake_translation,5,,假翻译,80,第三方伪造、通常为恶搞的错误译文图，站内禁止上传
@@ -480,6 +482,7 @@ airbrush_(medium),5,,喷枪,79,用喷枪喷绘上色的作品
 bad_lofter_link,5,,错误Lofter链接,79,来源为Lofter图片直链，而非帖子页面
 greek_commentary,5,,希腊文注释,79,画师注释为希腊文的图
 charcoal_(medium),5,,木炭,78,用木炭绘制的作品，黑白对比强烈
+coloring_page,5,塗り絵|ぬりえ|塗り絵どうぞ|涂色页,填色线稿,77,专为供他人上色而发布的完整线稿或单色画
 bad_e-hentai_link,5,,错误E-Hentai链接,77,来源为E-Hentai图片直链，而非画廊页面
 exif_thumbnail_surprise,5,,EXIF缩略图差异,77,内嵌EXIF缩略图与完整图内容不符的图
 magicaldraw_(medium),5,,MagicalDraw,77,用在线绘图工具MagicalDraw创作的作品
@@ -487,12 +490,14 @@ daz_studio_(medium),5,daz-studio|dazstudio,Daz Studio,75,用Daz Studio制作的3
 corrected_aspect_ratio,5,,修正画幅比,74,第三方把原本错误画幅比的原图改为正确画幅比的图
 expression_request,5,,请求表情,74,不知道表情对应标签时请求识别的标签
 reference_photo,5,,参考照片,74,画师创作时用作参考的照片
+trimmed,5,,已裁剪片段,73,被第三方剪去片头或片尾以缩短时长的视频
 anatomy_study,5,,人体习作,73,以人体或特定身体部位为对象的练习作品
 bad_google+_id,5,,错误Google+ ID,72,Google+ 2019年停服，原帖链接均已失效
 check_spoilers,5,,核对剧透,72,不确定剧透标签（spoilers）是否适用时使用
 rebelle_(medium),5,,Rebelle,72,用Rebelle绘制的作品，该软件可模拟传统绘画质感
 check_flower,5,,核对花卉,71,花种已识别，但需要第二人复核确认
 environment_study,5,,环境练习,71,以风景、街景等场景为对象的绘画练习
+felt_(medium),5,felt|羊毛フェルト,羊毛毡,70,用羊毛毡材料制作的手工作品
 bad_cghub_id,5,,错误CGHub ID,70,CGHub 2014年关站，原帖已不可见
 bad_cgsociety_id,5,,错误CGSociety ID,70,CGSociety原帖或原图已不可见
 bad_e-hentai_id,5,,错误E-Hentai ID,70,E-Hentai原帖或原图已不可见
@@ -515,24 +520,31 @@ corel_painter_(medium),5,,Corel Painter,63,用Corel Painter绘制或编辑的图
 unreal_engine_(medium),5,unreal_(medium),Unreal Engine,63,用Epic的虚幻引擎制作的图片或动画
 noise_reduction,5,,降噪,62,用waifu2x等工具降低JPEG伪影与噪点的图
 pattern_request,5,print_request,请求图案,62,请求他人识别图中花纹或图案的帖子
+heavy_adversarial_noise,5,,强对抗噪声,61,带有极强防AI训练对抗噪点（如Glaze、Nightshade）的图片
 wallpaper_forced,5,,强行壁纸化,61,被改到1920x1080等壁纸标准分辨率的图
 autodesk_sketchbook_(medium),5,,Autodesk Sketchbook,60,用Autodesk Sketchbook绘制的作品
 bad_youtube_id,5,,错误YouTube ID,60,YouTube来源链接已失效
 vector_art,5,,矢量图,60,由点线曲线等几何形状直接生成的矢量图形
 xnalara_(medium),5,,XNALara,60,用XNALara摆姿势的3D模型渲染作品
 wigglypaint_(medium),5,,WigglyPaint,59,用WigglyPaint在线工具绘制、带抖动质感的作品
+morse_code_commentary,5,,摩斯电码注释,58,画师注释使用摩斯电码书写，通常建议译出原文
 bad_xiaohongshu_id,5,,错误小红书ID,58,小红书上的原图已不可见
 reference_work_request,5,,请求参考作品,58,请求他人指出图中参考了哪部作品的帖子
 zalgo_commentary,5,,扭曲文字注释,58,注释含大量附加符号、呈现扭曲惊悚效果的帖子
 fruit_request,5,,请求水果,57,不知道水果对应标签时请求识别的标签
+ai-synthesized_speech,5,,AI合成语音,56,使用ElevenLabs、RVC、So-Vits-SVC等AI语音软件合成的人声，不含VOCALOID等采样声库
+check_animal,5,,核对动物,56,图中动物种类已识别，但需要第二人复核确认
 check_food,5,,核对食物,56,食物已识别，但需要第二人复核确认
 engraving_(medium),5,,雕版画,56,用雕版或蚀刻版画技法制作的作品
 low_bitrate,5,,低码率,56,视频或动画出现宏块、色带等压缩瑕疵的帖子
+polish_commentary,5,,波兰文注释,55,画师注释为波兰文的帖子
 bad_dlsite_link,5,,错误DLsite链接,55,来源为DLsite图片直链，而非商品页面
 custom_order_maid_3d_2,5,,COM3D2,55,用KISS的成人游戏《3D定制女仆2》（COM3D2）制作或截取的CG
 drawcrowd_sample,5,,Drawcrowd缩略图,54,从Drawcrowd抓取的缩略图样本，并非原图
 firealpaca_(medium),5,,FireAlpaca,54,用FireAlpaca制作或编辑的图
+malay_commentary,5,,马来文注释,53,画师注释为马来文的帖子
 fantia_commission,5,,Fantia约稿,53,通过Fantia平台委托画师创作的约稿作品
+check_annotation,5,,核对批注,52,帖子已添加站内批注，但需要第二人复核确认
 postcard_(medium),5,,明信片,52,做成明信片样式的图片
 scan_dust,5,scanning_dust,扫图灰尘,52,扫描仪玻璃未清洁导致画面出现灰尘的瑕疵
 bad_nijie_link,5,,错误Nijie链接,51,来源为Nijie图片直链，而非作品页面
