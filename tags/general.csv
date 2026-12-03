@@ -7349,7 +7349,7 @@ bo_staff,0,,长棍,1883,武术用的长棍兵器
 butterfly-shaped_pupils,0,,蝴蝶形瞳孔,1883,呈蝴蝶形状的瞳孔
 hat_tassel,0,tassel_hat_ornament|帽穗,帽子流苏,1883,挂在帽子上的流苏
 ear_chain,0,,耳链,1882,连接耳朵两处穿孔的细链
-platonic_affection,0,非恋爱亲昵|affectionate,亲情关爱,1881,家人、动物或非恋爱关系角色之间表达的非浪漫、非性爱亲密情感
+platonic_affection,0,亲情关爱|affectionate,非恋爱亲昵,1881,家人、动物或非恋爱关系角色之间表达的非浪漫、非性爱亲密情感
 a_certain_high_school_uniform,0,,某高中校服,1880,魔法禁书目录上条当麻所在高中的校服
 jacket_pull,0,,夹克拉,1878,把夹克领口往下拉，通常为露出胸部
 alternate_species,0,alternate_race|种族変更|种族改变,替代物种,1877,原为人形的角色变成其他人形种族；人类化、兽化、机械化等使用对应标签
@@ -12657,7 +12657,7 @@ paint_roller,0,,滚筒刷,548,用滚筒蘸涂料刷墙的工具
 projectile_cumdrip,0,,飞溅精液,548,从肛门或阴道口射出的空中精液流
 standing_on_object,0,,站在物体上,548,站在箱子等无生命物体上
 tropical,0,,热带,548,以热带海滩、集市或丛林等为主题
-penguin_hat_(mawaru_penguindrum),0,回转企鹅罐企鹅帽,企鹅帽（回转企鹅罐）,548,《回转企鹅罐》中水银灯之晶等角色佩戴的带宝石与流苏的企鹅造型帽子
+penguin_hat_(mawaru_penguindrum),0,回转企鹅罐企鹅帽,企鹅帽（回转企鹅罐）,548,《回转企鹅罐》中形似企鹅头部的帽子，常见于水晶公主的造型，也包括夏芽马里奥佩戴的王冠款。
 blizzard,0,snowstorm|吹雪,暴风雪,547,强风加暴雪的恶劣风雪天气
 bust_chart,0,boob_chart|breast_chart|breast_comparison|bustchart,胸围图表,547,并列比较角色胸围大小的图表
 compression_sleeve,0,,压缩袖套,547,套在手臂或腿上提供支撑的压缩袖套
@@ -22637,7 +22637,7 @@ yamamura_sadako_(cosplay),0,,山村贞子（角色扮演）,124,《午夜凶铃�
 yuuka_(blue_archive)_(cosplay),0,,早濑优香（蔚蓝档案）（角色扮演）,124,《蔚蓝档案》早濑优香的角色扮演
 multi-strapped_camisole,0,多层细肩带吊带衫,多肩带吊带背心,124,带有多条肩带或同时附带挂脖系带的吊带背心
 stomach_piercing,0,肚皮穿孔,腹部穿刺,124,直接穿在腹部皮肤（而非肚脐眼）上的身体穿刺饰物
-100kg_yuuka_(meme),0,100kg优香|生盐优香100kg,百公斤优香（梗）,124,《蔚蓝档案》衍生梗，调侃早濑优香体重（或大腿）重达 100 公斤以上
+100kg_yuuka_(meme),0,100kg优香|早濑优香100kg,百公斤优香（梗）,124,《蔚蓝档案》衍生梗，调侃早濑优香体重（或大腿）重达 100 公斤以上
 cum_on_eye,0,眼射,精液溅眼,124,
 a-line_dress,0,,A字裙,123,下摆向外展开呈A字剪影的连衣裙
 abs_cutout,0,,腹肌切口,123,露出腹肌的服装镂空
