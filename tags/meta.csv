@@ -1,24 +1,24 @@
 ﻿tag,category,aliases,zh,count,notes
 highres,5,high_res|high_resolution|hires,高分辨率,8033637,宽至少1600像素或高至少1200像素的高分辨率图
-commentary_request,5,,请求注释翻译,6264839,画师注释尚未完整译成英文，等待翻译
+commentary_request,5,注释请求|求翻译注释,请求注释翻译,6264839,画师注释尚未完整译成英文，等待翻译
 rating:sensitive,5,rating:s,敏感,5270447,Danbooru 分级：含性暗示、暴露服装或轻度暴力等，不适合在所有公共场合观看
 rating:general,5,rating:g,全年龄,4486953,Danbooru分级标签：全年龄，适合所有观众
 commentary,5,commentaries,作者注释,3190166,画师注释可被英语读者读懂的帖子，含已英译的情况
-absurdres,5,,超高分辨率,2939616,宽至少3200或高至少2400像素的超高分辨率图
-bad_id,5,,错误ID,1440267,原来源链接已失效（图被删或设私）的帖子
-english_commentary,5,,英文注释,1299333,画师注释原文为英文的图
+absurdres,5,超高分辨率|超大分辨率,超高分辨率,2939616,宽至少3200或高至少2400像素的超高分辨率图
+bad_id,5,失效ID|错误来源ID,错误ID,1440267,原来源链接已失效（图被删或设私）的帖子
+english_commentary,5,英语注释,英文注释,1299333,画师注释原文为英文的图
 rating:explicit,5,rating:e,露骨,1234414,Danbooru 分级：含明确性行为、生殖器裸露、性体液或极强烈血腥暴力等内容
 rating:questionable,5,rating:q,裸露／明显性暗示／强烈暴力,1233734,Danbooru 分级：含裸露、近乎裸露、明显性暗示或较强烈暴力等内容，程度高于 sensitive
-bad_pixiv_id,5,,错误Pixiv ID,1099603,Pixiv原图已被删除或设为私密
-translation_request,5,,请求翻译,840027,图中非英文文字需要翻译成英文的帖子
+bad_pixiv_id,5,失效Pixiv ID|Pixiv原图失效,错误Pixiv ID,1099603,Pixiv原图已被删除或设为私密
+translation_request,5,翻译请求|求翻译,请求翻译,840027,图中非英文文字需要翻译成英文的帖子
 photoshop_(medium),5,photoshop,Photoshop,709666,用Adobe Photoshop创建或合成的图片
 translated,5,translation,已翻译,649625,图中注释已被完整翻译成英文的帖子
 official_art,5,仕事绘|公式|工作图|版権绘,官方图,533057,由作品官方公司或原作者发布的图，常带版权标注
 commission,5,artcommission|com|comission|comm|commissionart|commissionedart|commissions|commissionsart|付费委托|依赖绘|印象服设|委托|有偿依赖|服设|私人稿件|稿件展示|约稿展示,约稿,330724,受他人付费委托绘制的作品，图中或注释标有commission
 untranslatable_commentary,5,emoji_commentary|symbol-only_commentary|symbol_commentary,无需翻译注释,325509,注释只有符号、数字、表情或乱码等无法翻译的内容
 chinese_commentary,5,simplified_chinese_commentary,中文注释,311677,画师注释包含中文文字
-bad_twitter_id,5,,错误Twitter ID,249317,Twitter原帖或原图已不可见
-variant_set,5,,差分,226216,同一姿势的基准图加若干变体组成的一组图
+bad_twitter_id,5,失效Twitter ID,错误Twitter ID,249317,Twitter原帖或原图已不可见
+variant_set,5,差分图|多版本,差分,226216,同一姿势的基准图加若干变体组成的一组图
 korean_commentary,5,,韩文注释,197347,画师注释为韩文的图
 non-web_source,5,,非网页来源,181063,来源为纯文字说明或本地文件名而非网址的帖子
 game_asset,5,game_cg|gamecg,游戏素材,169485,从电子游戏中提取的插画或动画素材
@@ -29,12 +29,12 @@ paid_reward_available,5,reward_available|付费内容,有付费内容,129716,画
 traditional_media,5,handdrawn|traditional_art|traditionalart|手绘|素描,传统媒介,125017,用铅笔、马克笔、颜料等传统工具手绘的图
 copyright_request,5,series_request,请求作品,123117,请求识别帖子出处作品（copyright）的标签
 md5_mismatch,5,,MD5不匹配,115334,文件MD5与来源处不同的帖子，来源可能有改动
-lowres,5,,低分辨率,112321,宽和高均不超过500像素的低分辨率图
+lowres,5,低清|低分辨率图,低分辨率,112321,宽和高均不超过500像素的低分辨率图
 skeb_commission,5,skeb,Skeb约稿,111460,通过Skeb平台委托创作的作品
-large_variant_set,5,,大量差分,109590,属于含6张以上图片的差分组中的帖子
+large_variant_set,5,大量差分图,大量差分,109590,属于含6张以上图片的差分组中的帖子
 third-party_source,5,搬运|盗作|转载|遗作,第三方来源,101769,来源为画师官方之外的搬运、转载等第三方网站
 second-party_source,5,来源:约稿方|第二方,第二方来源,97644,来源为代画师转发作品的账号
-scan,5,,扫图,94106,从海报、画集或杂志等实体媒介扫描的图片
+scan,5,扫描图|扫描,扫图,94106,从海报、画集或杂志等实体媒介扫描的图片
 mixed-language_commentary,5,,多语言注释,84142,画师注释混用多种语言的图
 revision,5,revised|修改|修正|修正版|加工|加笔,修订版,82049,画师本人修正错误或加笔后的修订版本
 video,5,videos,视频,80789,站内的视频帖，支持WebM与MP4等格式
@@ -56,7 +56,7 @@ third-party_edit,5,cardedit|photoshopped|二改|加工|图改,第三方修改,27
 inactive_account,5,,账号停用,27675,来源账号已被停用、冻结或注销的图
 jpeg_artifacts,5,jpeg_artefacts|jpg_artifacts,JPEG伪影,27327,JPEG压缩产生的块状噪点、蚊状噪点等瑕疵
 textless_version,5,,无字版,27148,画师另发布的去字版本，如无对白或无标题版
-pixel-perfect_duplicate,5,,像素级重复,26841,与父帖逐像素完全相同、来源更差的重复图
+pixel-perfect_duplicate,5,,像素级重复,26841,与关联原帖逐像素完全相同、但来源画质或出处更差的重复图
 bad_fc2_link,5,,错误FC2链接,26702,来源为FC2图片直链，而非博客文章页面
 bad_source,5,,错误来源,26520,来源未直接指向原图或原页面，含跳转链接与主页链接
 photo_(medium),5,摄影|撮影,照片,26456,由相机拍摄的照片，多数类型属站外话题
@@ -76,7 +76,7 @@ ai-generated,5,ai|ai-created|ai_generated|ai_generated_art|aigenerated|aigenerat
 paid_reward,5,,付费内容,17521,Patreon、Fantia等平台的付费限定图，禁止上传
 source_smaller,5,,来源更小,17130,来源图片分辨率低于站内图片的帖子
 anime_screenshot,5,anime_screencap|screencap,动画截图,15637,从动画或卡通中截取的静帧或动画片段
-hashtag-only_commentary,5,,仅标签注释,15532,已废弃，改用无法翻译注释、注释请求或注释标签
+hashtag-only_commentary,5,,仅标签注释,15532,已废弃，改用无需翻译注释（untranslatable_commentary）、请求注释翻译（commentary_request）或作者注释（commentary）
 alt_text,5,source_image_text,替代文本,15101,在图片alt文字中附带说明的帖子
 promotional_art,5,official_ad|宣伝绘|宣传绘,宣传图,14848,用于动画、漫画或同人活动宣传的官方图
 cropped,5,抠图|裁剪,裁切,14643,原图被裁切后只剩局部的图片
@@ -97,7 +97,7 @@ adversarial_noise,5,glaze_artifacts|glaze_protected_image,对抗噪声,10484,用
 official_wallpaper,5,,官方壁纸,10474,官方渠道如官网下载区发布的壁纸
 colorized,5,,上色,9773,把原本单色的图重新上色的版本，常为他人改色
 official_artist_extra,5,,官方画师同人,9325,官方画师为自己笔下的角色画的同人图
-novel_illustration,5,挿绘,小说插图,9200,小说，多为轻小说，书中的官方插图
+novel_illustration,5,挿绘,小说插图,9200,小说（多为轻小说）中的官方插图
 bilingual_commentary,5,,双语注释,9122,画师注释以两种语言给出同一段文字
 patreon_reward,5,,Patreon内容,8972,Patreon的付费赞助图，现已禁止上传
 bad_deviantart_id,5,,错误DeviantArt ID,8966,DeviantArt原帖或原图已不可见
@@ -132,7 +132,7 @@ blender_(medium),5,blender|blender3d,Blender,4239,用开源3D软件Blender制作
 card_commentary,5,,卡牌注释,4128,来自实体卡牌或游戏卡牌的说明文字
 scan_artifacts,5,bad_scan|scanner_artifacts|scanning_artifacts,扫图瑕疵,4016,因扫描或后期不佳产生的折痕、透印等瑕疵
 tagme,5,,待补标签,3876,明知还缺标签却找不到时使用，满30个标签后自动移除
-alternate_language,5,官方翻译版|正规翻訳版,其他语言版,3872,画师本人或授权方硬翻成其他语言（多为英文）的版本
+alternate_language,5,官方翻译版|正规翻訳版,其他语言版,3872,画师本人或授权方发布的其他语言（多为英文）版本
 fanbox_reward,5,,Fanbox内容,3849,Pixiv FANBOX的付费赞助图，现已禁止上传
 fan_request,5,,点图,3697,应观看者免费请求而创作的作品
 merchandise_available,5,,有周边,3666,被设计成可作手办、徽章、立牌等周边售卖的图
@@ -162,7 +162,7 @@ bad_bcy_id,5,,错误半次元ID,2685,半次元（bcy.net）2023年停服，原�
 bad_drawr_id,5,,错误Drawr ID,2666,drawr 2019年停服，原帖全部不可见
 wide_image,5,,横长图,2549,宽至少1024像素且长宽比达4:1以上的横长图
 food_request,5,,请求食物,2500,请求识别图中食物种类的标签
-millipen_(medium),5,millipen,针管笔,2481,用针管笔（ミリペン）绘制的作品
+millipen_(medium),5,millipen|ミリペン,针管笔,2481,用针管笔绘制的作品
 russian_commentary,5,,俄文注释,2419,注释用俄文写成的帖子
 vgen_commission,5,vgen|vgencomm|vgencomms,VGen约稿,2394,通过VGen平台委托创作的作品
 nude_filter,5,nudefilter,去衣滤镜,2331,用工具抹去角色衣物使其裸露的图，违反上传规则
@@ -261,11 +261,11 @@ contest_winner,5,,比赛获奖,659,在某项比赛中获奖的作品，需同时
 24-hour_relay,5,,24小时接力,654,24小时接力绘画活动，每小时由一名画师投稿一幅作品
 bad_yandere_id,5,,错误Yandere ID,643,Yandere原帖或原图已不可见
 reverse_translation,5,,回译,641,图中英文被回译成日文等其他语言的帖子
-e-hentai_sample,5,ehentai_sample,E-Hentai缩略图,640,从E-Hentai抓到的缩小版图片而非原图
+e-hentai_sample,5,ehentai_sample,E-Hentai缩略图,640,从E-Hentai抓取的缩略图样本，并非原图
 artstation_sample,5,,ArtStation缩略图,632,ArtStation缩略图，尺寸或画质低于原图
 bad_piapro_id,5,,错误Piapro ID,614,Piapro原图已不可访问
 bmp-to-png_conversion,5,,BMP转PNG,610,上传前由BMP转成PNG的图片
-deviantart_sample,5,,DeviantArt缩略图,604,从DeviantArt抓到的缩小版缩略图而非原图
+deviantart_sample,5,,DeviantArt缩略图,604,从DeviantArt抓取的缩略图样本，并非原图
 mousepad_(medium),5,,鼠标垫,604,做成鼠标垫形状的图，护腕处常为角色身体部位
 partially_annotated,5,,部分批注,604,图中只有部分角色或物品被批注的帖子
 figure_available,5,,有手办,598,原图被直接做成实体手办的立绘等作品
@@ -307,7 +307,7 @@ bird_request,5,,请求鸟类,356,图中有鸟但缺具体种类标签时的请�
 first-party_extraction,5,,原作者提取,354,由原作者本人从原图中抠出角色、去除背景的图
 ugoira_conversion,5,,动图转换,352,把Pixiv Ugoira转成其他动图或视频格式上传的图
 bad_pinterest_link,5,,错误Pinterest链接,351,来源为Pinterest图片直链，而非图钉页面
-chinese_audio,5,,中文语音,351,含可听中文说话声或中文歌词的作品
+chinese_audio,5,中文语音,中文音频,351,含可听中文说话声或中文歌词的作品
 zbrush_(medium),5,zbrush,ZBrush,349,用3D建模软件ZBrush制作或编辑的作品
 sprite_redraw,5,,像素图重绘,347,把游戏像素立绘等素材重新绘制的作品
 masking_tape_(medium),5,washi_tape_(medium),美纹纸胶带,342,用美纹纸胶带或和纸胶带拼贴创作的作品
@@ -359,7 +359,7 @@ aseprite_(medium),5,aseprite,Aseprite,223,用像素绘图软件Aseprite制作或
 bad_vkontakte_id,5,,错误VK ID,223,VKontakte来源链接已失效
 still_animation,5,,静止动画,223,播放后画面静止的动画，只有一帧或各帧相同
 song_request,5,,请求歌曲,215,请求识别背景音乐或歌声所用曲目与声库的帖子
-blueprint_(medium),5,図面,蓝图,214,以蓝图风格绘制的图像，常见机体或载具的多角度视图或机械细节
+blueprint_(medium),5,図面|图面|图纸|设计图,蓝图,214,以蓝图风格绘制的图像，常见机体或载具的多角度视图或机械细节
 check_source,5,,核对来源,213,来源需要复核，尤其怀疑是第三方来源时
 color_study,5,,色彩习作,212,以研究配色与有限色板为目的的练习作品
 bad_tinami_id,5,,错误Tinami ID,210,Tinami原帖或原图已不可见
@@ -419,7 +419,7 @@ fish_request,5,,请求鱼类,120,请求补充图中鱼类具体种类标签的�
 ukrainian_commentary,5,,乌克兰文注释,120,注释用乌克兰文写成的帖子
 postage_stamp_(medium),5,,邮票,119,做成邮票样式的图片
 color_issue,5,,色彩问题,117,扫描色彩还原不准，过饱和、偏色或对比异常
-voice_actor_drawing_own_character,5,,声优绘制自己角色,117,由角色声优本人绘制的该角色
+voice_actor_drawing_own_character,5,声优绘制自己角色,声优亲绘角色,117,由角色声优本人绘制的该角色插画
 mixed-language_audio,5,,多语言音频,116,含多种语言人声或歌词的帖子，需同时标注各语言
 kisekae,5,,换装人偶,115,可用于换装的纸人偶或Flash换装游戏图
 twitter_banner,5,,Twitter横幅,115,画师Twitter主页的横幅图
@@ -462,7 +462,7 @@ slideshow_animation,5,,幻灯片动画,88,把多张独立图片以幻灯片形�
 vrchat_(medium),5,vrc|vrchat,VRChat,88,用虚拟现实游戏VRChat拍摄或制作的作品
 bad_tistory_id,5,,错误Tistory ID,87,Tistory上的原帖已不可见
 second-party_edit,5,,第二方修改,87,由约稿方等第二方而非陌生人修改过的图片
-spanish_audio,5,,西班牙语语音,87,含西班牙语人声或歌词的帖子
+spanish_audio,5,西班牙语语音,西班牙语音频,87,含西班牙语人声或歌词的帖子
 3d_custom_girl,5,,3D定制少女,86,用3D定制少女（3D Custom Girl）软件捏制的角色图
 fiverr_commission,5,,Fiverr约稿,85,通过Fiverr平台委托创作的约稿作品
 bad_carrd_link,5,,错误Carrd链接,84,来源为Carrd图片直链，应填Carrd页面地址
@@ -485,7 +485,7 @@ expression_request,5,,请求表情,74,不知道表情对应标签时请求识别
 reference_photo,5,,参考照片,74,画师创作时用作参考的照片
 anatomy_study,5,,人体习作,73,以人体或特定身体部位为对象的练习作品
 bad_google+_id,5,,错误Google+ ID,72,Google+ 2019年停服，原帖链接均已失效
-check_spoilers,5,,核对剧透,72,不确定spoilers剧透标签是否适用时使用
+check_spoilers,5,,核对剧透,72,不确定剧透标签（spoilers）是否适用时使用
 rebelle_(medium),5,,Rebelle,72,用Rebelle绘制的作品，该软件可模拟传统绘画质感
 check_flower,5,,核对花卉,71,花种已识别，但需要第二人复核确认
 environment_study,5,,环境练习,71,以风景、街景等场景为对象的绘画练习
@@ -500,10 +500,10 @@ after_effects_(medium),5,,After Effects,67,用Adobe After Effects制作或编辑
 clay_(medium),5,,黏土,67,用黏土制作的实物雕塑，也用于黏土定格动画
 line_sticker_available,5,,有LINE贴纸,67,有对应的LINE贴纸可用的图
 kasane_teto_(voicebank),5,,重音Teto音源,66,使用重音Teto声库的人声作品
-mihuashi_sample,5,,米画师缩略图,66,从米画师抓到的缩小版图片而非原图
+mihuashi_sample,5,,米画师缩略图,66,从米画师抓取的缩略图样本，并非原图
 garry's_mod_(medium),5,,Garry's Mod,65,用Garry's Mod制作的作品
 latte_art_(medium),5,coffee_art_(medium),拉花,65,真实咖啡拉花艺术的照片
-swedish_audio,5,,瑞典语语音,65,含瑞典语人声或歌词的帖子
+swedish_audio,5,瑞典语语音,瑞典语音频,65,含瑞典语人声或歌词的帖子
 bad_furaffinity_link,5,,错误FurAffinity链接,64,来源为FurAffinity图片直链，而非作品页面
 coupy_pencil_(medium),5,,Coupy铅笔,64,用樱花Coupy彩色塑料铅笔绘制的作品
 midjourney,5,midjourneyv61|nijijourney|nijijourneyv5|nijijourneyv6,Midjourney,64,Midjourney生成的AI图，含二次元向的niji模型
@@ -522,11 +522,11 @@ reference_work_request,5,,请求参考作品,58,请求他人指出图中参考�
 zalgo_commentary,5,,扭曲文字注释,58,注释含大量附加符号、呈现扭曲惊悚效果的帖子
 fruit_request,5,,请求水果,57,不知道水果对应标签时请求识别的标签
 check_food,5,,核对食物,56,食物已识别，但需要第二人复核确认
-engraving_(medium),5,,版画,56,用雕版或蚀刻版画技法制作的作品
+engraving_(medium),5,,雕版画,56,用雕版或蚀刻版画技法制作的作品
 low_bitrate,5,,低码率,56,视频或动画出现宏块、色带等压缩瑕疵的帖子
 bad_dlsite_link,5,,错误DLsite链接,55,来源为DLsite图片直链，而非商品页面
-custom_order_maid_3d_2,5,,COM3D2,55,用KISS的成人游戏《定制女仆3D2 COM》制作或截取的CG
-drawcrowd_sample,5,,Drawcrowd缩略图,54,从Drawcrowd抓到的缩小版图片而非原图
+custom_order_maid_3d_2,5,,COM3D2,55,用KISS的成人游戏《3D定制女仆2》（COM3D2）制作或截取的CG
+drawcrowd_sample,5,,Drawcrowd缩略图,54,从Drawcrowd抓取的缩略图样本，并非原图
 firealpaca_(medium),5,,FireAlpaca,54,用FireAlpaca制作或编辑的图
 fantia_commission,5,,Fantia约稿,53,通过Fantia平台委托画师创作的约稿作品
 postcard_(medium),5,,明信片,52,做成明信片样式的图片
@@ -542,7 +542,7 @@ abyss_orange_mix,5,,AbyssOrangeMix,0,以二次元混合作画风格为主的Stab
 animaginexl,5,,Animagine XL,0,以动漫风格为主的Stable Diffusion XL微调模型，非Danbooru标签
 anything_(model),5,,Anything,0,二次元风格的Stable Diffusion早期混合模型，非Danbooru标签
 anythingelse,5,,AnythingElse,0,Anything系列的二次元风格Stable Diffusion混合模型，非Danbooru标签
-asian,5,,亚洲人,0,含义模糊的亚洲人标签，东亚人见East Asian、南亚人见Desi
+asian,5,,亚洲人,0,含义模糊的亚洲人标签，东亚人请用 east_asian，南亚人请用 desi
 autismmix,5,,AutismMix,0,以二次元插画为主的Stable Diffusion混合模型，非Danbooru标签
 bad_quality,5,,质量差,0,画质低劣、模糊或结构崩坏的图片
 based_mix,5,,BasedMix,0,以二次元风格为主的Stable Diffusion混合模型，非Danbooru标签
@@ -552,20 +552,20 @@ counterfeit,5,counterfeit_(model),Counterfeit,0,以二次元插画为主的图�
 doujinshi,5,,同人志,0,已废弃的标签，同人漫画请改用comic
 explicit,5,rating_explicit,露骨,0,已停用的分级标签，改用rating:explicit
 extraction,5,,提取,0,第三方把角色从原图中提取出、背景被去除的图
-general,5,rating_general,全年龄,0,含义模糊，可指general分级或名为general的标签
+general,5,rating_general,全年龄,0,含义模糊的旧标签，可能指全年龄分级（rating:general）或其他含义，现已不建议使用
 gyozanmix,5,,GyozanMix,0,画风偏写实的二次元融合模型，非Danbooru标签
 hassaku_xl_(pony),5,,Hassaku XL,0,基于Pony Diffusion的二次元向SDXL微调模型，非Danbooru标签
 huge_filesize,5,,超大文件,0,已废弃，改用filesize搜索超大文件
-illustrious_xl,5,illustrious-xl,Illustrious XL,0,以二次元插画为主的SDXL基座模型
+illustrious_xl,5,illustrious-xl,Illustrious XL,0,以二次元插画为主的SDXL基座模型，非Danbooru标签
 japanese_(nationality),5,,日本国籍,0,设定为日本国籍的角色
-japanese_commentary,5,,日文注释,0,已停用，改用commentary或commentary request
+japanese_commentary,5,,日文注释,0,已停用，改用作者注释（commentary）或请求注释翻译（commentary_request）
 metadata_request,5,,元数据请求,0,请求补充或说明图片元数据的标签
 model_request,5,,请求模型,0,请求他人识别生成该图所用AI模型的帖子
 nijijourney,5,,Niji Journey,0,Midjourney的二次元风格AI绘图模型，非Danbooru标签
 non-asian,5,,非亚洲人,0,标记图中人物外貌为非亚洲人特征
 noobai-xl,5,,NoobAI XL,0,以动漫与furry图为主的Illustrious系SDXL微调模型，非Danbooru标签
 normal_quality,5,,质量一般,0,表示画面质量中等的分级提示词
-novelai,5,,NovelAI,0,Anlatan公司的AI绘图服务，其二次元模型对同人插画影响很大
+novelai,5,,NovelAI,0,Anlatan公司的AI绘图服务，其二次元模型对同人插画影响很大，非Danbooru标签（站内对应标签为nai_diffusion）
 number-only_commentary,5,,纯数字注释,0,注释内容只有数字、没有可翻译文字的帖子
 phone_screenshot,5,,手机截图,0,手机界面或其他手机画面的截图
 pony_diffusion_xl,5,,Pony Diffusion XL,0,以二次元与furry训练集为主的SDXL微调模型，非Danbooru标签
@@ -573,9 +573,9 @@ promotional_menu,5,,宣传菜单,0,餐饮店等宣传用的菜单图片，非Dan
 questionable,5,rating_questionable,裸露／明显性暗示／强烈暴力,0,已废弃的分级标签，改用rating:questionable
 sensitive,5,rating_sensitive,敏感,0,已废弃的分级标签，改用rating:sensitive
 stable_diffusion_xl,5,,Stable Diffusion XL,0,Stability AI的SDXL文生图模型，非Danbooru标签
-t-ponynaiv3,5,,T-ponynai3,0,基于Pony与NovelAI的二次元AI绘图模型，非Danbooru标签
+t-ponynaiv3,5,,T-ponynaiV3,0,基于Pony与NovelAI的二次元AI绘图模型，非Danbooru标签
 trinart,5,,TrinArt,0,早期动漫风格的Stable Diffusion微调模型，非Danbooru标签
-wai-nsfw-illustrious-sdxl,5,,WAI NSFW Illustrious SDXL,0,基于Illustrious的NSFW向AI绘图模型
-waifudiffusion,5,waifu_diffusion,Waifu Diffusion,0,以动漫图训练的早期Stable Diffusion微调模型
+wai-nsfw-illustrious-sdxl,5,,WAI NSFW Illustrious SDXL,0,基于Illustrious的NSFW向AI绘图模型，非Danbooru标签
+waifudiffusion,5,waifu_diffusion,Waifu Diffusion,0,以动漫图训练的早期Stable Diffusion微调模型，非Danbooru标签
 worst_quality,5,,质量最差,0,AI绘图常用的负面质量提示词，非Danbooru标签
 zuki_cute_ill,5,,ZUKI cute ILL,0,偏可爱风格的Illustrious系AI绘图模型，非Danbooru标签
