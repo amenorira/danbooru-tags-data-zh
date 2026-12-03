@@ -254,6 +254,7 @@ thumbnail_collage,5,twitter_thumbnail_collage,缩略图拼贴,701,多张帖子�
 artist-provided_artwork,5,,画师提供原图,698,文件由画师本人直接提供给上传者，故非网络来源
 countdown_illustration,5,,倒计时图,695,为活动或作品发售倒数绘制的插图
 meme_request,5,,请求梗,684,无法识别图中梗或不知对应标签时使用
+motion_tweening,5,tweening|补间动画,补间动画,681,将角色分层并设置关键帧、由软件自动插值生成中间帧的数字动画技法，常见于Adobe Animate、After Effects等
 parody_request,5,,请求恶搞对象,680,请求他人识别图中恶搞作品出处的帖子
 corrupted_metadata,5,corrupted_exif_data,元数据损坏,671,EXIF等元数据错误或损坏、导致旋转或色彩异常的图
 portuguese_commentary,5,,葡萄牙文注释,668,注释用葡萄牙文写成的帖子
@@ -276,6 +277,7 @@ video_thumbnail,5,,视频封面,583,用作YouTube、bilibili等视频封面的�
 tegaki_draw_and_tweet,5,tegaki_dt,手绘发推,574,用tegaki Draw and Tweet在线绘图工具画的图
 traditional_chinese_commentary,5,,繁体中文注释,549,注释用繁体中文写成的帖子
 exif_rotation,5,,EXIF旋转,540,旋转方向由EXIF元数据指定、部分软件显示异常的图
+bad_google_drive_id,5,,错误Google Drive ID,536,Google Drive原来源链接已失效或不可访问
 rotated,5,,已旋转,533,整图被旋转的图，多用于把倒图转正
 headshop,5,,换头,531,第三方把角色头部换成别的角色的违规改图
 cosplay_request,5,,请求角色扮演,530,请求识别图中cosplay对象、识别完后应移除的标签
@@ -286,6 +288,7 @@ yandere_sample,5,,Yandere缩略图,496,来自Yande.re的缩略图样本，并非
 art_trade,5,arttrade,交换绘,479,两位画师约定互赠、复杂度对等的交换绘
 bad_weibo_link,5,,错误微博链接,473,来源为微博图片直链，而非微博正文页面
 game_model,5,,游戏模型,457,把角色画成其游戏内3D模型样子的作品
+microphone_request,5,,请求麦克风,445,请求识别图中麦克风型号的标签
 medium_request,5,,请求媒介,430,创作媒介不明时请求识别的标签
 figure-referenced,5,,参照手办,422,参照实体手办照片绘制的作品
 bad_fantia_id,5,,错误Fantia ID,418,Fantia来源链接已失效
@@ -358,6 +361,7 @@ hair_ornament_request,5,,请求发饰,224,请求补充具体发饰类型标签�
 aseprite_(medium),5,aseprite,Aseprite,223,用像素绘图软件Aseprite制作或编辑的作品
 bad_vkontakte_id,5,,错误VK ID,223,VKontakte来源链接已失效
 still_animation,5,,静止动画,223,播放后画面静止的动画，只有一帧或各帧相同
+difficult_translation,5,,高难度翻译,218,因字迹模糊、排版过密、方言、古语或双关语等原因而极难翻译的帖子
 song_request,5,,请求歌曲,215,请求识别背景音乐或歌声所用曲目与声库的帖子
 blueprint_(medium),5,図面|图面|图纸|设计图,蓝图,214,以蓝图风格绘制的图像，常见机体或载具的多角度视图或机械细节
 check_source,5,,核对来源,213,来源需要复核，尤其怀疑是第三方来源时
