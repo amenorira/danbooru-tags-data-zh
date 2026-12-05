@@ -401,7 +401,7 @@ creature_request,5,,请求生物,155,请求识别图中虚构生物名称的标�
 bad_drawcrowd_id,5,,错误Drawcrowd ID,152,Drawcrowd原帖已不可见，站点2018年初关闭
 bad_blogspot_id,5,bad_blogger_id,错误Blogspot ID,151,Blogspot原帖或原图已不可见
 transcoded,5,,转码,151,上传前被转码成其他格式或码率的视频
-naver_sample,5,,Naver 缩略图,150,从Naver抓取的缩略图，并非原图
+naver_sample,5,,Naver缩略图,150,从Naver抓取的缩略图，并非原图
 bad_bluesky_id,5,,错误Bluesky ID,147,Bluesky上的原帖已无法访问
 bad_tinami_link,5,,错误Tinami链接,146,来源为Tinami图片直链，而非作品页面
 has_artifacted_revision,5,,有压缩瑕疵修订,144,来源修订版比原图有更多压缩瑕疵的帖子
@@ -460,7 +460,7 @@ third-party_ai_edit,5,,第三方AI修改,94,被画师以外的人用AI修改过�
 adobe_illustrator_(medium),5,,Adobe Illustrator,92,用Adobe Illustrator制作的作品
 bad_misskey.io_id,5,,错误Misskey.io ID,92,Misskey.io上的原帖已被删除或不可访问
 picrew_(medium),5,,Picrew,91,用Picrew捏人网站生成的头像图片
-rule34.xxx_sample,5,,rule34 缩略图,91,来自rule34.xxx的缩略图样本，并非原图
+rule34.xxx_sample,5,,rule34缩略图,91,来自rule34.xxx的缩略图样本，并非原图
 art_program_request,5,,请求绘图软件,88,请求识别作品所用绘图软件的标签
 bad_pawoo_link,5,,错误Pawoo链接,88,来源为Pawoo图片直链，而非帖子页面
 slideshow_animation,5,,幻灯片动画,88,把多张独立图片以幻灯片形式轮流播放的动图
