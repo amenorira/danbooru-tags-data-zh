@@ -64,7 +64,7 @@ tag, category, aliases, zh, count, notes
 
 ## 许可
 
-本项目采用 MIT 许可发布，详见 [LICENSE](LICENSE)。
+本项目采用 MIT + NO CLAUDE License（MITNC-1.0）发布，详见 [LICENSE](LICENSE)。
 
 ## 说明
 
