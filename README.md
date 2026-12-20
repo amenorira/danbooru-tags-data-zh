@@ -1,5 +1,7 @@
 # danbooru-tags-data-zh
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Danbooru 标签的中文翻译数据库，收录截至 2026 年 12 月的常用标签，译名以社区通用叫法为准。
 
 同一份数据同时发布在 [GitHub 仓库](https://github.com/amenorira/danbooru-tags-data-zh) 与 [HuggingFace 数据集](https://huggingface.co/datasets/ame-la/danbooru-tags-data-zh)，推送 GitHub 后由 Actions 自动同步。
