@@ -267,7 +267,6 @@ artstation_sample,5,,ArtStation缩略图,632,ArtStation缩略图，尺寸或画�
 bad_piapro_id,5,,错误Piapro ID,614,Piapro原图已不可访问
 bmp-to-png_conversion,5,,BMP转PNG,610,上传前由BMP转成PNG的图片
 deviantart_sample,5,,DeviantArt缩略图,604,从DeviantArt抓取的缩略图样本，并非原图
-mousepad_(medium),5,,鼠标垫,604,做成鼠标垫形状的图，护腕处常为角色身体部位
 partially_annotated,5,,部分批注,604,图中只有部分角色或物品被批注的帖子
 figure_available,5,,有手办,598,原图被直接做成实体手办的立绘等作品
 bad_mihuashi_id,5,,错误米画师ID,597,米画师上的原帖或原图已不可见
@@ -363,7 +362,6 @@ bad_vkontakte_id,5,,错误VK ID,223,VKontakte来源链接已失效
 still_animation,5,,静止动画,223,播放后画面静止的动画，只有一帧或各帧相同
 difficult_translation,5,,高难度翻译,218,因字迹模糊、排版过密、方言、古语或双关语等原因而极难翻译的帖子
 song_request,5,,请求歌曲,215,请求识别背景音乐或歌声所用曲目与声库的帖子
-blueprint_(medium),5,図面|图面|图纸|设计图,蓝图,214,以蓝图风格绘制的图像，常见机体或载具的多角度视图或机械细节
 check_source,5,,核对来源,213,来源需要复核，尤其怀疑是第三方来源时
 color_study,5,,色彩习作,212,以研究配色与有限色板为目的的练习作品
 bad_tinami_id,5,,错误Tinami ID,210,Tinami原帖或原图已不可见
@@ -441,7 +439,6 @@ brush_(medium),5,,画笔,109,用画笔（刷）类工具绘制的作品
 bad_ruliweb_link,5,,错误Ruliweb链接,108,来源为Ruliweb图片直链，而非帖子页面
 cosplay-referenced,5,,参照Cosplay,107,参照真人cosplay照片绘制的作品，形象常与官方设定有出入
 poorly_translated,5,,翻译质量差,105,字幕或硬翻与原文不符、质量低劣的帖子
-cursor_(medium),5,,鼠标指针,104,自定义鼠标指针套装，通常在注释提供下载链接
 rotoscoping,5,,转描,104,逐帧描摹实拍影像以得到流畅动作的动画技法
 avatar_generator,5,,头像生成器,102,用Picrew等头像生成器的预制素材拼出的图片
 has_lossy_revision,5,,存在有损修订,102,来源修订版被转成有损格式的帖子
@@ -450,6 +447,7 @@ animatic,5,,动态分镜,100,动画制作中的简易动态分镜稿，用于预
 book_cover_redraw,5,,书籍封面重绘,98,重绘书籍封面，多为恶搞
 emotelab_(medium),5,,EmoteLab,98,用EmoteLab制作的动态表情或贴纸图
 heic-to-png_conversion,5,,HEIC转PNG,97,上传前由HEIC格式转换为PNG的图片
+separated_image,5,,分离拼图,95,画师有意拆分为多张发布的拼图式系列图，拼合后可组成一幅完整画面
 bad_fandom_id,5,,错误Fandom ID,95,Fandom（原Wikia）来源链接已失效
 check_vehicle,5,,核对载具,95,载具已识别，但需要第二人复核确认
 constellation_request,5,,请求星座,95,请求识别图中星座、识别完后应移除的标签
@@ -495,6 +493,7 @@ anatomy_study,5,,人体习作,73,以人体或特定身体部位为对象的练�
 bad_google+_id,5,,错误Google+ ID,72,Google+ 2019年停服，原帖链接均已失效
 check_spoilers,5,,核对剧透,72,不确定剧透标签（spoilers）是否适用时使用
 rebelle_(medium),5,,Rebelle,72,用Rebelle绘制的作品，该软件可模拟传统绘画质感
+line_boil,5,Squigglevision,线条抖动,71,每隔数帧重绘轮廓线以营造线条轻微抖动质感的动画表现手法
 check_flower,5,,核对花卉,71,花种已识别，但需要第二人复核确认
 environment_study,5,,环境练习,71,以风景、街景等场景为对象的绘画练习
 felt_(medium),5,felt|羊毛フェルト,羊毛毡,70,用羊毛毡材料制作的手工作品
@@ -540,6 +539,8 @@ low_bitrate,5,,低码率,56,视频或动画出现宏块、色带等压缩瑕疵�
 polish_commentary,5,,波兰文注释,55,画师注释为波兰文的帖子
 bad_dlsite_link,5,,错误DLsite链接,55,来源为DLsite图片直链，而非商品页面
 custom_order_maid_3d_2,5,,COM3D2,55,用KISS的成人游戏《3D定制女仆2》（COM3D2，CM3D2续作）制作或截取的CG
+poster_redraw,5,,海报重绘,54,重新绘制电影、活动或宣传海报构图的作品，多为二创致敬或恶搞
+kaai_yuki_(voicebank),5,,歌爱雪声库,54,包含歌爱雪VOCALOID声库音频的投稿，多为歌曲样本（如《强风大背头》）或调音短剧
 drawcrowd_sample,5,,Drawcrowd缩略图,54,从Drawcrowd抓取的缩略图样本，并非原图
 firealpaca_(medium),5,,FireAlpaca,54,用FireAlpaca制作或编辑的图
 malay_commentary,5,,马来文注释,53,画师注释为马来文的帖子
@@ -547,6 +548,7 @@ fantia_commission,5,,Fantia约稿,53,通过Fantia平台委托画师创作的约�
 check_annotation,5,,核对批注,52,帖子已添加站内批注，但需要第二人复核确认
 postcard_(medium),5,,明信片,52,做成明信片样式的图片
 scan_dust,5,scanning_dust,扫图灰尘,52,扫描仪玻璃未清洁导致画面出现灰尘的瑕疵
+armor_request,5,,请求识别铠甲,51,请求识别图中铠甲具体类型的标签
 bad_nijie_link,5,,错误Nijie链接,51,来源为Nijie图片直链，而非作品页面
 unity_(medium),5,,Unity,51,用Unity引擎渲染或制作的作品
 vocal_synthesizer_audio,5,,声库合成音频,51,用VOCALOID、UTAU等声库合成的语音或歌声
