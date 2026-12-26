@@ -2,7 +2,7 @@
 original,3,original_art|original_character|originalart|originalcharacter|originaldesign|原创人设|原创插画|看板息子|自创|自家孩子,原创,1563278,画师自创的角色或作品；基于既有作品创作的原创角色也使用此标签
 touhou,3,Touhou Project|toho|touhou_project|touhouproject|东方,东方Project,1088705,ZUN制作的弹幕射击游戏系列，以少女角色与符卡弹幕为特色
 kantai_collection,3,kancolle|kankore|kantaicollection|舰娘|舰队收藏,舰队Collection,542507,C2机关开发、DMM发行的舰娘题材网页游戏
-blue_archive,3,bluearchive|碧蓝档案|蔚蓝档案,蔚蓝档案,445669,Nexon Games开发的韩国手机抽卡角色扮演游戏，舞台是学园都市基沃托斯
+blue_archive,3,bluearchive|碧蓝档案,蔚蓝档案,445669,Nexon Games开发的韩国手机抽卡角色扮演游戏，舞台是学园都市基沃托斯
 fate_(series),3,Fate|フェイト,Fate系列,405835,Type-Moon的多媒体企划，历史与神话人物作为从者参加圣杯战争
 pokemon,3,口袋妖怪|神奇宝贝|精灵宝可梦,宝可梦,405539,田尻智等开发、任天堂发行的多媒体企划，核心为宝可梦系列游戏与动画
 hololive,3,Hololive|ホロライブ,hololive,325133,Cover运营的女性虚拟主播团体，标签涵盖其成员及相关企划
@@ -17,7 +17,7 @@ azur_lane,3,azurlane|bilan_hangxian,碧蓝航线,156332,蛮啾与勇仕开发的
 idolmaster_cinderella_girls,3,cinderella_girls|デレマス|灰姑娘女孩,偶像大师 灰姑娘女孩,136119,偶像大师的手机社交游戏分支，以灰姑娘企划偶像为主
 honkai:_star_rail,3,honkai_starrail|honkaistarrail|starrail|崩坏:星穹铁道|崩坏星穹铁道|星穹铁道|星铁,崩坏：星穹铁道,132341,米哈游的回合制角色扮演游戏，2023年上线，崩坏系列衍生作
 love_live!,3,LoveLive|lovelivefest|ラブライブ,Love Live!,128197,由电击G's magazine、Lantis与Sunrise共同发起的学园偶像跨媒体企划
-fire_emblem,3,fireemblem|圣火降魔录|火焰之纹章|火焰纹章,火焰之纹章,124416,Intelligent Systems开发、任天堂发行的奇幻战棋RPG系列
+fire_emblem,3,fireemblem|圣火降魔录|火焰纹章,火焰之纹章,124416,Intelligent Systems开发、任天堂发行的奇幻战棋RPG系列
 hololive_english,3,Hololive EN|holocouncil|holoen|hololiveen|hololiveenglish|hololivemyth,Hololive English,112964,hololive于2020年推出的英语VTuber分组，含Myth等成员组合
 zenless_zone_zero,3,zenlesszonezero|zenzero|zzz_(game)|zzzenless|zzzero,绝区零,109918,米哈游的动作角色扮演游戏，2024年发行，舞台为新艾利都
 final_fantasy,3,FF|太空战士,最终幻想,107515,史克威尔艾尼克斯的角色扮演游戏系列，1987年首作问世
@@ -34,7 +34,7 @@ kemono_friends,3,kemonofriends|けものフレンズ|动物朋友,兽娘动物�
 bang_dream!,3,Bang Dream|bandori|bang_dream|bangdream|bangdream!|邦多利,BanG Dream!,55423,武士道的多媒体企划，以女子乐队为主题，含手游与动画
 jojo_no_kimyou_na_bouken,3,jojo|jojo's_bizarre_adventure|ジョジョの奇妙な冒険|乔乔的奇妙冒险,JOJO的奇妙冒险,54664,荒木飞吕彦的漫画，1987年起连载，由David Production动画化
 wuthering_waves,3,wutheringwaves,鸣潮,54592,库洛游戏开发的开放世界动作RPG，2024年发行
-one_piece,3,onepiece|onepieceredraw|海贼王|航海王,航海王,54440,尾田荣一郎的海贼冒险漫画，1997年开始连载，为史上销量最高的漫画
+one_piece,3,onepiece|onepieceredraw|海贼王,航海王,54440,尾田荣一郎的海贼冒险漫画，1997年开始连载，为史上销量最高的漫画
 honkai_impact_3rd,3,honkai_impact3|honkaiimpact3|honkaiimpact3rd|崩坏3rd|崩坏三,崩坏3,53378,米哈游的3D动作手机游戏，崩坏学园的平行世界故事
 granblue_fantasy,3,GBF|granbluefantasy|グラブル,碧蓝幻想,52924,Cygames的手机回合制角色扮演游戏，2014年起运营并推出动画等衍生作
 persona,3,Persona|ペルソナ,女神异闻录,48459,Atlus开发的角色扮演游戏系列，为女神转生的衍生分支，以人格面具为特色
@@ -81,7 +81,7 @@ naruto_(series),3,NARUTO|火影,火影忍者系列,26363,岸本齐史创作的�
 world_witches_series,3,w_witch|ワールドウィッチーズ|世界魔女系列,世界魔女,25733,岛田文金创作的跨媒体企划，以架空二战与魔女飞行员为题材
 lyrical_nanoha,3,リリカルなのは,魔法少女奈叶,25718,以《Triangle Heart》为起点的动画与漫画系列，讲述奈叶的魔法战斗
 suzumiya_haruhi_no_yuuutsu,3,suzumiya_haruhi_no_yuutsu|the_melancholy_of_haruhi_suzumiya|凉宫春日|涼宮ハルヒの憂鬱,凉宫春日的忧郁,25510,谷川流创作、伊东杂音插画的轻小说，京都动画改编为2006年动画与剧场版
-danganronpa_v3:_killing_harmony,3,danganronpa_v3|new_danganronpa_v3|弹丸论破V3 大家的自相残杀新学期|新弹丸论破V3 大家的自相残杀新学期|枪弹辩驳V3,新弹丸论破V3 大家的自相残杀新学期,24993,《弹丸论破》系列第三部正统作，以谎言与真实为主题
+danganronpa_v3:_killing_harmony,3,danganronpa_v3|new_danganronpa_v3|弹丸论破V3 大家的自相残杀新学期|枪弹辩驳V3,新弹丸论破V3 大家的自相残杀新学期,24993,《弹丸论破》系列第三部正统作，以谎言与真实为主题
 voiceroid,3,ボイスロイド,VOICEROID,24401,AHS企划发行、采用AI公司AITalk引擎的文字转语音软件系列，2009年起推出
 pokemon_sun_and_moon,3,pokemon_moon|pokemon_sm|pokemon_sun,宝可梦 太阳／月亮,24307,第七世代宝可梦游戏，2016年发售，舞台为以夏威夷为原型的阿罗拉地区
 reverse:1999,3,backtothefuture1999|reverse1999|重返未来|重返未来1999|重返未来:1999,重返未来：1999,23844,Bluepoch开发的手机RPG，以英国配音与复古神秘学风格为特色
@@ -118,14 +118,14 @@ final_fantasy_vii_remake,3,ff7remake|ffviiremake|finalfantasy7remake|finalfantas
 fate/apocrypha,3,fateapo|fateapocrypha,Fate/Apocrypha,17161,东出祐一郎执笔、近卫乙嗣插画的《Fate》系列轻小说
 fire_emblem_awakening,3,fire_emblem:_kakusei|fire_emblem_kakusei|fireemblemawakening|火焰纹章 觉醒,火焰之纹章 觉醒,16937,《火焰之纹章》系列3DS平台作品，2012年在日本发售
 science_adventure,3,scienceadventure|科学ADV系列|科学冒险系列,科学ADV,16893,5pb.与Nitroplus合作的多媒体科幻企划，含命运石之门等
-nier_(series),3,nier|尼尔系列,尼尔系列,16868,由《龙背上的骑兵》结局延伸出的动作RPG系列，含尼尔、机械纪元与转生
+nier_(series),3,nier,尼尔系列,16868,由《龙背上的骑兵》结局延伸出的动作RPG系列，含尼尔、机械纪元与转生
 pokemon_diamond/pearl/platinum,3,pokemon_diamond|pokemon_diamond_and_pearl|pokemon_dp|pokemon_dpp|pokemon_dppt|pokemon_pearl,宝可梦 钻石／珍珠／白金,16790,第四世代宝可梦游戏，舞台为神奥地区，后推出Switch重制版
 gochuumon_wa_usagi_desu_ka?,3,gochiusa|点兔|请问您今天要来点兔子吗,请问您今天要来点兔子吗？,16773,Koi的四格漫画，描绘咖啡店少女们的日常，已改编为动画
 spy_x_family,3,spy_family|spyfamily|spyxfamily|间谍家家酒,间谍过家家,16770,远藤达哉的漫画，讲述间谍、杀手与超能力者组成的伪家庭
 the_king_of_fighters,3,KOF|kingoffighters|thekingoffighters|格斗之王|格斗天王,拳皇,16703,SNK的格斗游戏系列，集结饿狼传说、龙虎之拳等作品的角色
 nijisanji_en,3,NIJISANJI EN|tarotsanjien|虹EN,彩虹社EN,16676,NIJISANJI的英语分部，2021年5月设立
 arknights:_endfield,3,arknights:endfield|arknightsendfield|endfield|明日方舟终末地|终末地,明日方舟：终末地,16665,《明日方舟》的3D角色扮演衍生游戏，舞台为塔卫二
-touhou_(pc-98),3,东方PC-98|东方Project旧作|东方旧作,东方旧作,16575,东方Project最早在NEC PC-9801平台推出的五部作品
+touhou_(pc-98),3,东方PC-98|东方Project旧作,东方旧作,16575,东方Project最早在NEC PC-9801平台推出的五部作品
 kill_la_kill,3,killlakill|双斩少女,斩服少女,16359,TRIGGER制作、今石洋之执导的2013年原创动画，以战斗与制服为主题
 idolmaster_cinderella_girls_starlight_stage,3,灰姑娘女孩 星光舞台,偶像大师 灰姑娘女孩 星光舞台,16294,灰姑娘女孩的节奏手机游戏，含3D演出
 fate/zero,3,fate_zero,Fate/Zero,16148,虚渊玄执笔的《Fate/stay night》前传小说，讲述十年前的故事
@@ -164,7 +164,7 @@ pokemon_black_2_and_white_2,3,pokemon_b2w2|pokemon_black_2|pokemon_bw2|pokemon_w
 cho_kaguya-hime!,3,chou_kaguya-hime!|cosmic_princess_kaguya!|超かぐや姫！|超时空辉耀姬！,超辉夜姬！,12982,Netflix于2026年1月公开的原创动画电影，由Studio Colorido与STUDIO CHROMATO联合制作，Netflix官方译名《超时空辉耀姬！》
 stardust_crusaders,3,星尘十字军|星辰远征军,星尘斗士,12921,《JOJO的奇妙冒险》第三部，围绕承太郎一行前往埃及的旅程
 fire_emblem_engage,3,fireemblemengage|火焰纹章ENGAGE|火焰纹章 Engage|火焰之纹章 结合,火焰之纹章 Engage,12920,《火焰之纹章》系列第17作，2023年登陆Nintendo Switch
-girls_band_cry,3,Girls Band Cry|girlsbandcry|哭泣少女乐队,哭泣少女乐队,12835,东映动画的原创3DCG乐队动画，主角为刺刺乐队成员，2024年播出
+girls_band_cry,3,Girls Band Cry|girlsbandcry,哭泣少女乐队,12835,东映动画的原创3DCG乐队动画，主角为刺刺乐队成员，2024年播出
 eiyuu_densetsu,3,legend_of_heroes|the_legend_of_heroes|英雄传说系列,英雄传说,12804,日本Falcom开发的角色扮演游戏系列，含《轨迹》系列
 kamen_rider,3,kamenrider|maskedrider|蒙面超人,假面骑士,12760,石森章太郎与东映制作的特摄系列，1971年开播
 rwby,3,红白黑黄,RWBY,12758,Rooster Teeth制作的3DCG动画，舞台为雷姆南特，主角为RWBY小队
@@ -184,7 +184,7 @@ senki_zesshou_symphogear,3,senki_zesshou_symphogear_xv|symphogear|symphogearxd|�
 super_smash_bros.,3,smash_bros|smashbrosultimate|smashultimate|super_smash_bros|super_smash_bros._brawl|super_smash_bros._melee|super_smash_bros._ultimate|super_smash_bros_brawl|super_smash_bros_melee|super_smash_brothers|super_smash_brothers_brawl|super_smash_brothers_melee|supersmashbrosultimate|任天堂大乱斗|大乱斗,任天堂明星大乱斗,11652,樱井政博创作、任天堂发行的跨界对战游戏系列
 hololive_indonesia,3,Hololive Indonesia|holoid|hololive ID|hololive_id|hololiveid|hololiveidart,hololive Indonesia,11324,hololive的印度尼西亚分部，2020年成立
 rozen_maiden,3,rosen_maiden|rozenmaiden|玫瑰少女,蔷薇少女,11259,PEACH-PIT的漫画及同名动画，讲述蔷薇少女人偶争夺蔷薇圣母、成为究极少女「爱丽丝」的战斗
-deltarune,3,Deltarune|deltaruined|三角符文,三角符文,11146,Toby Fox创作的分章节RPG，与《Undertale》世界观相关但设定独立；前两章可免费游玩，第3、4章已于2025年6月5日发售
+deltarune,3,Deltarune|deltaruined,三角符文,11146,Toby Fox创作的分章节RPG，与《Undertale》世界观相关但设定独立；前两章可免费游玩，第3、4章已于2025年6月5日发售
 cardcaptor_sakura,3,card_captor_sakura|cardcaptors|cardcaptorsakura|ccsakura|库洛魔法使|百变小樱,魔卡少女樱,11032,CLAMP的魔法少女漫画与动画，讲述木之本樱收集库洛牌的故事
 tengen_toppa_gurren_lagann,3,gurren_lagann|tengen_toppa_gurren-lagann|天元突破红莲螺岩,天元突破 红莲螺岩,11020,GAINAX制作的2007年原创超级机器人动画，以夸张剧情与巨大机体著称
 onii-chan_wa_oshimai!,3,onimai|别当欧尼酱了,别当欧尼酱了！,10990,猫豆腐的TS搞笑漫画，讲述被妹妹用药变成女孩的男生的日常
@@ -211,7 +211,7 @@ pokemon_legends:_arceus,3,pokemon_legends_arceus|pokemonlegends|宝可梦传说�
 smile_precure!,3,Smile光之美少女!|glitter_force|smile_precure|smile_pretty_cure|smile_pretty_cure!|微笑光之美少女,Smile光之美少女,9452,光之美少女系列第九作，2012年播出，主题为童话
 oshi_no_ko,3,oshinoko|我推的孩子|我推的孩子（无书名号写法）,【我推的孩子】,9384,赤坂明原作、横枪萌果作画的漫画，2020至2024年连载，并有动画与真人影像化
 steins;gate,3,steins_gate|斯坦因之门,命运石之门,9232,5pb.与Nitroplus合作的2009年视觉小说，围绕时间机器展开
-undertale,3,Undertale|undertail|undertaleau|传说之下,传说之下,9232,Toby Fox开发的2015年美国独立角色扮演游戏，以独特美术与音乐闻名
+undertale,3,Undertale|undertail|undertaleau,传说之下,9232,Toby Fox开发的2015年美国独立角色扮演游戏，以独特美术与音乐闻名
 the_legend_of_zelda:_tears_of_the_kingdom,3,tears_of_the_kingdom|tearsofthekingdom|totk|zeldatearsofthekingdom|王国之泪,塞尔达传说 王国之泪,9214,塞尔达传说系列第二十作，旷野之息的续作，2023年登陆Switch
 a.i._voice,3,a.i.voice|aivoice,A.I.VOICE,9133,日本企业推出的语音合成软件，声库包含琴叶姐妹与结月缘等
 helltaker,3,Helltaker,地狱把妹王,9081,波兰开发者vanripper制作的免费解谜游戏，包含恋爱与弹幕要素
@@ -236,7 +236,7 @@ gundam_gquuuuuux,3,gquuuuuux,机动战士高达GQuuuuuuX,8300,Khara与日升共�
 x-men,3,the_uncanny_x-men_(series),X战警,8295,漫威的漫画系列，讲述拥有超能力的变种人与人类共存的世界
 stellive,3,,Stellive,8277,韩国的虚拟主播事务所，2025年被Brave Group收购
 the_hundred_line_-last_defense_academy-,3,hundred_line|最后防卫学园|最终防卫学园|百日战纪|百日战纪-最终防卫学园-|百日战纪 -最终防卫学园-,百日战纪 最终防卫学园,8273,Too Kyo Games企划、Media.Vision开发的冒险与策略RPG，由小高和刚、打越钢太郎共同编剧
-metroid,3,密特罗德|银河战士,密特罗德,8254,任天堂的科幻动作游戏系列，1986年首作问世
+metroid,3,银河战士,密特罗德,8254,任天堂的科幻动作游戏系列，1986年首作问世
 sanrio,3,サンリオ,三丽鸥,8234,日本角色品牌公司，以Hello Kitty等形象与授权商品闻名
 diamond_wa_kudakenai,3,JoJo的奇妙冒险 不灭钻石|diamond_is_unbreakable,不灭钻石,8211,《JOJO的奇妙冒险》第四部，以东方仗助为主角
 high_school_dxd,3,High School DxD|highschool_dxd,恶魔高校D×D,8114,石踏一荣的奇幻后宫轻小说，2008年起连载，讲述恶魔学园故事
@@ -261,7 +261,7 @@ inazuma_eleven_go,3,イナズマイレブンGO,闪电十一人GO,7173,《闪电�
 dead_or_alive,3,doa|生死格斗,死或生,7169,特库摩出品的3D格斗游戏系列，与忍者龙剑传共享世界观
 pokemon_firered_and_leafgreen,3,pokemon_firered|pokemon_fr|pokemon_frlg|pokemon_leafgreen|pokemon_lg,宝可梦 火红／叶绿,7147,第一世代红绿在GBA上的重制版，2004年发售
 little_busters!,3,little_busters|littlebusters!,Little Busters!,7136,Key的视觉小说，讲述一群高中生组建棒球队的青春故事，并有多媒体改编
-library_of_ruina,3,Library of Ruina|library_of_luina|libraryofruina|废墟图书馆,废墟图书馆,7036,Project Moon的卡牌构筑游戏，为《脑叶公司》的直接续作
+library_of_ruina,3,Library of Ruina|library_of_luina|libraryofruina,废墟图书馆,7036,Project Moon的卡牌构筑游戏，为《脑叶公司》的直接续作
 watashi_ga_motenai_no_wa_dou_kangaetemo_omaera_ga_warui!,3,Watamote|no_matter_how_i_look_at_it_it's_you_guys'_fault_i'm_not_popular!|丧女,我不受欢迎，怎么想都是你们的错,7012,谷川ニコ的漫画，描写内向少女黑木智子的日常，2013年动画化
 kaguya-sama_wa_kokurasetai_~tensai-tachi_no_renai_zunousen~,3,kaguya-sama:_love_is_war|辉夜大小姐想让我告白~天才们的恋爱头脑战~|辉夜姬想让人告白,辉夜大小姐想让我告白,7008,赤坂明的漫画，2019年由A-1 Pictures动画化
 kamitsubaki_studio,3,Kamitsubaki|virtual_kaf|神椿,神椿工作室,7000,以音乐与故事为核心的日本创意厂牌，旗下有虚拟歌手
@@ -290,7 +290,7 @@ lobotomy_corporation,3,Lobotomy Corporation|lobcorp|lobotomy_corp|lobotomycorp|l
 clannad,3,团子大家族|小镇家族,CLANNAD,6375,Key的恋爱视觉小说，由京都动画改编为动画
 aikatsu!,3,aikatsu|爱活,偶像活动,6361,万代2012年推出的偶像题材街机卡牌游戏，同年改编为动画
 dandadan,3,DAN DA DAN,胆大党,6350,龙幸伸的漫画，题材融合灵异与外星人，2024年改编为动画
-needy_girl_overdose,3,needy_pic|needy_streamer_overload|needygirloverdose|needystreameroverload|主播女孩重度依赖|超天酱,主播女孩重度依赖,6310,帮助渴望认可的女孩成为网络主播的养成冒险游戏
+needy_girl_overdose,3,needy_pic|needy_streamer_overload|needygirloverdose|needystreameroverload|超天酱,主播女孩重度依赖,6310,帮助渴望认可的女孩成为网络主播的养成冒险游戏
 megami_magazine,3,megami,Megami Magazine,6307,学研每月发行的美少女题材动漫杂志
 fire_emblem:_genealogy_of_the_holy_war,3,fe4|fire_emblem:_seisen_no_keifu|fire_emblem_seisen_no_keifu|火焰纹章 圣战之系谱,火焰之纹章 圣战之系谱,6241,《火焰之纹章》系列第四作，1996年登陆SFC，分两代故事
 phase_connect,3,phase-connect|phaseconnect,Phase Connect,6231,总部位于加拿大的虚拟主播事务所，旗下有英语与日语成员
@@ -325,7 +325,7 @@ hellaverse,3,Hellaverse|Vivziepop宇宙|Vivzieverse|hellaverse_(franchise),地�
 star_wars,3,Star Wars|starwars|星战,星球大战,5742,乔治·卢卡斯创作、卢卡斯影业制作的美国太空歌剧系列
 heartcatch_precure!,3,HeartCatch光之美少女|heartcatch_precure|heartcatch_pretty_cure|heartcatch_pretty_cure!|抓心光之美少女,Heartcatch光之美少女,5659,《光之美少女》系列第7作，2010年播出，以花与心为主题
 flower_knight_girl,3,Flower Knight Girl|flowerknightgirl|フラワーナイトガール,花骑士,5639,DMM运营的以花拟人少女为角色的网页游戏，有成人版本
-fire_emblem:_path_of_radiance,3,FE9|fire_emblem:_souen_no_kiseki|fire_emblem_souen_no_kiseki|火焰之纹章 苍炎之轨迹|火焰纹章 苍炎之轨迹,火焰之纹章 苍炎之轨迹,5612,《火焰之纹章》系列第九作，2005年登陆GameCube
+fire_emblem:_path_of_radiance,3,FE9|fire_emblem:_souen_no_kiseki|fire_emblem_souen_no_kiseki|火焰纹章 苍炎之轨迹,火焰之纹章 苍炎之轨迹,5612,《火焰之纹章》系列第九作，2005年登陆GameCube
 steel_ball_run,3,SBR|Steel Ball Run|steelballrun,飙马野郎,5590,《JOJO的奇妙冒险》第七部，围绕19世纪美国横贯大陆赛马展开
 houseki_no_kuni,3,Land of the Lustrous|housekinokuni|land_of_the_lustrous|宝石の国,宝石之国,5587,市川春子的奇幻漫画，2012年起连载，2017年动画化
 pokemon_ruby/sapphire/emerald,3,pokemon_rs|pokemon_rse|pokemon_ruby|pokemon_ruby_and_sapphire|pokemon_sapphire,宝可梦 红宝石／蓝宝石／绿宝石,5587,第三世代宝可梦游戏，舞台为丰缘地区，后推出重制版
@@ -357,8 +357,8 @@ kouyoku_senki_exs-tia,3,光翼战姬|光翼戦姫エクスティア,光翼战姬
 atelier_ryza,3,Atelier Ryza|莱莎的工作室,莱莎的炼金工房,5125,《炼金工房》系列中以莱莎为主角的秘密三部曲
 sen_no_kiseki_(series),3,Trails of Cold Steel|英雄传说 闪之轨迹|閃之軌跡,闪之轨迹,5096,英雄传说轨迹系列的埃雷波尼亚篇，含闪之轨迹四部作品
 osomatsu-san,3,おそ松さん|小松先生,阿松,5087,为纪念赤冢不二夫诞辰推出的《小松君》续作动画，描绘松野家六胞胎成年后的生活
-koha-ace,3,KOHA-ACE,KOHA-ACE,5074,经验值创作的TYPE-MOON恶搞漫画，以《月姬》琥珀为主角，四格风格
-fire_emblem:_mystery_of_the_emblem,3,FE3|fire_emblem:_monshou_no_nazo|fire_emblem_monshou_no_nazo|火焰之纹章 纹章之谜|火焰纹章 纹章之谜,火焰之纹章 纹章之谜,5065,《火焰之纹章》系列第三作，1994年登陆SFC，分两部篇章
+koha-ace,3,,KOHA-ACE,5074,经验值创作的TYPE-MOON恶搞漫画，以《月姬》琥珀为主角，四格风格
+fire_emblem:_mystery_of_the_emblem,3,FE3|fire_emblem:_monshou_no_nazo|fire_emblem_monshou_no_nazo|火焰纹章 纹章之谜,火焰之纹章 纹章之谜,5065,《火焰之纹章》系列第三作，1994年登陆SFC，分两部篇章
 tsukihime_(remake),3,月姬R|月姬Remake,月姬 重制版,5049,《月姬》重制版，分为表篇「蓝玻璃之月」与里篇「红园的另一侧」（《The other side of red garden》，截至2026年12月发售日仍待定）
 gegege_no_kitarou,3,kitarou_of_the_graveyard|ゲゲゲの鬼太郎|咯咯咯的鬼太郎,鬼太郎,5046,水木茂的妖怪漫画，描绘妖怪少年鬼太郎与伙伴的怪奇故事
 minecraft,3,Minecraft|当个创世神,我的世界,5033,Mojang开发的沙盒建造游戏，玩家在方块世界中生存与创造
@@ -394,7 +394,7 @@ vrchat,3,vr_chat|vrc,VRChat,4525,支持虚拟形象的社交VR游戏，玩家可
 mcdonald's,3,McDonald's|mcdonalds|金拱门,麦当劳,4522,1940年创立的国际快餐连锁企业
 shadowverse,3,Shadowverse|暗影诗章,影之诗,4514,Cygames的电子卡牌游戏，2016年推出，源自巴哈姆特之怒的世界观
 my_little_pony:_friendship_is_magic,3,My Little Pony: Friendship Is Magic|my_little_pony|mylittleponyfriendshipismagic|小马宝莉|彩虹小马：友情就是魔法,小马宝莉：友谊就是魔法,4450,《小马宝莉》第四代电视动画，2010至2019年播出共九季，以暮光闪闪与伙伴们的友谊冒险为主线
-fire_emblem:_the_binding_blade,3,FE6|fire_emblem:_fuuin_no_tsurugi|fire_emblem_fuuin_no_tsurugi|fire_emblem_sword_of_seals|火焰之纹章 封印之剑|火焰纹章 封印之剑,火焰之纹章 封印之剑,4439,《火焰之纹章》系列第六作，2002年3月29日登陆GBA
+fire_emblem:_the_binding_blade,3,FE6|fire_emblem:_fuuin_no_tsurugi|fire_emblem_fuuin_no_tsurugi|fire_emblem_sword_of_seals|火焰纹章 封印之剑,火焰之纹章 封印之剑,4439,《火焰之纹章》系列第六作，2002年3月29日登陆GBA
 os-tan,3,OS-tan|OS拟人|os,OS娘,4438,将操作系统等软件拟人化为少女的角色群
 shining_nikki,3,Shining Nikki|shiningnikki|shiningnikki_sn,闪耀暖暖,4393,Paper Studio开发的换装手机游戏，暖暖系列第四作
 street_fighter_v,3,Street Fighter V|streetfighter5|streetfighterv|快打旋风5,街头霸王5,4381,《街头霸王》系列格斗游戏，2016 年发售
@@ -412,7 +412,7 @@ pokemon_the_series:_sun_&_moon,3,pokemon_sm_(anime)|pokemon_sun_and_moon_(anime)
 fate/strange_fake,3,Fate/strangeFake|Strange Fake|strangefake,Fate/strange Fake,4224,成田良悟执笔、森井しづき插画的《Fate》系列小说与漫画
 avatar_legends,3,Avatar: The Last Airbender|avatar|avatar:_the_last_airbender_(series)|avatarlegends|降世神通：最后的气宗|降世神通：科拉传奇,降世神通系列,4164,尼克儿童频道的动画系列企划，包含《最后的气宗》与《科拉传奇》
 youkai_watch,3,Yo-kai Watch|yo-kai_watch|yokai_watch|妖怪ウォッチ,妖怪手表,4162,LEVEL-5的游戏、动画与漫画多媒体企划，以妖怪为题材
-shingeki_no_bahamut,3,Shingeki no Bahamut|神击的巴哈姆特,神击的巴哈姆特,4158,Cygames的卡牌对战游戏，2011年推出，并有动画改编
+shingeki_no_bahamut,3,Shingeki no Bahamut,神击的巴哈姆特,4158,Cygames的卡牌对战游戏，2011年推出，并有动画改编
 final_fantasy_vi,3,FF6|FFVI|Final Fantasy VI|太空战士VI,最终幻想6,4152,《最终幻想》系列第六作，1994年登陆SFC
 mega_man_zero_(series),3,Megaman Zero|Rockman Zero|mega_man_zero|megaman_zero|megamanzero|rockman_zero|rockmanzero,洛克人Zero,4141,洛克人X系列的后续分支，主角为零
 boruto_(series),3,BORUTO|博人传系列,博人传,4137,火影忍者的续篇与外传系列，讲述鸣人之子博人与他的忍者小队
@@ -432,7 +432,7 @@ fate/hollow_ataraxia,3,Fate hollow ataraxia|Hollow Ataraxia|fate/hollowataraxia|
 sennen_sensou_aigis,3,aigis_the_thousand_year_war|millennium_war_aigis|千年戦争アイギス|千年戰爭Aigis,千年战争Aigis,4009,DMM发行的塔防类网页游戏，有成人向版本
 zombie_land_saga,3,Zombie Land Saga|zombieland_saga|佐賀偶像是傳奇|僵尸乐园佐贺,佐贺偶像是传奇,3996,MAPPA制作的原创动画，七名来自不同时代的少女化为僵尸偶像，为拯救佐贺县组成团体
 dragon_quest_iii,3,Dragon Quest III|dragon_quest_3|勇者斗恶龙III|勇者鬥惡龍3,勇者斗恶龙3,3994,1988年发售的系列第三作，后于北美推出，多次强化重制
-eromanga_sensei,3,ero_manga_sensei|エロマンガ先生|埃罗芒阿老师|情色漫画老师,埃罗芒阿老师,3990,伏见司创作、神崎广插画的轻小说，2017年动画化
+eromanga_sensei,3,ero_manga_sensei|エロマンガ先生|情色漫画老师,埃罗芒阿老师,3990,伏见司创作、神崎广插画的轻小说，2017年动画化
 final_fantasy_xi,3,FF11|Final Fantasy XI|ffxi|final_fantasy_11|最终幻想XI,最终幻想11,3978,《最终幻想》系列首款在线MMORPG，2002年登陆PS2
 koi_suru_kokoro_to_mahou_no_kotoba,3,恋魔法|Koi suru Kokoro to Mahou no Kotoba,恋するココロと魔法のコトバ,3978,Hearts开发的学园恋爱视觉小说，以精灵与魔女的秘密社团为舞台
 alice_gear_aegis,3,Alice Gear Aegis|爱丽丝机甲AEGIS,爱丽丝机甲,3977,Pyramid开发、COLOPL发行的3D射击手机游戏，2018年上线
@@ -440,7 +440,7 @@ evangelion:_3.0_you_can_(not)_redo,3,EVA新剧场版：Q|evangelion_shin_gekijou
 identity_v,3,Identity V|identityv|第5人格,第五人格,3967,网易开发的1v4非对称对抗生存恐怖手机游戏
 hollow_knight,3,Hollow Knight|hollowknight,空洞骑士,3951,Team Cherry开发的2017年2D类银河恶魔城动作游戏
 infinite_stratos,3,IS|IS〈Infinite Stratos〉|无限斯特拉托斯,IS〈无限斯特拉托斯〉,3944,弓弦逸鹤的轻小说，2011年改编为动画
-ultra_series,3,Ultraman|ultraseries|咸蛋超人|咸蛋超人（港）|奥特曼|奥特曼系列|超人力霸王|超人力霸王系列|超人力霸王（台）,奥特曼系列,3927,圆谷制作的特摄系列，讲述光之巨人奥特曼守护地球与宇宙的故事
+ultra_series,3,Ultraman|ultraseries|咸蛋超人|咸蛋超人（港）|奥特曼|超人力霸王|超人力霸王系列|超人力霸王（台）,奥特曼系列,3927,圆谷制作的特摄系列，讲述光之巨人奥特曼守护地球与宇宙的故事
 project_diva_(series),3,Project DIVA|projectdiva|初音未來 名伶計畫,初音未来 歌姬计划（系列）,3911,SEGA的初音未来节奏动作游戏系列，登陆PSP、PSV与PS3
 tales_of_vesperia,3,Tales of Vesperia|宵星传奇（台）,薄暮传说,3910,传说系列第十部母舰作品，2008年登陆Xbox 360，2009年推出PS3加强版
 chuunibyou_demo_koi_ga_shitai!,3,Chuu2Koi|中二病也要谈恋爱！,中二病也要谈恋爱,3871,虎虎的轻小说，京都动画旗下KA Esuma文库出版，2012年动画化
@@ -450,7 +450,7 @@ final_fantasy_ix,3,FF9|Final Fantasy IX|ffix|最终幻想IX,最终幻想9,3803,�
 baldur's_gate,3,Baldur's Gate|博德之门系列|柏德之門（台）,博德之门,3799,基于《龙与地下城》规则的角色扮演游戏系列
 stella_sora,3,Stella Sora|stellasora|ステラソラ,星塔旅人,3795,悠星网络（Yostar）开发的俯视角轻动作冒险Roguelite游戏，2025年上线
 melty_blood,3,Melty Blood|meltyblood|月姬格斗,MELTY BLOOD,3794,TYPE-MOON与French-Bread开发的月姬题材同人格斗游戏
-fire_emblem:_the_sacred_stones,3,FE8|fire_emblem:_seima_no_kouseki|fire_emblem_sacred_stones|fire_emblem_seima_no_kouseki|圣魔之光石|火焰之纹章 圣魔之光石|火焰纹章 圣魔之光石,火焰之纹章 圣魔之光石,3760,《火焰之纹章》系列GBA平台作品《圣魔之光石》
+fire_emblem:_the_sacred_stones,3,FE8|fire_emblem:_seima_no_kouseki|fire_emblem_sacred_stones|fire_emblem_seima_no_kouseki|圣魔之光石|火焰纹章 圣魔之光石,火焰之纹章 圣魔之光石,3760,《火焰之纹章》系列GBA平台作品《圣魔之光石》
 baldur's_gate_3,3,Baldur's Gate 3|baldursgate3|柏德之門3,博德之门3,3759,拉瑞安工作室开发的角色扮演游戏，2023年发售
 samurai_spirits,3,Samurai Shodown|samurai_shodown|サムライスピリッツ,侍魂,3725,SNK的剑戟格斗游戏系列，欧美版名为Samurai Shodown
 zero_no_tsukaima,3,The Familiar of Zero|the_familiar_of_zero|ゼロの使い魔,零之使魔,3708,山口升的奇幻轻小说，插画为兔冢英志，并有四季动画
@@ -466,22 +466,22 @@ the_amazing_digital_circus,3,TADC|The Amazing Digital Circus|amazingdigitalcircu
 mahou_sensei_negima!,3,Negima!|mahou_sensei_negima|negima|魔法先生,魔法老师,3492,赤松健的漫画，讲述少年教师涅吉与31名学生的校园故事，并有多种改编
 mega_man_zx,3,Rockman ZX|megaman_zx|rockman_zx|洛克人ZX系列,洛克人ZX,3489,洛克人Zero系列的后续作品，登陆NDS
 love_and_deepspace,3,Love and Deepspace|loveanddeepspace,恋与深空,3486,叠纸游戏开发的3D恋爱互动手游，2024年上线，含动作战斗玩法
-shinrabanshou,3,shinrabansho|神罗万象|神罗万象Choco|神羅万象,神罗万象,3484,万代推出的食玩卡牌系列，随糖果与威化饼附赠
+shinrabanshou,3,shinrabansho|神罗万象Choco|神羅万象,神罗万象,3484,万代推出的食玩卡牌系列，随糖果与威化饼附赠
 eternal_return:_black_survival,3,Eternal Return|eternal_return|eternalreturn|eternalreturn:blacksurvival|永恒轮回：黑色幸存者,永恒轮回,3480,2023年推出的MOBA与大逃杀混合游戏，改编自手游《黑色幸存者》
 street_fighter_zero_(series),3,Street Fighter Alpha|street_fighter_alpha_1|street_fighter_alpha_2|street_fighter_alpha_3|street_fighter_zero|street_fighter_zero_2|street_fighter_zero_3|street_fighter_zero_i|street_fighter_zero_ii|street_fighter_zero_iii|streetfighteralpha|快打旋风ZERO（台）|街头霸王Alpha,街头霸王ZERO,3478,《街头霸王》的格斗游戏子系列，剧情设定在初代与二代之间，海外名为Alpha
 pokemon_journeys,3,pokemon_swsh_(anime)|寶可夢 旅途|精灵宝可梦 旅途,宝可梦 旅途,3474,宝可梦动画第七部系列，2019年开播，小智游历多个地区
 boruto:_naruto_next_generations,3,BORUTO-火影新世代-|boruto|博人传|火影新世代,博人传 火影次世代,3456,火影忍者的续篇，讲述鸣人之子博人与同伴的成长
 overlord_(maruyama),3,overlord|不死者之王,OVERLORD,3451,丸山黄金创作、so-bin插画的轻小说系列，描写安兹与纳萨力克大坟墓
 final_fantasy_viii,3,FF8|Final Fantasy VIII|ffviii|最终幻想VIII,最终幻想8,3448,《最终幻想》系列第八作，1999年登陆PlayStation
-project_voltage,3,Project VOLTAGE|projectvoltage|宝可梦 feat. 初音未来,宝可梦 feat. 初音未来,3446,宝可梦与初音未来的联动企划，包含18种属性的训练家形象插画与原创歌曲
+project_voltage,3,Project VOLTAGE|projectvoltage,宝可梦 feat. 初音未来,3446,宝可梦与初音未来的联动企划，包含18种属性的训练家形象插画与原创歌曲
 yu-gi-oh!_5d's,3,yugioh_5d's|yuu-gi-ou_5d's|游戏王5DS|遊☆戯☆王5D's,游戏王5D's,3432,《游戏王》动画第三作，以骑乘决斗与同步召唤为特色
 azumanga_daioh,3,Azumanga Daioh|笑园漫画大王|笑园漫画大王（台）,阿兹漫画大王,3405,东清彦的四格漫画，描写女高中生们的日常，2002年改编为动画
 maria-sama_ga_miteru,3,Marimite|maria_watches_over_us|玛莉亚的凝望|玛莉亚的凝望（台）,圣母在上,3400,今野绪雪创作的轻小说，以天主教女校的姐妹制度为背景
 death_note,3,Death Note|deathnote|死亡笔记本|死亡筆記,死亡笔记,3399,大场鸫原作、小畑健作画的漫画，2006年改编动画
 tokyo_ghoul,3,Tokyo Ghoul|tokyoghoul|东京喰种|東京喰種,东京食尸鬼,3398,石田翠创作的黑暗奇幻漫画及动画，以喰种与人类的冲突为主线
 cookie_run:_kingdom,3,Cookie Run: Kingdom|cookie_run_kingdom|cookierunkingdom|冲呀饼干人王国|冲呀饼干人王国上线|冲呀！饼干人：王国|薑餅人王國|饼干人王国,姜饼人王国,3390,2021年发行的《姜饼人》系列动作角色扮演手游，含抽卡要素
-fire_emblem_echoes:_shadows_of_valentia,3,Fire Emblem Echoes|feechoes|fire_emblem_echoes:_mou_hitori_no_eiyuuou|火焰之纹章Echoes 另一位英雄王|火焰纹章回声|火焰纹章Echoes 另一位英雄王,火焰之纹章Echoes 另一位英雄王,3389,《火焰之纹章外传》的3DS重制版
-umamusume:_cinderella_gray,3,赛马娘 Cinderella Gray|赛马娘 芦毛灰姑娘,赛马娘 芦毛灰姑娘,3368,以小栗帽为主角的《赛马娘》漫画，2025年改编为动画
+fire_emblem_echoes:_shadows_of_valentia,3,Fire Emblem Echoes|feechoes|fire_emblem_echoes:_mou_hitori_no_eiyuuou|火焰纹章回声|火焰纹章Echoes 另一位英雄王,火焰之纹章Echoes 另一位英雄王,3389,《火焰之纹章外传》的3DS重制版
+umamusume:_cinderella_gray,3,赛马娘 Cinderella Gray,赛马娘 芦毛灰姑娘,3368,以小栗帽为主角的《赛马娘》漫画，2025年改编为动画
 fate/prototype,3,,Fate/Prototype,3343,奈须蘑菇高中时期创作的《Fate》原型小说，后有前传《苍银的碎片》
 nichijou,3,My Ordinary Life|Nichijou|my_ordinary_life,日常,3339,あらゐけいいち的搞笑漫画，2011年由京都动画改编为动画
 rabbit_hole_(vocaloid),3,ラビットホール|兔子洞,Rabbit Hole,3330,DECO*27创作、初音未来演唱的VOCALOID歌曲，插画由omutatsu绘制
@@ -516,7 +516,7 @@ inuyasha,3,Inuyasha,犬夜叉,3135,高桥留美子的战国奇幻漫画，讲述
 grimms_notes,3,Grimms Notes|グリムノーツ,格林笔记,3133,Genki开发、Square Enix发行的童话题材手机抽卡角色扮演游戏
 yes!_precure_5,3,Yes! Pretty Cure 5|pretty_cure_5|yes!_pretty_cure_5,Yes! 光之美少女5,3125,《光之美少女》系列第四部电视动画，2007年播出，续作为《Yes! 光之美少女5 GoGo!》
 spider-verse,3,蜘蛛人宇宙（台）|蜘蛛侠：平行宇宙|蜘蛛宇宙,蜘蛛侠宇宙,3113,围绕不同宇宙蜘蛛侠展开的蜘蛛侠子系列
-make_heroine_ga_oo_sugiru!,3,Too Many Losing Heroines!|makeine|too_many_losing_heroines!|败北女角太多了|败犬女主太多了|败犬女主太多了!|败犬女主角太多了,败犬女主太多了,3099,雨森焚火创作的恋爱喜剧轻小说，2024年被改编为动画
+make_heroine_ga_oo_sugiru!,3,Too Many Losing Heroines!|makeine|too_many_losing_heroines!|败北女角太多了|败犬女主太多了!|败犬女主角太多了,败犬女主太多了,3099,雨森焚火创作的恋爱喜剧轻小说，2024年被改编为动画
 happinesscharge_precure!,3,Happiness Charge 光之美少女！|HappinessCharge光之美少女|happiness_charge_precure|happiness_charge_precure!|happiness_charge_pretty_cure|happiness_charge_pretty_cure!|happinesscharge_precure|happinesscharge_pretty_cure|happinesscharge_pretty_cure!,Happiness Charge光之美少女,3088,《光之美少女》系列第11作，2014年播出，以恋爱与时尚为主题
 shakugan_no_shana,3,Shakugan no Shana,灼眼的夏娜,3080,高桥弥七郎的轻小说，2005年起由J.C.Staff改编为三季动画
 honkai_gakuen,3,houkai_gakuen,崩坏学园,3064,米哈游的早期手机游戏，讲述少女们在丧尸末日的生存
@@ -530,7 +530,7 @@ dark_souls_i,3,darksouls|darksouls1|黑暗之魂|黑魂1,黑暗之魂1,2988,黑�
 kimi_no_koto_ga_dai_dai_dai_dai_daisuki_na_100-nin_no_kanojo,3,hyakkano|百人女友,超超超超超喜欢你的100个女朋友,2983,中村力斗原作的恋爱喜剧漫画，男主将同时交往100位女友，已改编动画
 gundam_zz,3,ZZ高达|高达ZZ,机动战士高达ZZ,2977,1986年播出的《Z高达》续作，前半段以喜剧风格著称
 brave_witches,3,ブレイブウィッチーズ|Brave Witches,无畏魔女,2963,强袭魔女的外传动画与轻小说，属于World Witches企划
-fate/samurai_remnant,3,Fate/Samurai Remnant|fate/samurairemnant|fate/sr|fatesr|fatesr_art,Fate/Samurai Remnant,2963,Type-Moon与光荣特库摩2023年推出的动作RPG，舞台为江户时代
+fate/samurai_remnant,3,fate/samurairemnant|fate/sr|fatesr|fatesr_art,Fate/Samurai Remnant,2963,Type-Moon与光荣特库摩2023年推出的动作RPG，舞台为江户时代
 mon-musu_quest!,3,monster_girl_quest,勇者大战魔物娘,2963,トロトロレジスタンス的魔物娘题材成人游戏三部曲
 working!!,3,wagnaria!!|working,迷糊餐厅,2958,高津カリノ的四格漫画，以家庭餐厅打工日常为题材
 blue_lock,3,ブルーロック|Blue Lock|蔚蓝监狱,蓝色监狱,2943,金城宗幸原作、野村优介作画的足球漫画，以培育世界第一前锋为题材
@@ -541,7 +541,7 @@ sword_art_online:_alicization,3,,刀剑神域 Alicization,2890,刀剑神域轻�
 m.u.g.e.n,3,mugen_(game),M.U.G.E.N,2884,Elecbyte制作的免费格斗游戏引擎，可导入大量自制角色对战
 my_melody_(series),3,,美乐蒂,2881,三丽鸥以美乐蒂为核心的品牌，含酷洛米等角色
 tales_of_the_abyss,3,テイルズ オブ ジ アビス|Tales of the Abyss|TOA,深渊传说,2876,传说系列第八部母舰作品，讲述贵族少年路克的成长故事
-toji_no_miko,3,katana_maidens|刀使巫女,刀使巫女,2873,以御刀少女讨伐荒魂为主题的多媒体企划，含漫画、动画与手游
+toji_no_miko,3,katana_maidens,刀使巫女,2873,以御刀少女讨伐荒魂为主题的多媒体企划，含漫画、动画与手游
 mob_psycho_100,3,mobpsycho100|路人超能100,灵能百分百,2866,ONE创作的漫画，讲述超能力少年影山茂夫的成长，Bones改编动画
 aria_(manga),3,aria,水星领航员,2842,天野梢的治愈系科幻漫画，描写火星运河上的领航员见习生
 girls'_frontline_neural_cloud,3,girls_frontline_neural_cloud|neural_cloud|neuralcloud|project_neural_cloud|projectneuralcloud|云图计划,少女前线：云图计划,2842,《少女前线》的衍生手游，以人形的心智云图为舞台
@@ -606,7 +606,7 @@ dolphin_wave,3,海豚浪潮|海豚波浪|Dolphin Wave,汹涌海豚,2475,Honey Pa
 steins;gate_0,3,,命运石之门0,2473,《命运石之门》的续作视觉小说，2015年发售
 fire_emblem_warriors:_three_hopes,3,fire_emblem:_three_hopes|fireemblemthreehopes|火焰纹章无双 风花雪月,火焰之纹章无双 风花雪月,2462,《火焰之纹章 风花雪月》的外传无双作品
 zombie_stage,3,血鬼舞台|ZOMST,Zombie Stage,2462,《ALIEN STAGE》的平行世界设定，丧尸化偶像参加比赛，败者的身体部位会被拍卖
-funamusea,3,funamuseum|海底囚人,海底囚人,2458,创作者海底囚人构筑的统一世界观作品群及原创角色
+funamusea,3,funamuseum,海底囚人,2458,创作者海底囚人构筑的统一世界观作品群及原创角色
 under_night_in-birth,3,inbirth|undernightin-birth|undernightinbirth,夜下降生,2444,French-Bread开发、Arc System Works发行的2D格斗游戏
 ijiranaide_nagatoro-san,3,"don't_toy_with_me_miss_nagatoro|please_don't_bully_me_nagatoro|不要欺负我,长瀞同学",不要欺负我，长瀞同学,2443,774的恋爱喜剧漫画，2017年起连载并改编为动画
 cinderella_girls_gekijou,3,灰姑娘女孩剧场,偶像大师 灰姑娘女孩剧场,2441,《偶像大师 灰姑娘女孩》的短篇漫画企划及同名动画
@@ -641,7 +641,7 @@ chaos;child,3,CHAOS;CHILD|chaoschild,混沌之子,2349,5pb.在2014年推出的�
 god_eater,3,God Eater|gods_eater,噬神者,2345,万代南梦宫2010年的PSP动作游戏，玩家讨伐荒神，同年推出加强版
 saga,3,SaGa|沙加系列,沙加,2343,Square Enix开发发行的角色扮演游戏系列
 dengeki_moeoh,3,Dengeki Moeoh|dengeki_moeou|电撃萌王|電擊萌王,电击萌王,2335,《电击大王》的增刊，隔月发行的青年漫画杂志
-gundam_unicorn,3,敢达独角兽|机动战士高达UC|钢弹独角兽,机动战士高达UC,2333,改编自福井晴敏小说的7集OVA，舞台为UC0096年的作品
+gundam_unicorn,3,敢达独角兽|钢弹独角兽,机动战士高达UC,2333,改编自福井晴敏小说的7集OVA，舞台为UC0096年的作品
 digimon_card_game,3,Digimon Card Game|数码暴龙卡牌游戏,数码宝贝卡牌游戏,2328,以数码宝贝为题材的集换式卡牌游戏
 silent_hill_(series),3,Silent Hill|silent_hill|silenthill|沉默之丘,寂静岭（系列）,2327,科乐美开发的生存恐怖游戏系列，舞台为化为异界的美国小镇
 hugtto!_precure,3,Hugtto!光之美少女|hug_it!_precure|hug_it!_pretty_cure|hug_it_precure|hug_it_pretty_cure|hugtto!_pretty_cure|hugtto_precure|hugtto_pretty_cure|拥抱！光之美少女,HUG！光之美少女,2324,光之美少女系列第15作，最后一部在平成时代内完整播毕的电视系列
@@ -677,7 +677,7 @@ heaven's_feel,3,HF|Heaven's Feel|天之衣,天之杯,2213,《Fate/stay night》�
 senran_kagura_shoujo-tachi_no_shin'ei,3,Senran Kagura: Shoujo-tachi no Shin'ei|senran_kagura_shoujo-tachi_no_shinei|少女们的真影,闪乱神乐 少女们的真影,2213,2011年Nintendo 3DS上的闪乱神乐系列首作
 dissidia_final_fantasy,3,Dissidia|纷争,最终幻想 纷争,2208,PSP平台的最终幻想角色对战动作游戏
 final_fantasy_xvi,3,FF16|FFXVI|final_fantasy_16|finalfantasy16|finalfantasyxvi|最终幻想XVI,最终幻想16,2206,《最终幻想》系列第16部正传，回归中世纪奇幻风格
-hachigatsu_no_cinderella_nine,3,八月的灰姑娘9|八月的灰姑娘棒球队,八月的灰姑娘棒球队,2199,角川与Akatsuki的手机游戏，玩家带领女子棒球队，2019年改编动画
+hachigatsu_no_cinderella_nine,3,八月的灰姑娘9,八月的灰姑娘棒球队,2199,角川与Akatsuki的手机游戏，玩家带领女子棒球队，2019年改编动画
 mahou_tsukai_precure!,3,mahou_girls_precure!|witchy_pretty_cure!|魔法つかいプリキュア!|魔法つかいプリキュア|まほプリ|魔法使!光之美少女|魔法使光之美少女|maho_girls_precure|maho_girls_precure!|maho_girls_pretty_cure|maho_girls_pretty_cure!|mahou_girls_precure|mahou_girls_pretty_cure|mahou_girls_pretty_cure!|mahou_tsukai_precure|mahou_tsukai_pretty_cure|mahou_tsukai_pretty_cure!|mahoutsukai_precure|mahoutsukai_precure!|mahoutsukai_pretty_cure|mahoutsukai_pretty_cure!|witchy_precure|witchy_precure!|witchy_pretty_cure,魔法使光之美少女！,2197,东映动画2016年播出的《光之美少女》系列第13作，以魔法与魔女为主题
 lovebrush_chronicles,3,Lovebrush Chronicles|for_all_time|lovebrushchronicles|绘旅人,时空中的绘旅人,2196,网易开发的女性向恋爱手游，玩家扮演美术系新生，2023年推出英文版
 scott_pilgrim_(series),3,scott_pilgrim_vs_the_world|scottpilgrim|歪小子史考特,歪小子斯科特,2194,布莱恩·李·奥马利的漫画系列，讲述多伦多乐队贝斯手的故事
@@ -693,9 +693,9 @@ goblin_slayer!,3,Goblin Slayer|ゴブリンスレイヤー|哥布林杀手（漫
 fuwa_fuwa_cinnamoroll,3,Cinnamoroll|fluffy_fluffy_cinnamoroll|fluffyfluffycinnamoroll|喜拿|大耳狗喜拿|肉桂狗,大耳狗,2156,三丽鸥的玉桂狗品牌及相关漫画，描绘其与伙伴的日常
 shiguang_dailiren,3,Link Click|link_click,时光代理人,2153,哔哩哔哩与BeDream制作的国产动画，讲述能进入照片的两人组
 the_legend_of_hei,3,the_legend_of_luo_xiaohei_(movie)|the_legend_of_hei_2|罗小黑战记|罗小黑战记2,罗小黑战记（电影）,2137,中国动画《罗小黑战记》的剧场版电影系列，2019年与2025年上映，故事时间线早于正片
-va-11_hall-a,3,VA-11 Hall-A|va11halla|瓦尔哈拉|赛博朋克酒保行动,赛博朋克酒保行动,2130,SUKEBAN GAMES开发的赛博朋克调酒题材视觉小说
+va-11_hall-a,3,VA-11 Hall-A|va11halla|瓦尔哈拉,赛博朋克酒保行动,2130,SUKEBAN GAMES开发的赛博朋克调酒题材视觉小说
 senren_banka,3,千恋*万花|千恋万花,千恋＊万花,2125,柚子社的成人向恋爱视觉小说
-counter:side,3,Counter:Side|counter_side|counterside|异界事务所|未来战,异界事务所,2121,Studiobside开发的2D横版抽卡游戏，玩家以CEO身份指挥制裁者
+counter:side,3,Counter:Side|counter_side|counterside|未来战,异界事务所,2121,Studiobside开发的2D横版抽卡游戏，玩家以CEO身份指挥制裁者
 pokemon_the_series:_diamond_and_pearl,3,pokemon_diamond_and_pearl_(anime)|pokemon_dp_(anime)|pokemon_dppt_(anime),宝可梦 钻石与珍珠,2106,宝可梦动画第三部系列，改编自第四世代游戏，舞台为神奥地区
 d.gray-man,3,D.Gray-man|dgray-man,驱魔少年,2101,星野桂的哥特风格漫画，讲述驱魔师与恶魔的战斗
 darker_than_black,3,DTB|Darker than Black|darkerthanblack,黑之契约者,2101,BONES制作、冈村天斋执导的2007年原创动画，围绕契约者展开
@@ -730,13 +730,13 @@ avatar:_the_last_airbender,3,Avatar: The Last Airbender|avatar|avatarthelastairb
 the_legend_of_zelda:_skyward_sword,3,Skyward Sword|skywardsword|萨尔达传说 天空之剑,塞尔达传说 天空之剑,2036,塞尔达传说系列第十六作，剧情时间线最早，舞台为天空之上的村落
 kpop_demon_hunters,3,Kpop Demon Hunters|kpopdemonhunters,K-Pop猎魔人,2034,索尼动画制作的3D动画音乐电影，2025年上线Netflix，讲述偶像组合猎杀恶魔
 seishun_buta_yarou,3,aobuta|aobuta_anime|rascal_does_not_dream_of_bunny_girl_senpai|青春期笨蛋不做兔女郎学姐的梦|青春猪头少年不会梦到兔女郎学姐|青春野狼,青春猪头少年,2029,鸭志田一的轻小说系列，2018年起动画化
-team_fortress_2,3,TF2|teamfortress|teamfortress2|军团要塞|军团要塞2|团队要塞2|絕地要塞2|绝地要塞|绝地要塞2,军团要塞2,2026,Valve开发的多人在线第一人称射击游戏，以九个职业与卡通画风著称
+team_fortress_2,3,TF2|teamfortress|teamfortress2|军团要塞|团队要塞2|絕地要塞2|绝地要塞|绝地要塞2,军团要塞2,2026,Valve开发的多人在线第一人称射击游戏，以九个职业与卡通画风著称
 luigi's_mansion,3,路易吉洋館|路易吉洋馆|路易吉鬼屋,路易吉洋楼,2021,马力欧系列衍生作品，路易吉用吸尘器在鬼屋中捕捉幽灵并营救马力欧
 indie_utaite,3,独立歌い手,独立唱见,2016,不属于任何事务所或组合的独立翻唱歌手
 tales_of_zestiria,3,Tales of Zestiria|时空幻境热情传说|热情传说|熱情傳奇,情热传说,2015,传说系列第十五部母舰作品，狂战传说为其遥远前传
-ib_(kouri),3,Ib|恐怖美术馆,恐怖美术馆,2012,kouri用RPG Maker 2000制作的免费恐怖解谜游戏
+ib_(kouri),3,Ib,恐怖美术馆,2012,kouri用RPG Maker 2000制作的免费恐怖解谜游戏
 dark_souls_iii,3,Dark Souls III|dark_souls_3|darksouls3|黑暗靈魂3|黑魂3,黑暗之魂3,2009,2016年发售的黑暗之魂三部曲终章，含阿里安德尔的灰烬等DLC
-steven_universe,3,Steven Universe|stevenuniverse|史蒂文宇宙|宇宙小子|神脐小卷毛,宇宙小子,2009,Cartoon Network播出的美国动画，讲述半人半宝石少年与宝石战士的冒险
+steven_universe,3,Steven Universe|stevenuniverse|史蒂文宇宙|神脐小卷毛,宇宙小子,2009,Cartoon Network播出的美国动画，讲述半人半宝石少年与宝石战士的冒险
 char's_counterattack,3,逆襲的夏亞|马沙之反击,逆袭的夏亚,2008,1988年上映的高达剧场版动画，舞台为宇宙世纪0093年
 fear_&_hunger_(series),3,Fear & Hunger|恐惧和饥饿,恐惧与饥饿,2002,Miro Haverinen创作的独立生存恐怖RPG系列，含两部作品
 my-hime,3,My-HiME|mai-hime|mai_hime|maihime|my_hime,舞-HiME,2001,日升制作的2004年动画，少女们以HiME之力战斗
@@ -766,7 +766,7 @@ koihime_musou,3,恋姫†夢想|恋姫†无双|恋姫†無双|恋姫无双|恋
 xenosaga,3,ゼノサーガ|异域传说,异度传说,1906,PlayStation 2平台的太空歌剧RPG系列，与《异度装甲》同属异度系列
 dr._stone,3,Dr.STONE|drstone|新石纪,石纪元,1901,稻垣理一郎原作、Boichi作画的漫画，2019年改编动画
 mother_2,3,EarthBound|mother2,地球冒险2,1899,1994年发行的SFC角色扮演游戏，日文副题基格的逆袭
-nu_carnival,3,NU: Carnival|neoncarnival|nu:carnival|nucarnival|新世界狂欢|新世界狂歡,新世界狂欢,1899,18禁BL手机游戏，融合回合制战斗、抽卡与视觉小说玩法
+nu_carnival,3,NU: Carnival|neoncarnival|nu:carnival|nucarnival|新世界狂歡,新世界狂欢,1899,18禁BL手机游戏，融合回合制战斗、抽卡与视觉小说玩法
 metaphor:_refantazio,3,metaphor|metaphorrefantazio|暗喻幻想：ReFantazio|隐喻幻想,暗喻幻想,1895,Atlus开发的角色扮演游戏，由Persona团队制作
 phantom_of_the_kill,3,Phantom of the Kill|杀戮魅影,杀戮幻影,1894,以传说武器拟人化少女为主角的在线RPG，2014至2024年运营
 beatmania_iidx,3,IIDX|beatmania|beatmaniaiidx|弐寺,beatmania IIDX,1889,科乐美的街机音乐游戏，1999年推出，使用七键与转盘操作
@@ -787,18 +787,18 @@ call_of_duty:_modern_warfare_2,3,CoD MW2|决胜时刻：现代战争2,使命召�
 pangya,3,PangYa|魔法飛球,魔法飞球,1837,韩国2004年推出的线上高尔夫游戏系列，以可爱角色与幻想舞台为特色
 aldnoah.zero,3,アルドノア・ゼロ,ALDNOAH.ZERO,1835,虚渊玄原案、青木英执导、A-1 Pictures制作的机战动画，2014年播出
 tears_of_themis,3,Tears of Themis|tearsofthemis,未定事件簿,1834,米哈游开发的女性向恋爱推理游戏，玩家扮演律师
-world_flipper,3,World Flipper|ワーフリ|世界弹射物语|弹射世界,世界弹射物语,1832,Cygames与Citail开发的弹珠台幻想战斗手游，2024年停服
+world_flipper,3,World Flipper|ワーフリ|弹射世界,世界弹射物语,1832,Cygames与Citail开发的弹珠台幻想战斗手游，2024年停服
 grisaia_(series),3,GRISAIA|灰色三部曲,灰色系列,1831,Frontwing的成人向视觉小说系列，含《灰色的果实》《迷宫》《乐园》
 nier,3,nier_gestalt|nier_replicant|尼尔伪装者,尼尔,1831,Cavia开发、Square Enix于2010年发行的动作RPG，日本版分为NieR Gestalt（Xbox 360）和NieR Replicant（PS3）
 armored_core,3,Armored Core|机战佣兵,装甲核心,1828,FromSoftware的机甲动作游戏系列，玩家驾驶可高度改装的AC
-shironeko_project,3,Shironeko Project|white_cat_project|白猫计划|白貓Project,白猫计划,1826,COLOPL的智能手机动作RPG，2014年上线，以单手操作冒险为特色
+shironeko_project,3,Shironeko Project|white_cat_project|白貓Project,白猫计划,1826,COLOPL的智能手机动作RPG，2014年上线，以单手操作冒险为特色
 hataraku_saibou,3,Cells at Work!|cells_at_work|hatarakusaibou|工作細胞,工作细胞,1825,清水茜的漫画，将人体细胞拟人化，2018年由David Production动画化
 atelier_arland_(series),3,アーランドの錬金術士|「アーランド」シリーズ|亚兰德系列,亚兰德的炼金工房系列,1822,Gust《炼金工房》系列的亚兰德四部曲，由岸田梅尔担任角色设计
 pokemon:_let's_go_pikachu!_and_let's_go_eevee!,3,pokemon:_let's_go_eevee!|pokemon:_let's_go_pikachu!|pokemon_lgpe,宝可梦 Let's Go 皮卡丘／Let's Go 伊布,1820,Switch上的宝可梦游戏，以关都地区为舞台重制黄版，可与宝可梦GO联动
 nintendo,3,老任,任天堂,1819,1889年以花札起家的日本游戏公司，开发Switch等主机与马力欧、塞尔达等系列
 saki_achiga-hen,3,saki_achiga_hen|咲-Saki- 阿知贺篇|天才麻將少女 阿知賀篇,天才麻将少女 阿知贺篇,1819,《天才麻将少女》的外传漫画与动画，以阿知贺女子麻将部为主角
 powerpuff_girls,3,The Powerpuff Girls|powerpuffgirls|the_powerpuff_girls,飞天小女警,1818,卡通频道播出的美国动画，讲述三位超能力小女孩打击犯罪
-dragalia_lost,3,Dragalia Lost|失落的龍絆|失落的龙约|龙约,失落的龙约,1817,任天堂与Cygames合作的手游角色扮演游戏，2018年上线
+dragalia_lost,3,Dragalia Lost|失落的龍絆|龙约,失落的龙约,1817,任天堂与Cygames合作的手游角色扮演游戏，2018年上线
 kizuna_ai_inc.,3,a.i._channel|kizuna_live|绊爱,Kizuna AI Inc.,1810,日本公司Activ8旗下的子公司，负责运营虚拟主播绊爱
 suzumiya_haruhi_no_shoushitsu,3,The Disappearance of Haruhi Suzumiya|nagato_yuki_(shoushitsu)|suzumiya_haruhi_(shoushitsu)|the_disappearance_of_suzumiya_haruhi|涼宮春日的消失,凉宫春日的消失,1810,《凉宫春日》系列轻小说第四卷，2010年改编为剧场版动画
 snk,3,新日本企划,SNK,1809,日本游戏公司，以Neo Geo主机与拳皇、合金弹头等作品闻名
@@ -852,7 +852,7 @@ fortnite,3,要塞英雄,堡垒之夜,1691,Epic Games的免费第三人称射击�
 doukyuusei_(series),3,同级生,同级生（系列）,1690,ELF的恋爱养成游戏系列，被视为该类游戏的早期代表
 shadow_slave,3,,暗影奴隶,1688,Guiltythree的网络小说，描写主角在异世界成为奴隶后的成长
 rewrite,3,,Rewrite,1687,Key开发的视觉小说，为Key第9作，2012年推出Fan Disc
-ruri_no_houseki,3,ruri's_jewels|ruri_rocks|琉璃的宝石,琉璃的宝石,1682,涩谷圭一郎的矿物与地质题材漫画，2025年夏改编为动画
+ruri_no_houseki,3,ruri's_jewels|ruri_rocks,琉璃的宝石,1682,涩谷圭一郎的矿物与地质题材漫画，2025年夏改编为动画
 chrono_trigger,3,Chrono Trigger|chronotrigger|超时空之轮,时空之轮,1679,1995年在SFC推出的角色扮演游戏，堀井雄二、坂口博信与鸟山明参与制作
 shoujo_kakumei_utena,3,revolutionary_girl_utena|revolutionarygirlutena|少女革命欧蒂娜,少女革命,1678,Be-Papas原作的跨媒体企划，漫画由齐藤千穗作画，电视动画于1997年播出，描写少女天上欧蒂娜的决斗
 tales_of_berseria,3,绯夜传说,狂战传说,1678,传说系列第十六部母舰作品，为情热传说的遥远前传
@@ -863,7 +863,7 @@ katekyo_hitman_reborn!,3,katekyo_hitman_reborn|reborn!|家庭教师HITMAN REBORN
 monster_strike,3,,怪物弹珠,1664,2013年上线的手机弹珠对战角色扮演游戏，有动画改编
 wixoss,3,,WIXOSS,1664,Takara Tomy的卡牌游戏及相关多媒体企划，含多部动画
 star_fox,3,Star Fox|starfox,星际火狐,1663,宫本茂创作、任天堂发行的轨道射击与空战动作游戏系列
-one_piece_card_game,3,one_piece_tcg|one_piece_trading_card_game|航海王卡牌游戏,航海王卡牌游戏,1660,万代推出的《航海王》集换式卡牌游戏
+one_piece_card_game,3,one_piece_tcg|one_piece_trading_card_game,航海王卡牌游戏,1660,万代推出的《航海王》集换式卡牌游戏
 atelier_mysterious_(series),3,不思議の錬金術士|不思議の錬金術士トリロジー|「不思議」シリーズ|不可思议系列,不可思议的炼金工房系列,1659,Gust《炼金工房》系列的不可思议四部曲，由NOCO与ゆーげん担任角色设计
 katawa_shoujo,3,Katawa Shoujo,片轮少女,1658,2012年发布的以残障高中生寄宿学校为舞台的美少女视觉小说
 final_fantasy_xiii,3,FF13|ffxiii|最终幻想ⅩⅢ,最终幻想13,1656,《最终幻想》系列第十三作，以雷霆为主角
@@ -886,11 +886,11 @@ tongari_boushi_no_atelier,3,witch_hat_atelier|witchhatatelier|Δ帽子|尖帽子
 yama_no_susume,3,encouragement_of_climb|登山少女,向山进发,1626,しろ的登山题材漫画，2011年开始连载，并有动画改编
 hades_(series),3,Hades|hades_(game)|hadesgame|黑帝斯,哈迪斯,1623,Supergiant Games以希腊神话为题材的动作roguelite游戏系列
 comiket_106,3,C106,Comic Market 106,1621,Comic Market第106届同人志即卖会，2025年8月16-17日举办
-nige_jouzu_no_wakagimi,3,The Elusive Samurai|nigejozu_no_wakagimi|nigewaka|the_elusive_samurai|擅长逃跑的少主|擅长逃跑的殿下,擅长逃跑的少主,1612,松井优征的漫画，2021年起连载于周刊少年Jump，2024年改编动画
+nige_jouzu_no_wakagimi,3,The Elusive Samurai|nigejozu_no_wakagimi|nigewaka|the_elusive_samurai|擅长逃跑的殿下,擅长逃跑的少主,1612,松井优征的漫画，2021年起连载于周刊少年Jump，2024年改编动画
 youtube,3,youtu.be|youtube.com|优兔|油管,YouTube,1607,2005年创立的美国视频分享网站，2006年被Google收购
 sd_gundam,3,SD钢弹,SD高达,1606,将高达机体与角色Q版化的高达分支系列
 to_heart,3,ToHeart,To Heart（初代）,1605,Aquaplus/Leaf1997年发售的成人向恋爱视觉小说，有主机版与动画改编
-the_legend_of_zelda:_a_link_between_worlds,3,塞尔达传说 三角力量2|塞尔达传说 众神的三角神力2|萨尔达传说 众神的三角神力2,塞尔达传说 众神的三角神力2,1603,塞尔达传说系列第十七作，2013年登陆3DS，为众神的三角神力的直接续作
+the_legend_of_zelda:_a_link_between_worlds,3,塞尔达传说 三角力量2|萨尔达传说 众神的三角神力2,塞尔达传说 众神的三角神力2,1603,塞尔达传说系列第十七作，2013年登陆3DS，为众神的三角神力的直接续作
 the_coffin_of_andy_and_leyley,3,The Coffin of Andy and Leyley|andyandleyley|thecoffinofandyandleyley|安迪与蕾蕾的棺材,安迪和蕾蕾的棺材,1602,Nemlei制作的2023年恐怖角色扮演游戏，讲述兄妹间的扭曲关系
 high_school_fleet,3,HAIFURI|hai-furi|青春波纹,高校舰队,1599,Aniplex与Production IMS的2016年原创动画，讲述少女们驾驶舰艇的故事
 sword_art_online:_code_register,3,SAO Code Register|刀剑神域 密码纪录者,刀剑神域 Code Register,1598,2014年面向iOS与Android的手机游戏，为刀剑神域系列衍生卡牌战斗作品
@@ -909,9 +909,9 @@ no_game_no_life,3,NGNL|No Game No Life,游戏人生,1560,榎宫祐的轻小说�
 pani_poni_dash!,3,Pani Poni Dash!|pani_poni|pani_poni_dash|paniponidash|嬉皮笑园,不可思议的教室,1559,SHAFT制作的搞笑动画，以11岁高中教师与学生的荒诞日常为题材
 kuroshitsuji,3,Black Butler|black_butler,黑执事,1558,枢梁创作的漫画，讲述恶魔执事与少爷夏尔，2006年起连载并改编动画
 donkey_kong_(series),3,Donkey Kong|donkeykong|森喜刚,大金刚,1553,任天堂以猩猩大金刚为主角的游戏系列
-osomatsu-kun,3,小松君,小松君,1553,赤冢不二夫的搞笑漫画，1962年起在周刊少年Sunday连载
-kuro_no_kiseki_i,3,trails_through_daybreak|英雄传说 黎之轨迹|黎之轨迹|黎之轨迹I,英雄传说 黎之轨迹,1550,轨迹系列卡尔瓦德篇首作，2021年发售，英文名Trails Through Daybreak
-medalist_(manga),3,Medalist|舞冰的祈愿|金牌得主,舞冰的祈愿,1550,以花样滑冰为题材的漫画，2025年冬季被改编为动画
+osomatsu-kun,3,,小松君,1553,赤冢不二夫的搞笑漫画，1962年起在周刊少年Sunday连载
+kuro_no_kiseki_i,3,trails_through_daybreak|黎之轨迹|黎之轨迹I,英雄传说 黎之轨迹,1550,轨迹系列卡尔瓦德篇首作，2021年发售，英文名Trails Through Daybreak
+medalist_(manga),3,Medalist|金牌得主,舞冰的祈愿,1550,以花样滑冰为题材的漫画，2025年冬季被改编为动画
 super_robot_wars_original_generation,3,Super Robot Wars OG|超级机器人大战原创世纪,超级机器人大战OG,1537,汇集《机战》系列原创角色与机体的子系列
 tenshi_souzou_re-boot!,3,tenshi_souzou|天使骚骚RE-BOOT!,天使☆骚骚 RE-BOOT!,1536,柚子社2023年发售的成人恋爱冒险游戏，为其第12部作品
 eve_online,3,EVE|EVE Online|eveonline,星战前夜,1534,冰岛CCP Games开发的科幻MMORPG，所有玩家共享新伊甸宇宙
@@ -930,9 +930,9 @@ final_fantasy_xii,3,FF12|ffxii|最终幻想Ⅻ,最终幻想12,1513,《最终幻�
 7th_dragon_(series),3,7th Dragon,第七龙神系列,1510,世嘉发行的角色扮演游戏系列，包含第七龙神2020与III等作品
 the_great_ace_attorney,3,The Great Ace Attorney|dai_gyakuten_saiban|thegreataceattorney|大逆転裁判,大逆转裁判,1510,卡普空发行的逆转裁判前传系列，舞台为维多利亚时代的英国
 aikatsu_stars!,3,aikatsustars|偶像学园Stars!,偶像活动Stars!,1509,偶像活动系列的另一条时间线作品，以四星学园为舞台
-cookie_run:_ovenbreak,3,Cookie Run: OvenBreak|cookie_run_ovenbreak|cookierunovenbreak|ovenbreak|跑跑姜饼人：烤箱大逃亡,跑跑姜饼人：烤箱大逃亡,1507,《姜饼人》系列主体作，2016年上线的多人在线横版跑酷游戏
+cookie_run:_ovenbreak,3,Cookie Run: OvenBreak|cookie_run_ovenbreak|cookierunovenbreak|ovenbreak,跑跑姜饼人：烤箱大逃亡,1507,《姜饼人》系列主体作，2016年上线的多人在线横版跑酷游戏
 the_moon_studio,3,pinky_pop_hepburn_official,THE MOON STUDIO,1507,虚拟主播辉夜月与插画师Mika Pikazo于2018年共同创立的创意工作室
-danganronpa_3:_the_end_of_hope's_peak_high_school_-_despair_arc,3,ダンガンロンパ3絶望編|弹丸论破3 绝望篇,弹丸论破3 绝望篇,1506,动画《弹丸论破3》的篇章之一，讲述希望之峰学园第77期生堕入绝望的经过
+danganronpa_3:_the_end_of_hope's_peak_high_school_-_despair_arc,3,ダンガンロンパ3絶望編,弹丸论破3 绝望篇,1506,动画《弹丸论破3》的篇章之一，讲述希望之峰学园第77期生堕入绝望的经过
 senran_kagura_shinovi_versus,3,,闪乱神乐 少女们的证明,1506,2013年PlayStation Vita上的闪乱神乐系列动作游戏
 starbucks,3,,星巴克,1506,美国的国际连锁咖啡店品牌
 shugo_chara!,3,Shugo Chara!|shugo_chara|shugo_kyara|shugo_kyara!|守护甜心!,守护甜心,1503,PEACH-PIT的漫画，描写少女亚梦与守护甜心的故事，并有动画改编
@@ -974,7 +974,7 @@ sen_no_kiseki_iii,3,sen_no_kiseki_3|trails_of_cold_steel_iii|英雄传说 闪之
 soulworker,3,soul_worker,灵魂行者,1437,韩国Lion Games开发的动漫风格免费动作MMORPG
 blend_s,3,Blend S,调教咖啡厅,1430,中山幸的四格漫画，2017年改编为动画，舞台是属性咖啡厅
 the_king_of_fighters_xv,3,拳皇XV|格斗天王15,拳皇15,1428,拳皇系列第十五作，2022年发售
-comiket_103,3,C103|Comic Market 103,Comic Market 103,1426,Comic Market第103届同人志即卖会，2023年12月30-31日举办
+comiket_103,3,C103,Comic Market 103,1426,Comic Market第103届同人志即卖会，2023年12月30-31日举办
 gundam_build_divers,3,钢弹创斗者 潜网大战,高达创形者,1426,2018年播出的高达系列动画，以VR网络世界为舞台的钢普拉对战
 gundam:_hathaway's_flash,3,gundam_brilliant_hathaway|gundam_hathaway's_flash,机动战士高达 闪光的哈萨维,1425,UC时间线的小说及动画剧场版，讲述哈萨维领导反联邦组织
 douluo_dalu,3,,斗罗大陆,1424,唐家三少创作的中国玄幻小说，改编有动画与漫画
@@ -997,7 +997,7 @@ vividred_operation,3,ビビッドレッド・オペレーション,Vividred Oper
 gekkan_shoujo_nozaki-kun,3,monthly_girls'_nozaki-kun|月刊少女野崎同学,月刊少女野崎君,1385,椿泉的漫画，描绘少女漫画家野崎与同伴的搞笑日常，2014年改编动画
 overwatch_2,3,斗阵特攻2,守望先锋2,1382,暴雪2022年推出的续作，改为5v5并加入PvE模式内容
 azure_striker_gunvolt,3,苍蓝雷霆钢伏特,苍蓝雷霆 钢伏特,1381,Inti Creates的横版动作游戏系列，为《洛克人Zero》的精神续作
-shuuniichido_classmate_wo_kau_hanashi,3,shuukura|一周一次买下同班同学的那些事|我买下了与她的每周密会,一周一次买下同班同学的那些事,1381,羽田宇佐的百合轻小说，描写宫城与仙台之间以金钱维系的关系
+shuuniichido_classmate_wo_kau_hanashi,3,shuukura|我买下了与她的每周密会,一周一次买下同班同学的那些事,1381,羽田宇佐的百合轻小说，描写宫城与仙台之间以金钱维系的关系
 monitoring_(vocaloid),3,モニタリング,Monitoring,1380,DECO*27创作、初音未来演唱的VOCALOID歌曲
 street_fighter_ii_(series),3,street_fighter_ii|street_fighter_ii'_turbo:_hyper_fighting|streetfighter2|streetfighterii|super_street_fighter_ii:_the_new_challengers|super_street_fighter_ii_turbo_hd_remix|super_street_fighter_ii_x|快打旋风2,街头霸王2,1374,Capcom 1991年推出的《街头霸王》第二作，奠定现代格斗游戏基础
 getsuyoubi_no_tawawa,3,,星期一的丰满,1373,比村奇石在推特连载的插画与无声漫画，为周一上班族提供福利
@@ -1011,7 +1011,7 @@ girls_und_panzer_senshadou_daisakusen!,3,,少女与战车 战车道大作战,136
 xenogears,3,,异度装甲,1357,史克威尔1998年推出的PS平台RPG，异度系列的源头作品
 gravity_falls,3,gravityfalls,怪诞小镇,1353,Alex Hirsch创作的美国动画，讲述双胞胎在奇异小镇的暑假冒险
 nanatsu_no_taizai,3,the_seven_deadly_sins_(series)|七原罪,七大罪,1351,铃木央的漫画，2012年起在周刊少年Magazine连载
-pretty_rhythm,3,prettyrhythm|星光少女|美妙旋律,美妙旋律,1348,Takara Tomy的街机节奏换装游戏，并衍生出动画与漫画
+pretty_rhythm,3,prettyrhythm|星光少女,美妙旋律,1348,Takara Tomy的街机节奏换装游戏，并衍生出动画与漫画
 dragon_ball_super_broly,3,七龙珠超 布罗利,龙珠超：布罗利,1347,2018年上映的龙珠剧场版第20作，布罗利正式进入正史
 marvel_vs._capcom,3,marvel_vs_capcom|marvelvscapcom|漫威VS卡普空,漫威 vs. 卡普空,1347,卡普空与漫威合作的交叉格斗游戏系列
 mega_man_zx_advent,3,rockman_zx_advent|洛克人ZX Advent,洛克人ZX：降临,1346,洛克人ZX的直接续作，登陆NDS
@@ -1019,12 +1019,12 @@ sekaiju_no_meikyuu_3,3,etrian_odyssey_iii|世界树迷宫III 星海的来访者,
 dragon_quest_viii,3,dq8|dragon_quest_8|勇者斗恶龙VIII,勇者斗恶龙8,1341,2004年登陆PS2的系列第八作，后移植手机
 resident_evil_3:_nemesis,3,biohazard_3|resident_evil_3|恶灵古堡3,生化危机3：复仇女神,1341,系列第3作，1999年发售，追迹者Nemesis登场
 drag-on_dragoon,3,Drag-on Dragoon|drakengard|ドラッグオンドラグーン,龙背上的骑兵（系列）,1338,史克威尔艾尼克斯的动作角色扮演系列，以多结局与压抑剧情闻名
-nijisanji_kr,3,彩虹社KR,彩虹社KR,1333,NIJISANJI的韩国分部，2022年4月并入日本本部
+nijisanji_kr,3,,彩虹社KR,1333,NIJISANJI的韩国分部，2022年4月并入日本本部
 non_non_biyori,3,悠悠哉哉少女日和,悠哉日常大王,1330,あっと的漫画，2013年起由Silver Link改编动画，描绘乡下学校的日常
 majo_no_takkyuubin,3,kiki's_delivery_service|小魔女限时专送|魔女宅,魔女宅急便,1329,宫崎骏执导的1989年动画电影，改编自角野荣子的儿童小说
 aa_megami-sama,3,ah_my_goddess|oh_my_goddess|幸运女神,我的女神,1326,藤岛康介的漫画，讲述大学生与女神贝露丹迪的同居生活
 ichigo_mashimaro,3,strawberry_marshmallow|苺ましまろ,草莓棉花糖,1325,ばらスィー的日常漫画，讲述小学生与姐姐的日常
-comiket_102,3,C102|Comic Market 102,Comic Market 102,1322,Comic Market第102届同人志即卖会，2023年8月12-13日举办
+comiket_102,3,C102,Comic Market 102,1322,Comic Market第102届同人志即卖会，2023年8月12-13日举办
 taimanin_asagi,3,,对魔忍浅葱,1322,对魔忍系列的首部作品，2005年发售，后有续作与前传
 helios_rising_heroes,3,,Helios Rising Heroes,1320,日本推出的女性向英雄题材手机游戏，以多名英雄角色为卖点
 spongebob_squarepants_(series),3,spongebob|spongebob_squarepants|spongebobsquarepants,海绵宝宝,1318,Stephen Hillenburg创作、尼克儿童频道播出的美国动画
@@ -1080,11 +1080,11 @@ kimi_kiss,3,kimikiss,君吻,1228,Enterbrain开发、高山箕犀负责角色设�
 hokuto_no_ken,3,fist_of_the_north_star|北斗之拳,北斗神拳,1224,武论尊原作、原哲夫作画的末世格斗漫画，1983年起在《周刊少年Jump》连载
 puyopuyo_quest,3,魔法气泡Quest,噗哟噗哟Quest,1224,2013年推出的系列手机抽卡游戏，玩法类似智龙迷城
 tensei_oujo_to_tensai_reijou_no_mahou_kakumei,3,magirevo|tenten_kakumei|転天|转天|转生公主与天才千金的魔法革命|转生王女和天才千金的魔法革命,转生王女与天才千金的魔法革命,1221,鸦ぴえろ创作的百合轻小说，2023年改编为电视动画
-all_wishes_come_true!,3,八仙|八仙!|AllWishesComeTrue|BaXian|awct,八仙,1218,牟正洋编剧执导的2026年中国奇幻冒险动画电影
+all_wishes_come_true!,3,八仙!|AllWishesComeTrue|BaXian|awct,八仙,1218,牟正洋编剧执导的2026年中国奇幻冒险动画电影
 busou_shinki,3,武装神姫,武装神姬,1218,科乐美推出的可动模型系列，以15厘米高的可动素体为特色
 ikizulive!_love_live!_bluebird,3,ikizulive! love live! bluebird|lovelive!bluebird|イキヅライブ,Love Live! Bluebird,1214,Love Live!系列第六个企划，2025年开始活动
 the_king_of_fighters_xiv,3,格斗天王14,拳皇14,1212,拳皇系列第十四作，首次采用全3D渲染画面
-2channel,3,2ch|5ch|5channel,2ch,1210,日本大型匿名网络论坛，2014年分裂，2017年主体站点改称5ch
+2channel,3,5ch|5channel,2ch,1210,日本大型匿名网络论坛，2014年分裂，2017年主体站点改称5ch
 kai_no_kiseki,3,英雄传说 界之轨迹,界之轨迹,1209,《英雄传说》系列卡尔瓦德篇的第三作，2024年发售
 sound_voltex,3,sdvx|sound voltex|soundvoltex,SOUND VOLTEX,1209,Konami的街机音乐游戏系列，以旋钮与长条操作为特色
 dota_(series),3,dota|刀塔,Dota,1207,源自魔兽争霸3地图Defense of the Ancients的系列，含Dota 2
@@ -1151,7 +1151,7 @@ sen_to_chihiro_no_kamikakushi,3,spirited_away|神隐少女,千与千寻,1108,宫
 brand_new_animal,3,Brand New Animal|动物新世代,BNA,1106,Studio Trigger制作的2020年动画，舞台是兽人与人类共存的世界
 disneyland,3,disneyland_paris|disneysea|hong_kong_disneyland|tokyo_disneyland|tokyo_disneysea|上海迪士尼乐园|迪斯尼乐园|香港迪士尼乐园,迪士尼乐园,1105,迪士尼在全球经营的系列主题乐园，含加州与东京等
 fukumoto_mahjong,3,,福本麻将,1104,福本伸行创作的麻将题材漫画作品群，包括《斗牌传说》等
-kirby_and_the_forgotten_land,3,kirbyandtheforgottenland|kirbyforgottenland|星之卡比 探索发现,星之卡比 探索发现,1104,系列首款3D化的卡比游戏，2022年登陆Switch，卡比在遗忘之地营救瓦豆鲁迪
+kirby_and_the_forgotten_land,3,kirbyandtheforgottenland|kirbyforgottenland,星之卡比 探索发现,1104,系列首款3D化的卡比游戏，2022年登陆Switch，卡比在遗忘之地营救瓦豆鲁迪
 arms_(game),3,arms,ARMS,1103,任天堂Switch的格斗游戏，角色以可伸缩的手臂作战
 black_souls_2,3,blacksouls2|blacksoulsii|黑色灵魂2,Black Souls 2,1103,Black Souls系列续作，以爱丽丝梦游仙境的黑暗重构为题材
 "don't_say_""lazy""",3,don't_say_lazy,"Don't say ""lazy""",1102,《轻音少女》第一季片尾曲，由放学后茶会演唱
@@ -1166,9 +1166,9 @@ aika_(series),3,AIKa,海底娇娃蓝华,1094,Studio Fantasia制作的动画系�
 kamen_rider_w,3,假面骑士Double|幪面超人W,假面骑士W,1094,平成假面骑士第11作，2009年播出
 shin_megami_tensei_v,3,Shin Megami Tensei V|shinmegamitenseiv|真5|真女神转生5,真·女神转生V,1094,真女神转生系列第五作，2021年发售于Nintendo Switch
 charlotte_(anime),3,Charlotte|Charlotte（夏洛特）,夏洛特,1092,P.A. Works与Aniplex制作、麻枝准编剧的2015年动画
-little_witch_nobeta,3,Little Witch Nobeta|littlewitchnobeta|小女巫诺贝塔|小魔女诺贝塔,小魔女诺贝塔,1092,Pupuya Games开发的动作角色扮演游戏，以高难度著称
+little_witch_nobeta,3,Little Witch Nobeta|littlewitchnobeta|小女巫诺贝塔,小魔女诺贝塔,1092,Pupuya Games开发的动作角色扮演游戏，以高难度著称
 moomin,3,Moomins|噜噜米|小肥肥一族,姆明,1092,芬兰作家托芙·扬松创作的姆明家族系列，含小说与动画
-tenchi_muyou!,3,Tenchi Muyo|tenchi_muyo|tenchi_muyou|天地无用|天地无用！,天地无用,1092,梶岛正树创作的日本多媒体企划，含OVA、动画与漫画，以魉皇鬼系列为主线
+tenchi_muyou!,3,Tenchi Muyo|tenchi_muyo|tenchi_muyou|天地无用！,天地无用,1092,梶岛正树创作的日本多媒体企划，含OVA、动画与漫画，以魉皇鬼系列为主线
 miraculous_ladybug,3,ladybug|miraculousladybug|奇迹少女|瓢虫少女,瓢虫雷迪,1089,法国Zagtoon与日本东映合作的魔法少女超级英雄动画
 sekaiju_no_meikyuu_1,3,Etrian Odyssey|etrian_odyssey_i|世界树迷宫1,世界树迷宫,1089,2007年Nintendo DS上的系列首作，由Atlus开发
 devil_survivor_(series),3,Devil Survivor,恶魔幸存者,1087,女神转生系列衍生策略角色扮演游戏，登陆DS与3DS
@@ -1183,7 +1183,7 @@ idol_wars,3,,偶像大战,1073,2015年至2026年运营的偶像养成卡牌页�
 cthulhu_mythos,3,lovecraft|克苏鲁神话体系|洛夫克拉夫特神话,克苏鲁神话,1072,洛夫克拉夫特创作并由后继作家共同扩写的宇宙恐怖共享世界观
 halo_(series),3,Halo|halo_(game)|halospotlight|最后一战,光环,1072,微软发行的科幻第一人称射击游戏系列，由Bungie与343开发
 touhou_cannonball,3,东方炮弹,东方Cannonball,1072,Quatro A开发、Aniplex发行的东方Project公认二次创作大富翁式手游
-monster_musume_no_iru_nichijou_online,3,Monster Musume no Iru Nichijou|魔物娘的相伴日常Online,魔物娘的相伴日常Online,1071,魔物娘的相伴日常的网页游戏衍生作，2015年上线
+monster_musume_no_iru_nichijou_online,3,Monster Musume no Iru Nichijou,魔物娘的相伴日常Online,1071,魔物娘的相伴日常的网页游戏衍生作，2015年上线
 aquarion_(series),3,Aquarion|创圣的亚库艾里翁,创圣的大天使,1069,Satelight的科幻机器人动画系列，以合体机器人与转生爱恋为主题
 choujikuu_yousai_macross,3,Macross|the_super_dimension_fortress_macross|超时空要塞Macross,超时空要塞（初代）,1068,1982年首播的《超时空要塞》系列首部动画，以可变战机与歌声为主题
 zoids,3,ZOIDS|洛伊德,索斯机械兽,1068,Takara Tomy的机械兽玩具系列，衍生多部动画
@@ -1246,7 +1246,7 @@ dead_or_alive_xtreme,3,DOAX|生死格斗：沙滩排球,死或生：沙滩排球
 sekiro:_shadows_die_twice,3,Sekiro: Shadows Die Twice|sekiro|只狼,只狼：影逝二度,991,FromSoftware开发、动视发行的忍者题材动作游戏
 xenoblade_chronicles_3:_future_redeemed,3,Xenoblade Chronicles 3: Future Redeemed|异度之刃3：崭新的未来|异度神剑3 崭新的未来,异度神剑3：崭新的未来,990,《异度神剑3》的DLC前传故事
 cardcaptor_sakura_clear_card_arc,3,clearcardhen|库洛魔法使：透明牌篇|百变小樱：透明卡牌篇|透明牌篇,魔卡少女樱：透明牌篇,989,魔卡少女樱的续篇，讲述升入初中的木之本樱的新故事
-koutetsujou_no_kabaneri,3,Kabaneri of the Iron Fortress|kabaneri|kabaneri_of_the_iron_fortress|甲铁城的卡巴内瑞,甲铁城的卡巴内瑞,986,WIT STUDIO制作的原创动画，2016年播出，以蒸汽机关与卡巴内为题材
+koutetsujou_no_kabaneri,3,Kabaneri of the Iron Fortress|kabaneri|kabaneri_of_the_iron_fortress,甲铁城的卡巴内瑞,986,WIT STUDIO制作的原创动画，2016年播出，以蒸汽机关与卡巴内为题材
 atelier_ryza_2,3,Atelier Ryza 2|atelierryza2|ryza2|莱莎的工作室2,莱莎的炼金工房2,984,《炼金工房》系列第22作，莱莎三部曲的第二部
 hades_1,3,Hades|黑帝斯,哈迪斯（初代）,984,2018年起推出抢先体验的动作roguelite游戏，讲述扎格列欧斯逃离冥界
 persona_2,3,Persona 2|persona2|ペルソナ2,女神异闻录2,982,系列第二作，分为罪与罚两部，最初登陆PlayStation
@@ -1275,7 +1275,7 @@ mitsudomoe_(manga),3,Mitsudomoe|mitsu_domoe|mitsudo_moe|みつどもえ,超元�
 pixiv_fantasia_5,3,,Pixiv Fantasia 5,960,2011年上半年的Pixiv Fantasia企划，讲述三大帝国间的战争
 agent_aika,3,Agent Aika|アイカ,AIKa,959,1997年发售的原创动画OVA，共7集，以福利镜头闻名
 gundam_0083,3,Gundam 0083|机动战士敢达0083 星尘的回忆,机动战士高达0083 星尘的回忆,959,1991年发售的13集高达OVA，讲述迪拉兹纷争与星尘作战
-megido72,3,梅吉多72|米吉多72,米吉多72,959,以所罗门七十二柱魔神为角色原型的手机角色扮演游戏
+megido72,3,梅吉多72,米吉多72,959,以所罗门七十二柱魔神为角色原型的手机角色扮演游戏
 atelier_dusk_(series),3,黄昏の錬金術士|黄昏の錬金術士トリロジー|「黄昏」シリーズ|黄昏系列,黄昏的炼金工房系列,957,Gust《炼金工房》系列的黄昏三部曲，由左担任角色设计
 gameoverse,3,,Gameoverse,955,Ross O'Donovan创作、Glitch Productions制作的网络动画，2026年播出试播集
 crash_fever,3,,Crash Fever,952,WonderPlanet 2015年推出的益智角色扮演手机游戏
@@ -1336,13 +1336,13 @@ gravity_daze,3,Gravity Rush|gravity_rush|gravitydaze|gravityrush|重力异想世
 powerpuff_girls_z,3,PPGZ|demashita!_powerpuff_girls_z|demashita_powerpuff_girls_z|出ました！飞天小女警Z,飞天小女警Z,904,日本改编的飞天小女警动画，角色设定与原作不同
 digimon_tamers,3,数码暴龙03驯兽师之王,数码宝贝驯兽师,903,数码宝贝系列第三部动画，以使用卡片抽换的驯兽师为主角
 rune_factory:_guardians_of_azuma,3,Rune Factory: Guardians of Azuma|ryuu_no_kuni_rune_factory|符文工厂：龙之国,符文工厂 龙之国,903,2025年Marvelous发行的符文工厂系列角色扮演游戏，登陆Switch与Windows
-danganronpa_3:_the_end_of_hope's_peak_high_school_-_future_arc,3,ダンガンロンパ3未来編|弹丸论破3 未来篇,弹丸论破3 未来篇,901,动画《弹丸论破3》的篇章之一，讲述未来机关成员被迫参与「最后的自相残杀」
+danganronpa_3:_the_end_of_hope's_peak_high_school_-_future_arc,3,ダンガンロンパ3未来編,弹丸论破3 未来篇,901,动画《弹丸论破3》的篇章之一，讲述未来机关成员被迫参与「最后的自相残杀」
 instagram,3,IG|Ins,Instagram,901,美国的照片与视频分享社交网络服务
 densetsu.exe,3,,Densetsu.exe,900,由Setsuna Production制作的偶像主题虚拟主播团体，2025年出道
 ganbare_douki-chan,3,がんばれ同期ちゃん,加油吧同期酱,900,Yomu创作的原创系列，描绘同期酱对同事的单恋
 hajimari_no_kiseki,3,Trails into Reverie|trails_into_reverie|英雄传说 创之轨迹,创之轨迹,900,《轨迹》系列作品，以黎恩、罗伊德与神秘人物C三条路线交错展开
 wii_fit,3,,Wii Fit,898,任天堂Wii平台的健身游戏，使用平衡板进行锻炼
-comiket_100,3,C100|Comic Market 100,Comic Market 100,897,Comic Market第100届同人志即卖会，2022年8月13-14日举办
+comiket_100,3,C100,Comic Market 100,897,Comic Market第100届同人志即卖会，2022年8月13-14日举办
 frame_arms_girl,3,Frame Arms Girl,机甲少女,897,寿屋将FRAME ARMS机甲拟人化的少女模型系列，衍生出动画与游戏
 force_of_will,3,,Force of Will,896,日本的集换式卡牌游戏，以属性与主神体系为特色
 suigetsu,3,水月 -すいげつ-,水月,896,F&C于2002年推出的成人视觉小说，原画为Gayarou
@@ -1466,7 +1466,7 @@ bang_dream!_yumemita,3,bang_dream!_mugendai_mewtype,BanG Dream! Yumemita,777,《
 amazon_(company),3,Amazon|amazon.com|amazon_(copyright),亚马逊,776,美国跨国电商与云计算企业，其标志常见于快递纸箱
 mato_seihei_no_slave,3,chained_soldier|魔都精兵のスレイブ,魔都精兵的奴隶,776,Takahiro原作、竹村洋平作画的漫画，2024年被改编为动画
 atelier_sophie,3,ソフィーのアトリエ|苏菲的工作室（旧通用）,苏菲的炼金工房,774,《炼金工房》系列第17作，不可思议三部曲的第一部
-kuro_no_kiseki_ii,3,英雄传说 黎之轨迹II|黎之轨迹2,英雄传说 黎之轨迹II,774,《黎之轨迹》的续作，副标题为CRIMSON SiN，2022年发售
+kuro_no_kiseki_ii,3,黎之轨迹2,英雄传说 黎之轨迹II,774,《黎之轨迹》的续作，副标题为CRIMSON SiN，2022年发售
 mahouka_koukou_no_rettousei,3,irregular_at_magic_high_school|the_irregular_at_magic_high_school|魔劣|魔法科高校の劣等生|魔法高校的劣等生,魔法科高中的劣等生,774,佐岛勤创作的轻小说，2011年起由电击文库刊行
 rou-kyuu-bu!,3,RO-KYU-BU!|萝球部,萝球社！,773,苍山サグ创作的轻小说，讲述小学女子篮球部的故事
 2026_fifa_world_cup,3,,2026年世界杯,771,第23届国际足联世界杯，2026年由美国、墨西哥与加拿大联合举办
@@ -1673,7 +1673,7 @@ gantz,3,GANTZ,杀戮都市,636,奥浩哉的科幻漫画，描绘死者被传送�
 dragon_ball_daima,3,Dragon Ball Daima|dragonballdaima|dragonballmagic|七龙珠大魔,龙珠大魔,635,龙珠40周年纪念动画，角色们被变成小孩展开冒险
 pac-man_(game),3,Pac-Man|pacman_(game)|小精灵,吃豆人,635,南梦宫1980年发行的街机游戏，玩家操控吃豆人吃光迷宫中的豆子
 yoru_mac,3,夜间麦当劳,Yoru Mac,635,日本麦当劳下午5点后供应的夜间菜单企划
-ender_lilies:_quietus_of_the_knights,3,ENDERLILIES|エンダーリリーズ|终焉之莉莉：骑士寂夜,终焉之莉莉：骑士寂夜,634,Dark Fantasy风格2D横版动作RPG，登陆PC与Nintendo Switch
+ender_lilies:_quietus_of_the_knights,3,ENDERLILIES|エンダーリリーズ,终焉之莉莉：骑士寂夜,634,Dark Fantasy风格2D横版动作RPG，登陆PC与Nintendo Switch
 blue_reflection_(series),3,Blue Reflection|blue_reflection|bluereflection,蓝色反射系列,634,Gust开发的魔法少女题材游戏系列，另有动画与手机游戏
 tales_of_eternia,3,Tales of Eternia,永恒传说,634,传说系列第三部母舰作品，登陆PlayStation与PSP
 final_fantasy_ii,3,FF2|ffii|最终幻想II,最终幻想2,633,《最终幻想》系列第二作，1988年12月登陆FC
@@ -1842,7 +1842,7 @@ kantai_collection_(anime),3,KanColle|舰娘|舰队收藏,舰队Collection（动�
 yumekui_merry,3,dream_eater_merry|梦喰いメリー|食梦者玛丽,食梦者玛莉,560,牛木义隆的漫画，2008至2020年连载，2011年播出动画
 zoids_genesis,3,機獸創世紀,机兽创世纪,560,《ZOIDS》系列动画《ゾイドジェネシス》，台译机兽创世纪
 makai_senki_disgaea_3,3,disgaea_3|迪斯盖亚3|魔界戦記ディスガイア3,魔界战记3,559,日本一软件的战略角色扮演游戏《魔界战记》系列第三作
-shoujo_ramune,3,少女弹珠汽水|少女波子汽水|小女ラムネ,少女弹珠汽水,559,Tanuki Soft的成人向视觉小说，2016年起改编为成人动画
+shoujo_ramune,3,少女波子汽水|小女ラムネ,少女弹珠汽水,559,Tanuki Soft的成人向视觉小说，2016年起改编为成人动画
 sword_art_online_alternative:_gun_gale_online,3,GGO|刀剑神域外传GGO,刀剑神域外传 Gun Gale Online,558,时雨泽惠一执笔、黑星红白插画的刀剑神域外传轻小说，2018年改编动画
 big_hero_6,3,bighero6|大英雄天团,超能陆战队,557,迪士尼改编自漫威的3D动画电影，主角为少年宏与机器人Baymax
 fushigi_na_neko_no_machi_meltier,3,猫メル,ふしぎな猫のまちメルティア,556,佐仓织子的奇幻漫画，讲述失去记忆的猫耳少女莫可在猫之城梅尔提亚生活的故事
@@ -1851,7 +1851,7 @@ ukagaka,3,UkaGaka,伺か,556,日本的桌面宠物程序，可在电脑桌面上
 wild_arms_1,3,wild_arms|wild_arms_alter_code_f|wildarms|荒野兵器1,荒野兵器,556,《荒野兵器》系列首作，1996年在日本发售，后重制为《Alter Code: F》
 ima_sugu_rinne_(vocaloid),3,,即刻轮回,555,なきそ创作、初音未来演唱的VOCALOID歌曲
 pixiv_fantasia_new_world,3,PFNW,Pixiv Fantasia New World,555,2013年3月至6月举办的Pixiv Fantasia企划，题为新世界
-gundam_perfect_file,3,高达完美档案,高达完美档案,554,DeAgostini自2011年起发行的高达系列图文设定资料集
+gundam_perfect_file,3,,高达完美档案,554,DeAgostini自2011年起发行的高达系列图文设定资料集
 muv-luv_girls_garden,3,,Muv-Luv Girls Garden,554,DMM平台的Muv-Luv系列网页游戏
 otome_game_no_hametsu_flag_shika_nai_akuyaku_reijou_ni_tensei_shite_shimatta,3,hamefura|my_next_life_as_a_villainess:_all_routes_lead_to_doom!|乙女游戏世界的毁灭Flag|恶役千金|转生恶役只好拔除破灭旗标,转生成为了只有乙女游戏破灭Flag的邪恶大小姐,554,讲述转生为乙女游戏恶役千金、为回避破灭结局而奋斗的轻小说及动画
 go!_go!_gris!,3,gogogris,Go! Go! Gris!,553,Vertigris创作的喜剧漫画，描绘其原创角色在兽之都的日常
@@ -1922,7 +1922,7 @@ bunny_garden,3,Bunny Garden|バニーガーデン,兔兔秘密花园,528,Qureate
 doukyuusei,3,同級生,同级生,527,ELF开发的恋爱养成游戏，1992年首发，后有重制版
 kotobukiya_bishoujo,3,Kotobukiya Bishoujo,寿屋美少女系列,527,寿屋的手办系列，将欧美流行文化角色美少女化，角色设计为山下俊也
 kuroinu_~kedakaki_seijo_wa_hakudaku_ni_somaru~,3,黑兽 高傲的圣女被白浊玷污,黑兽,527,Liquid出品的成人向视觉小说，2010年发售，2012年改编为四集OVA
-mario_tennis,3,mariotennis|马力欧网球,马力欧网球,527,马力欧系列的网球运动游戏子系列
+mario_tennis,3,mariotennis,马力欧网球,527,马力欧系列的网球运动游戏子系列
 sunken_fossil_world,3,touhou_gouyoku_ibun|东方刚欲异闻 ~ 沉没化石世界,东方刚欲异闻,527,东方Project第17.5作，黄昏边境与上海爱丽丝幻乐团合作的横版水战弹幕游戏
 yuusha_ou_gaogaigar,3,brave_king_gaogaigar|king_of_braves_gaogaigar|the_king_of_braves_gaogaigar|勇者王,勇者王GAOGAIGAR,527,勇者系列第8作，1997年播出，与《Betterman》共享世界观
 choujigen_game_neptune_mk2,3,hyperdimension_neptunia_mk2|超次元战记 战机少女mk2|超次元游戏 海王星II,超次元游戏 海王星mk2,526,Compile Heart的《海王星》系列第二作角色扮演游戏，以涅普姬雅等CPU候补生为主角
@@ -1961,7 +1961,7 @@ monster_musume_td,3,Monmusu TD|monmusu_td|モンスター娘TD,魔物娘TD,512,D
 top_wo_nerae_2!,3,DieBuster|gunbuster2|gunbuster_2|top_o_nerae_2|top_wo_nerae!_2|top_wo_nerae_2|トップをねらえ2!|飞越颠峰2,飞跃巅峰2,512,Gainax2004至2006年推出的《飞跃巅峰！》续篇OVA，英文名Diebuster
 16personalities,3,16Personalities|16p,16型人格,511,采用NERIS人格模型的在线测试网站，结合大五人格维度与类似MBTI的字母命名，其彩色人物形象常被用于角色创作
 disgaea_rpg,3,Disgaea RPG|魔界戦記ディスガイアRPG,魔界战记RPG,511,魔界战记系列的手机角色扮演游戏
-meridian_project,3,Meridian Project|子午计划,子午计划,511,台湾的虚拟主播事务所（子午計畫有限公司），自2021年起展开旗下艺人活动与3D演唱会企划
+meridian_project,3,Meridian Project,子午计划,511,台湾的虚拟主播事务所（子午計畫有限公司），自2021年起展开旗下艺人活动与3D演唱会企划
 sonic_frontiers,3,Sonic Frontiers|sonicfrontiers|音速小子 未知边境,索尼克 未知边境,511,2022年发售的开放区域动作游戏，舞台为星陨群岛
 warframe,3,Warframe|战甲神兵,星际战甲,511,Digital Extremes开发的免费多人合作第三人称射击游戏
 gundam_msv,3,MSV|鋼彈MSV,高达MSV,510,高达系列的机体设定企划，为动画外未登场的机体与驾驶员做补充
@@ -2000,7 +2000,7 @@ project_diva_2nd,3,Project DIVA 2nd|初音ミク Project DIVA 2nd|歌姬计划2,
 star_ocean:_the_last_hope,3,Star Ocean: The Last Hope|star_ocean_4|star_ocean_the_last_hope|星之海洋4 最后的希望|星海遊俠4,星之海洋4,499,tri-Ace开发的《星之海洋》系列第四作，先后在Xbox 360与PlayStation 3等平台推出
 titanfall_(series),3,泰坦天降|神兵泰坦,泰坦陨落,499,Respawn开发、EA发行的机甲射击游戏系列，含两部正传与手机外传
 catherine_(game),3,Catherine|凱薩琳,凯瑟琳,498,Atlus 2011年推出的恋爱恐怖解谜游戏，副岛成记负责角色设计
-fire_emblem:_shadow_dragon,3,Fire Emblem: Shadow Dragon|fire_emblem:_shin_ankoku_ryuu_to_hikari_no_tsurugi|火焰之纹章 新·暗黑龙与光之剑|新・暗黒竜と光の剣,火焰之纹章 新·暗黑龙与光之剑,498,《暗黑龙与光之剑》的NDS重制版，2008年发售
+fire_emblem:_shadow_dragon,3,Fire Emblem: Shadow Dragon|fire_emblem:_shin_ankoku_ryuu_to_hikari_no_tsurugi|新・暗黒竜と光の剣,火焰之纹章 新·暗黑龙与光之剑,498,《暗黑龙与光之剑》的NDS重制版，2008年发售
 hitozuma_sentai_aisaiger,3,,人妻戦隊アイサイガー,498,DISCOVERY的成人游戏，以人妻与战队为题材
 rhythm_tengoku,3,Rhythm Heaven|rhythm_heaven|節奏天國,节奏天国,498,任天堂的节奏游戏系列，以配合音乐按下按键为核心玩法
 kimetsu_gakuen,3,キメツ学園|鬼滅学園,鬼灭学园,497,《鬼灭之刃》的官方衍生平行世界，角色以现代学校师生身份登场
@@ -2080,7 +2080,7 @@ saturday_night_fever,3,Saturday Night Fever|disco_pose|周六夜狂热,周末夜
 warrior_cats,3,Warriors|cat_warriors|catwarriors|warriorcats|warriorscats|猫戰士|猫武士系列,猫武士,471,Erin Hunter名义创作的儿童小说系列，描写野猫族群间的争斗
 wakfu,3,,Wakfu,470,法国Ankama开发的回合制战术MMORPG，为《Dofus》千年后的世界
 final_gear,3,Final Gear|ファイナルギア,重装战姬,469,北京时之砂（含原闪翼班底）开发、哔哩哔哩发行的末世机甲少女战略RPG手游；同源IP续作《机动战姬：聚变》由Access!工作室开发
-tatakau_ni_atai_suru,3,Tatakau ni Atai Suru|Worth Fighting For|tatakau_ataisuru|worth_fighting_for,Worth Fighting For,469,美国作者0utlier创作的独立漫画企划，角色与插画为委托制作
+tatakau_ni_atai_suru,3,Tatakau ni Atai Suru|tatakau_ataisuru|worth_fighting_for,Worth Fighting For,469,美国作者0utlier创作的独立漫画企划，角色与插画为委托制作
 tetris,3,Tetris|俄羅斯方塊,俄罗斯方块,469,阿列克谢·帕基特诺夫设计的益智游戏，1984年问世
 comic_aun,3,COMIC アウン|コミックアウン,Comic Aun,468,日本成人漫画月刊，封面多由深崎暮人绘制，部分原创角色被立体化
 ganbare!_nakamura-kun!!,3,"Go For It, Nakamura!|ganbarenakamurakun|go_for_it_nakamura|go_for_it_nakamura!|goforitnakamura|加油！中村同学！",加油！中村君！！,468,春泥创作的BL恋爱喜剧漫画，2014年起连载，2024年8月宣布动画化
@@ -2148,7 +2148,7 @@ tsunderia,3,,Tsunderia,449,美国的虚拟主播企划，2023年1月解散
 shigatsu_wa_kimi_no_uso,3,Your Lie in April|your_lie_in_april|四月は君の嘘,四月是你的谎言,448,新川直司的漫画，描写钢琴少年与提琴少女的青春故事，2014年动画化
 our_life:_beginnings_and_always,3,Our Life|our_life_1|ourlifebeginningandalways|ourlifebeginningsandalways,Our Life: Beginnings and Always,447,GB Patch Games的视觉小说，分四个成长阶段，主角与角色可高度自定义
 project_hail_mary,3,,挽救计划,447,安迪·威尔的硬科幻小说，2026年改编为电影
-roshin_yuukai_(vocaloid),3,Meltdown (Vocaloid)|meltdown_(vocaloid)|roshin_yukai_(vocaloid)|炉心融解 (Vocaloid),炉心融解,447,iroha创作的镜音铃歌曲，插画由なぎみそ负责
+roshin_yuukai_(vocaloid),3,Meltdown (Vocaloid)|meltdown_(vocaloid)|roshin_yukai_(vocaloid)|炉心融解（VOCALOID）,炉心融解,447,iroha创作的镜音铃歌曲，插画由なぎみそ负责
 sore_wa_bokutachi_no_kiseki,3,それは僕たちの奇跡|那就是我们的奇迹,那是我们的奇迹,447,《Love Live!》第二季片头曲，由 μ's演唱
 tamacolle,3,Tamacolle|やまとまほろば地魂くにたまこれくしょん|魂コレ,魂これ,447,以日本各地地魂拟人化男性为角色的成人向BL抽卡角色扮演游戏
 yuri-natsu:_minshuku_kagaya,3,,ゆりなつ-民宿かがや-,447,もちオーレ创作的百合漫画，以民宿加贺屋的女性家庭成员及住客为中心
@@ -2162,11 +2162,11 @@ high_school_dxd_pi,3,High School DxD Pi|恶魔高校D×D Pi,高校D×D Pi,444,�
 la_pucelle_tactics,3,la_pucelle,光之圣女传说,444,日本一软件为PS2开发的战术角色扮演游戏，借用玛露王国系列的世界观元素
 persona_5:_dancing_star_night,3,Persona 5: Dancing Star Night|persona_5:_dancing_in_starlight|女神异闻录5：星夜舞步,女神异闻录5 星夜热舞,444,女神异闻录5衍生的节奏游戏，为Persona Dancing系列第三作
 the_legend_of_zelda:_a_link_to_the_past,3,塞尔达传说 众神的三重力量|薩爾達傳說 眾神的三角神力,塞尔达传说 众神的三角神力,444,塞尔达传说系列第三作，1991年发售于SFC
-doukyuusei_2,3,DOUKYUUSEI 2|同级生2,同级生2,443,ELF出品的恋爱养成游戏，同级生系列第二作
+doukyuusei_2,3,DOUKYUUSEI 2,同级生2,443,ELF出品的恋爱养成游戏，同级生系列第二作
 pui_pui_molcar,3,Pui Pui Molcar|天竺鼠车车,PUI PUI 天竺鼠车车,443,见里朝希执导的定格动画，世界中的车辆由天竺鼠取代
 the_murder_of_sonic_the_hedgehog,3,The Murder of Sonic the Hedgehog|索尼克谋杀案,刺猬索尼克谋杀案,443,世嘉2023年愚人节推出的索尼克题材推理视觉小说
 honor_of_kings,3,wangzhe_rongyao|王者栄耀|王者榮耀|King_of_Glory|hok|HonorofKings|Honor of Kings,王者荣耀,442,腾讯天美工作室群开发、腾讯游戏发行的中国移动端MOBA游戏
-comiket_97,3,C97|Comic Market 97|第97届Comiket,Comic Market 97,442,Comic Market第97届同人志即卖会，2019年12月28-31日举办
+comiket_97,3,C97|第97届Comiket,Comic Market 97,442,Comic Market第97届同人志即卖会，2019年12月28-31日举办
 tokimeki_memorial_2,3,Tokimeki Memorial 2|ときめきメモリアル2,心跳回忆2,442,科乐美恋爱养成游戏《心跳回忆》系列第二作
 vigilante_-boku_no_hero_academia:_illegals-,3,Vigilante: My Hero Academia Illegals|mhavigilantes|my_hero_academia:_vigilantes|我的英雄学院：非法正义,我的英雄学院 非法正义,442,《我的英雄学院》的外传漫画，讲述无证英雄的活动
 chuugoku_yome_nikki,3,,中国嫁日记,441,井上纯一的漫画随笔，记录与中国人妻子的婚后日常
@@ -2190,7 +2190,7 @@ enigmatic_recollection,3,ENReco,Enigmatic Recollection,435,hololive English以�
 taimanin_asagi_kessen_arena,3,Taimanin Asagi Battle Arena|对魔忍浅木 战斗竞技场,对魔忍浅葱 决战竞技场,435,Lilith-soft角色集结的卡牌对战成人游戏，通过DMM平台运营
 doom_eternal,3,DOOM Eternal|doometernal|毁灭战士 永恒,毁灭战士：永恒,434,id Software 2020年推出的第一人称射击游戏，毁灭战士的续作
 girl_cafe_gun,3,Girl Café Gun|girlcafegun|少女咖啡枪II,少女咖啡枪,434,西山居开发的美少女射击手游系列，包含续作《双生视界》
-looney_tunes,3,Looney Tunes|乐一通,乐一通,434,华纳兄弟的经典闹剧动画系列，以兔八哥、达菲鸭等角色闻名
+looney_tunes,3,Looney Tunes,乐一通,434,华纳兄弟的经典闹剧动画系列，以兔八哥、达菲鸭等角色闻名
 tokimeki_memorial_1,3,Tokimeki Memorial|ときめきメモリアル|心跳回忆1,心跳回忆（初代）,434,科乐美1994年在PC Engine发售的恋爱养成游戏，系列开山之作
 eden's_zero,3,EDENS ZERO|EDENS ZERO 伊甸星原|edenszero,伊甸星原,433,真岛浩创作的科幻冒险漫画及改编动画
 jormungand_(manga),3,Jormungand|ヨルムンガンド,军火女王,433,高桥庆太郎的军火商题材漫画，2012年改编为动画
@@ -2227,7 +2227,7 @@ sakura-sou_no_pet_na_kanojo,3,The Pet Girl of Sakurasou|the_pet_girl_of_sakuraso
 himehina_channel,3,HimeHina Channel|ひめひな|姬雏,HimeHina,424,VTuber田中ヒメ与鈴木ヒナ的YouTube频道
 langrisser_mobile,3,Langrisser Mobile|梦幻模拟战手游,梦幻模拟战（手游）,424,《梦幻模拟战》系列的手机游戏，由紫龙游戏开发，汇集历代角色
 nurarihyon_no_mago,3,Nura: Rise of the Yokai Clan|nura:_rise_of_the_yokai_clan|ぬらりひょんの孫,滑头鬼之孙,424,椎桥宽的妖怪题材漫画，在周刊少年Jump连载并改编动画
-phantasmagoria_of_flower_view,3,东方花映冢|東方花映塚 〜Phantasmagoria of Flower View〜,东方花映冢,424,东方Project正作第9作，对战式弹幕射击游戏，故事围绕四季花卉同时盛开的异变展开
+phantasmagoria_of_flower_view,3,東方花映塚 〜Phantasmagoria of Flower View〜,东方花映冢,424,东方Project正作第9作，对战式弹幕射击游戏，故事围绕四季花卉同时盛开的异变展开
 soukou_seiki_ysphere,3,,Soukou Seiki Ysphere,424,pin-point开发的成人游戏，以装甲少女的变身与战斗为核心
 suicide_squad,3,Suicide Squad|X特遣队,自杀小队,423,DC漫画中的反派与反英雄团队
 oda_nobuna_no_yabou,3,The Ambition of Oda Nobuna|the_ambition_of_oda_nobuna|織田信奈の野望,织田信奈的野望,422,春日御影的轻小说，舞台为武将多为女性的战国时代，并有动画与漫画
@@ -2241,7 +2241,7 @@ kunio-kun_series,3,Kunio-kun|くにおくん|国夫君系列,热血系列,421,Te
 kyoto_animation,3,Kyoto Animation|京都アニメーション|京阿尼,京都动画,421,位于京都府的日本动画制作公司，昵称京阿尼，以细腻的日常描写与高作画水准著称
 mother_1,3,EarthBound Beginnings|EarthBound Zero|MOTHER|earthbound_beginnings|earthbound_zero|mother1,地球冒险1,421,糸井重里设计的角色扮演游戏，1989年登陆FC
 ryoujoku_gakuen,3,,凌辱学园,421,以学园社团为题材的日本成人向作品，插画由hogeroh负责
-tiktok,3,TikTok|抖音国际版,TikTok,421,字节跳动旗下的国际短视频社交平台，与面向中国大陆的抖音为不同应用
+tiktok,3,抖音国际版,TikTok,421,字节跳动旗下的国际短视频社交平台，与面向中国大陆的抖音为不同应用
 toy_story,3,Toy Story|玩具的故事,玩具总动员,421,迪士尼与皮克斯制作的3D动画电影系列，玩具在主人离开后活起来
 demi-chan_wa_kataritai,3,Interviews with Monster Girls|interviews_with_monster_girls|亜人ちゃんは語りたい,亚人酱有话要说,420,Petos创作的漫画，2017年由A-1 Pictures改编动画
 hidan_no_aria,3,Aria the Scarlet Ammo|aria_the_scarlet_ammo|绯弹的亚莉亚,绯弹的亚里亚,420,赤松中学的轻小说，讲述武装侦探少女的故事，2011年动画化
@@ -2266,7 +2266,7 @@ black_bullet,3,Black Bullet|ブラック・ブレット|漆黑的子弹,黑色�
 druaga_no_tou,3,The Tower of Druaga|龙之塔,德鲁亚加之塔,415,南梦宫1984年街机迷宫RPG《德鲁亚加之塔》系列，2008年有同名动画
 hyrule_warriors:_age_of_calamity,3,Hyrule Warriors: Age of Calamity|塞尔达无双 灾厄默示录|薩爾達無雙 災厄啟示錄,塞尔达无双：灾厄默示录,415,塞尔达无双续作，讲述旷野之息百年前大灾厄的故事
 kamoku_dakedo_mechakucha_nori_no_ii_kuroneko-chan,3,,虽然寡言但非常配合的黑猫酱,415,以沉默却配合的黑猫酱为主角的日本漫画
-bokusatsu_tenshi_dokuro-chan,3,Bludgeoning Angel Dokuro-chan|bludgeoning_angel_dokuro-chan|dokurochan|扑杀天使朵库萝,扑杀天使朵库萝,414,搞笑动画与OVA，讲述中学生与天使之间的闹剧
+bokusatsu_tenshi_dokuro-chan,3,Bludgeoning Angel Dokuro-chan|bludgeoning_angel_dokuro-chan|dokurochan,扑杀天使朵库萝,414,搞笑动画与OVA，讲述中学生与天使之间的闹剧
 otome_gee_sekai_wa_mob_ni_kibishii_sekai_desu,3,mobseka|the_world_of_otome_games_is_tough_for_mobs|乙女游戏世界对路人很不友善|转生为乙女游戏世界里的路人角色,乙女游戏世界对路人角色很不友好,414,三嶋与梦的网络小说，2022年春季改编动画，并有漫画版
 touhou_danmaku_kagura,3,,东方弹幕神乐,414,AQUA STYLE开发的东方Project题材手机音乐游戏
 yandere_simulator,3,Yandere Simulator|yanderesimulator|病娇少女模拟器,病娇模拟器,414,YandereDev开发的校园潜行暗杀模拟游戏
@@ -2333,7 +2333,7 @@ grisaia_no_rakuen,3,グリザイアの楽園,灰色的乐园,397,《灰色》系
 onegai_my_melody,3,おねがいマイメロディ|拜托了 美乐蒂,拜托了，我的旋律,397,三丽鸥角色美乐蒂的动画，由Studio Comet制作，共三季
 pokemon_winds_and_waves,3,pokemon_waves|pokemon_winds|pokemon_ww,Pokémon Winds and Waves,397,第十世代宝可梦游戏，预定2027年登陆Switch 2
 22/7_ongaku_no_jikan,3,22/7 音楽の時間,22/7 音乐的时间,396,《22/7》企划改编的音乐节奏手机游戏，2021年停服
-mimukauwa_nice_try_(vocaloid),3,みむかゥわナイストライ,みむかゥわナイストライ,396,N_u创作、初音未来演唱的VOCALOID歌曲，以玩UNO的初音为题材
+mimukauwa_nice_try_(vocaloid),3,,みむかゥわナイストライ,396,N_u创作、初音未来演唱的VOCALOID歌曲，以玩UNO的初音为题材
 moetan,3,もえたん,萌单,396,三才Books出版的英语学习书，以萌系插图讲解单词
 rabbit_and_steel,3,rabbitandsteel|兔与钢,兔子与钢铁,396,mino_dev开发的独立合作动作roguelike弹幕游戏，2024年发售
 schwarzesmarken,3,シュヴァルツェスマーケン,黑之宣告,396,Muv-Luv系列的外传轻小说，2016年由Lidenfilms动画化
@@ -2427,7 +2427,7 @@ rain_world,3,Rain World|rainworld,雨世界,375,以蛞蝓猫为主角的生存�
 watashi_wo_tabetai_hitodenashi,3,watashi_o_tabetai_hitodenashi|watatabe,想吃掉我的非人少女,375,苗川采的百合漫画，讲述想吞噬少女的怪物
 jissai_no_tokoro,3,実際のところ,实际上,374,あおいアルマ创作的成人向漫画与原创角色系列
 pixiv_fate/grand_order_contest_2,3,,pixiv FGO 插画征集活动·第二回,374,pixiv为Fate/Grand Order举办的第二届插画征集活动，2018年举行
-princess_peach:_showtime!,3,princesspeachshowtime|碧姬公主 Showtime!|碧姬公主 表演时刻！,碧姬公主 表演时刻！,374,2024年任天堂Switch游戏，碧姬公主主演的超级马力欧衍生作
+princess_peach:_showtime!,3,princesspeachshowtime|碧姬公主 Showtime!,碧姬公主 表演时刻！,374,2024年任天堂Switch游戏，碧姬公主主演的超级马力欧衍生作
 seisenshi_dunbine,3,Aura Battler Dunbine|aura_battler_dunbine|圣战士邓拜因|聖戦士ダンバイン,圣战士丹拜因,374,富野由悠季创作、Sunrise制作的1983年机器人动画
 the_incredibles,3,The Incredibles|incredibles|incredibles2|the_incredibles_2|theincredibles|theincredibles2|超人特工队|超人特攻队,超人总动员,374,迪士尼与皮克斯的超能力家庭题材动画电影系列，首作2004年上映
 100%_orange_juice,3,100 Percent Orange Juice|100% Orange Juice|100_percent_orange_juice|100orange|100orangejuice,100%鲜橙汁,373,同人社团Orange_Juice制作的棋盘派对游戏，2013年推出Steam版
@@ -2440,7 +2440,7 @@ muse_dash,3,Muse Dash|musedash,喵斯快跑,373,PeroPeroGames开发的音乐节�
 to_heart_2_ad,3,TH2AD|ToHeart2 AD|ToHeart2 AnotherDays|to_heart_2_adnext|to_heart_2_adplus|toheart2anotherdays,心之彼端2 AnotherDays,373,Leaf2008年发售的《ToHeart2》外传视觉小说，讲述正传之后的故事
 disgaea_d2,3,Disgaea D2|魔界戰記D2,魔界战记D2,372,2013年推出的魔界战记系列外传，为初代数年后的故事
 fall_guys,3,Fall Guys: Ultimate Knockout|fall_guys:ultimate_knockout|fallguys|糖豆人：终极淘汰赛,糖豆人,372,Mediatonic开发、Devolver Digital发行的多人淘汰闯关游戏
-invader_zim,3,Invader Zim|侵略者Zim,Invader Zim,372,Jhonen Vasquez为Nickelodeon创作的黑色喜剧动画
+invader_zim,3,侵略者Zim,Invader Zim,372,Jhonen Vasquez为Nickelodeon创作的黑色喜剧动画
 microsoft,3,微软公司,微软,372,美国跨国科技公司，开发Windows与Office等软件及硬件产品
 oshi_no_taisetsuna_hito_ni_narikawaru,3,,Oshi no Taisetsuna Hito ni Narikawaru,372,みつどもえ工房制作的同人游戏作品
 summon_night_2,3,Summon Night 2,召唤之夜2,372,《召唤之夜》系列第二作，2001年登陆PlayStation
@@ -2464,7 +2464,7 @@ the_legend_of_zelda:_spirit_tracks,3,塞尔达传说 灵魂轨迹|薩爾達傳�
 mahou_senshi_symphonic_knights,3,Mahou Senshi Symphonic Knights|魔法戰士交響騎士,魔法戦士シンフォニックナイツ,367,魔法战士系列的成人游戏作品
 shuumatsu_no_valkyrie,3,Record of Ragnarok|record_of_ragnarok,终末的女武神,367,梅村真也原作、アジチカ作画的漫画，描写神与人类代表的对决
 mighty_no._9,3,Mighty No. 9,无敌9号,366,稻船敬二与Comcept、Inti Creates合作的横版动作游戏
-steam_(platform),3,Steam,Steam,366,Valve运营的全球性数字游戏发行与购买平台
+steam_(platform),3,,Steam,366,Valve运营的全球性数字游戏发行与购买平台
 agarest_senki_(series),3,Record of Agarest War|阿格雷斯特战记,阿加雷斯特战记系列,365,Compile Heart的战略角色扮演游戏系列，以魂之继承系统为特色
 code_vein,3,Code Vein|codevein,嗜血代码,365,Bandai Namco 2019年发行的魂类动作角色扮演游戏，以吸血鬼为题材
 manjuverunu_no_sen_otome,3,,マンジュヴェルヌの戦乙女,365,同人社团「銘菓！エンゼルまんじゅう」制作的成人角色扮演游戏
@@ -2527,7 +2527,7 @@ kyokugen_dasshutsu_adv:_zennin_shibou_desu,3,virtue's_last_reward|zero_escape:_v
 wendy's,3,Wendy's|wendys|温蒂,温迪,355,美国的快餐连锁品牌，以方形汉堡与新鲜牛肉为特色
 c_(control),3,C|C: The Money of Soul and Possibility Control|c:_the_money_of_soul_and_possibility|c_the_money_of_soul_and_possibility_control|control|control:_the_money_of_soul_and_possibility|金钱掌控,C：金钱掌控,354,龙之子工作室制作的2011年原创科幻动画，以金钱与未来为题材
 gachimuchi,3,Gachimuchi|gachigasm|ガチムチ|筋肉兄贵,兄贵,354,以健美男性摔跤影像为素材的日本网络迷因文化，又称哲学
-heroman,3,HEROMAN|HEROMAN英雄主义,HEROMAN,354,Stan Lee参与原案、BONES制作的2010年机器人动画，另有太田多门作画的漫画版
+heroman,3,HEROMAN英雄主义,HEROMAN,354,Stan Lee参与原案、BONES制作的2010年机器人动画，另有太田多门作画的漫画版
 plants_vs._zombies_2,3,Plants vs. Zombies 2|plants_vs_zombies_2,植物大战僵尸2,354,植物大战僵尸的手机续作，2013年推出并持续更新
 sayonara_lara,3,goodbye_lara,再见拉拉,354,Kinema Citrus成立15周年的原创动画，题材取自人鱼公主
 c.c._lemon,3,C.C.レモン,C.C.柠檬,353,三得利推出的柠檬味碳酸饮料，广告曾使用辛普森一家角色
@@ -2546,7 +2546,7 @@ pokemon_mystery_dungeon:_explorers_of_time/darkness/sky,3,Pokemon Mystery Dungeo
 urasekai_picnic,3,Otherside Picnic|otherside_picnic|裏世界ピクニック|里世界远足,里世界郊游,350,宫泽伊织的科幻奇幻小说，2021年由Liden Films改编为动画
 dosanko_gal_wa_namaramenkoi,3,Dosanko Gal wa Namaramenkoi|dosanko_gyaru_wa_namaramenkoi|hokkaido_gals_are_super_adorable!|北海道辣妹很可爱,北海道辣妹贼拉可爱,349,伊科田海创作的校园恋爱漫画，2024年改编动画
 hara_hara!!,3,,孕ら☆ハラっ!!,349,Swan于2007年推出的成人游戏，以学园为舞台
-igaku_(utau),3,Igaku|Medicine|medicine_(utau)|医药(UTAU),医药,349,原口沙辅创作、重音テト演唱的UTAU歌曲
+igaku_(utau),3,Igaku|Medicine|medicine_(utau)|医药（UTAU）,医药,349,原口沙辅创作、重音テト演唱的UTAU歌曲
 devil_summoner:_soul_hackers,3,Devil Summoner: Soul Hackers|soul_hackers|soulhackers|悪魔召唤师 灵魂黑客,恶魔召唤师 灵魂黑客,348,1997年登陆世嘉土星的恶魔召唤师系列角色扮演游戏
 hapymaher,3,Hapimera|ハピメア,Hapymaher,348,Purple Software的视觉小说系列，以梦境与恋爱为主题
 himekishi_olivia,3,,姬骑士奥莉维亚,348,以公主骑士为主角的日本成人向游戏作品
@@ -2563,7 +2563,7 @@ taiko_no_tatsujin,3,Taiko no Tatsujin|太鼓之达人,太鼓达人,346,万代南
 tom_clancy's_the_division,3,Tom Clancy's The Division|division|the_division|thedivision|汤姆克兰西的全境封锁,全境封锁,346,育碧与Massive开发的第三人称射击角色扮演游戏系列
 dragon_quest_ix,3,Dragon Quest IX|dragon_quest_9|勇者斗恶龙IX 星空的守护者,勇者斗恶龙9,345,2009年登陆任天堂DS的系列第九作，主打多人联机
 pokemon_sleep,3,Pokémon Sleep|宝可梦Sleep,宝可梦睡眠,345,手机上的宝可梦衍生游戏，通过记录睡眠时间来影响游戏内容
-sonic_the_hedgehog_(archie_comics),3,Archie Sonic|archiesonic|索尼克Archie漫画|音速小子(阿奇漫画版),刺猬索尼克（阿奇漫画）,345,阿奇漫画出版的索尼克漫画系列，1993年至2017年连载
+sonic_the_hedgehog_(archie_comics),3,Archie Sonic|archiesonic|索尼克Archie漫画|音速小子（阿奇漫画版）,刺猬索尼克（阿奇漫画）,345,阿奇漫画出版的索尼克漫画系列，1993年至2017年连载
 tantei_wa_mou_shindeiru,3,The Detective Is Already Dead|the_detective_is_already_dead|侦探已经，死了。|探偵はもう、死んでいる,侦探已经死了,345,二语十创作的轻小说，有漫画与动画改编，围绕侦探与助手展开
 the_legend_of_zelda:_link's_awakening,3,The Legend of Zelda: Link's Awakening|塞尔达传说 梦见岛,塞尔达传说 织梦岛,345,塞尔达传说系列第四作，1993年登陆Game Boy
 twin_angel,3,Kaitou Tenshi Twin Angel|双天使|快盗天使Twin Angel,快盗天使,345,Trivy与Sammy推出的魔法少女题材多媒体企划
@@ -2601,7 +2601,7 @@ good_omens,3,Good Omens|goodomens,好兆头,338,改编自盖曼与普拉切特�
 hyakka_ryouran_samurai_girls,3,Samurai Girls|hyakka-ryoran|hyakka-ryouran|hyakka_ryoran|hyakka_ryoran_samurai_girls|hyakka_ryouran|百花繚乱 サムライガールズ|百花缭乱 武士女孩,百花缭乱 武士少女,338,铃木晓的轻小说，以架空江户为舞台，2010年动画化
 ikemen_onna_to_hakoiri_musume,3,,帅哥女与深闺少女,338,もちオーレ原作、まじょこいど作画的百合漫画
 inabakumori,3,Inabakumori|inaba_kumori|稲葉曇,稻叶昙,338,以歌爱雪为主要声源的VOCALOID音乐制作人，擅长电音
-kakyuusei_2,3,リトルシスター2|下级生2,下级生2,338,ELF 2004年发售的恋爱养成成人游戏
+kakyuusei_2,3,リトルシスター2,下级生2,338,ELF 2004年发售的恋爱养成成人游戏
 majutsushi_orphen,3,Sorcerous Stabber Orphen|sorcerous_stabber_orphen|魔剑士奥芬|魔術士オーフェン,魔术师奥芬,338,秋田祯信创作的奇幻小说系列，后被改编为动画与游戏
 orc_wa_nozomanai,3,,オークは望まない,338,岛崎无印的奇幻漫画，讲述兽人救下被王国追捕的魔女莉娜后，与她一起逃亡的故事
 persona_4:_dancing_all_night,3,P4D|Persona 4: Dancing All Night|女神异闻录4 通宵热舞,女神异闻录4 彻夜热舞,338,女神异闻录4衍生的节奏游戏，2015年登陆PS Vita，由Atlus与Dingo开发
@@ -2611,7 +2611,7 @@ pokemon:_the_electric_tale_of_pikachu,3,The Electric Tale of Pikachu|dengeki!_pi
 saikin_yatotta_maid_ga_ayashii,3,The Maid I Hired Recently Is Mysterious|the_maid_i_hired_recently_is_mysterious|最近雇ったメイドが怪しい|最近雇的女佣有点神秘,最近雇的女仆有点奇怪,337,昆布わかめ的漫画及改编动画，讲述新雇女仆的恋爱喜剧
 sora_yori_mo_tooi_basho,3,A Place Further than the Universe|a_place_further_than_the_universe|yorimoi|宇宙よりも遠い場所,比宇宙更远的地方,337,Madhouse制作的原创青春动画，讲述少女们前往南极的旅程
 tsuma_shibori,3,,妻しぼり,337,AliceSoft制作的成人向恋爱冒险游戏，围绕主人公与同住女性的生活展开
-all_saints_street,3,All Saints Street|allsaintsstreet|wan_sheng_jie|万圣街,万圣街,336,Lingzi创作的中国网络漫画，描写各国妖怪合租公寓的日常
+all_saints_street,3,All Saints Street|allsaintsstreet|wan_sheng_jie,万圣街,336,Lingzi创作的中国网络漫画，描写各国妖怪合租公寓的日常
 anyamal_tantei_kirumin_zoo,3,Anyamal Tantei Kiruminzoo|animal_detective_kirumin_zoo|あにゃまる探偵 キルミンずぅ|动物侦探奇鲁敏,动物侦探Kiruminzoo,336,Satelight制作的原创变身动画，三姐妹可变成动物与奇鲁敏
 how_to_train_your_dragon_(series),3,How to Train Your Dragon|驯龙骑士,驯龙高手,336,改编自英国儿童小说的梦工厂动画电影系列
 kore_ga_watashi_no_goshujin-sama,3,He Is My Master|he_is_my_master|これが私の御主人様|这是我的主人,我的主人爱作怪,336,以女仆与cosplay为主题的搞笑恋爱喜剧漫画，2002至2007年连载
@@ -2627,7 +2627,7 @@ jurassic_park_(series),3,jurassic_park_(franchise)|侏罗纪世界,侏罗纪公�
 golden_sun,3,Golden Sun|黄金的太阳,黄金太阳,333,Camelot开发、任天堂发行的GBA角色扮演游戏系列
 monobeno,3,Monobeno|ものべの|茂伸,茂伸奇谈,333,Lose社的和风民俗视觉小说，原画由Cura负责
 phoenix_wright:_ace_attorney,3,Phoenix Wright: Ace Attorney|ace_attorney_1|gyakuten_saiban_1|逆转裁判1,逆转裁判（初代）,333,逆转裁判系列首作，成步堂龙一作为辩护律师首次登场
-wario_land,3,Wario Land|warioland|瓦力欧大陆,瓦力欧大陆,333,以瓦利欧为主角的平台动作游戏系列，多为掌机上的2D作品
+wario_land,3,Wario Land|warioland,瓦力欧大陆,333,以瓦利欧为主角的平台动作游戏系列，多为掌机上的2D作品
 camp_buddy,3,CampBuddy|营友,Camp Buddy,332,BLits Games的男性向恋爱视觉小说，以夏令营为舞台
 kamen_rider_agito_(series),3,假面骑士AGITO|幪面超人亚积多|幪面超人亞傑多,假面骑士亚极陀,332,平成假面骑士第2作，2001年播出
 little_tail_bronx,3,Littletailbronx|小小尾巴布朗克斯|小尾巴布朗克斯,Little Tail Bronx,332,CyberConnect2的兽人题材游戏系列，各作共享天空岛屿的世界观
@@ -2643,7 +2643,7 @@ paripi_koumei,3,Ya Boy Kongming!|ya_boy_kongming!|パリピ孔明|派对浪客�
 steampunk_(liarsoft),3,Liarsoft蒸汽朋克|Steampunk Series|スチームパンクシリーズ,蒸汽朋克系列,331,Liarsoft的成人视觉小说系列，以蒸汽朋克世界观与悬疑剧情为特色
 toki_wo_kakeru_shoujo,3,The Girl Who Leapt Through Time|Tokikake|the_girl_who_leapt_through_time|toki_o_kakeru_shoujo|時をかける少女|跳躍吧！時空少女,穿越时空的少女,331,筒井康隆的科幻小说，多次改编为影视与动画，细田守版最为知名
 zone_of_the_enders_(series),3,zone_of_the_enders,终极地带（系列）,331,科乐美推出、小岛秀夫参与制作的机甲动作游戏系列，并有漫画与动画等衍生作品
-fire_emblem_gaiden,3,FE外传|Fire Emblem Gaiden|fe2|ファイアーエムブレム外伝|火焰之纹章外传|火焰纹章外传,火焰之纹章外传,330,《火焰之纹章》系列第二作，登陆FC，2017年重制为Echoes
+fire_emblem_gaiden,3,FE外传|Fire Emblem Gaiden|fe2|ファイアーエムブレム外伝|火焰纹章外传,火焰之纹章外传,330,《火焰之纹章》系列第二作，登陆FC，2017年重制为Echoes
 grisaia_no_meikyuu,3,Grisaia no Meikyuu|The Labyrinth of Grisaia|グリザイアの迷宮|灰色迷宫,灰色的迷宫,330,《灰色》系列第二作，2012年发售，补完主角雄二过去的篇章
 ice_climber,3,Ice Climber|ice_climbers|敲冰塊,敲冰块,330,任天堂1985年推出的平台动作游戏，玩家操作波波与娜娜攀登冰山
 kanokon,3,Kanokon|かのこん|狐仙女友,我的狐仙女友,330,西野胜海的轻小说，2008年改编为动画
@@ -2683,7 +2683,7 @@ xxxholic,3,xxxHOLiC|ホリック|四月一日灵异事件簿|次元魔女,XXXHOL
 bakumatsu_rouman,3,Last Blade|The Last Blade|gekka_no_kenshi|last_blade|the_last_blade|幕末浪漫|幕末浪漫 月華の剣士,月华剑士,325,SNK的幕末题材剑戟格斗游戏系列
 bionicle,3,810nicle|810nicleday|BIONICLE|legobionicle|乐高生化战士|生化战争,生化战士,325,乐高2000年至2010年推出的积木系列，以科幻与部落风格为特色
 grand_summoners,3,グランドサマナーズ|格兰召唤师,Grand Summoners,325,日本推出的手机角色扮演游戏，以像素画风与联动活动著称
-happy_sugar_life,3,ハッピーシュガーライフ|幸福甜蜜生活|快乐砂糖生活,幸福甜蜜生活,325,键空とみやき的漫画，讲述少女砂糖与盐的扭曲同居生活，2018年动画化
+happy_sugar_life,3,ハッピーシュガーライフ|快乐砂糖生活,幸福甜蜜生活,325,键空とみやき的漫画，讲述少女砂糖与盐的扭曲同居生活，2018年动画化
 ombok_diving_and_delivery_services,3,,Ombok Diving and Delivery Services,325,Cessa创作的印尼语网络漫画，2013至2014年连载，主角为Arung Samudra
 seeno_de!_hasu_no_sora!,3,,Seeno de! Hasu no Sora!,325,《Love Live!莲之空女学院学园偶像俱乐部》的网综节目
 shantae:_half-genie_hero,3,Shantae: Half-Genie Hero|香缇：半精灵英雄|香蒂：半精灵英雄,桑塔：半精灵英雄,325,WayForward开发的桑塔系列第四作，采用手绘美术的横版动作游戏
@@ -2765,10 +2765,10 @@ rumble_roses,3,Rumble Roses|格斗玫瑰,摔角玫瑰,311,Konami开发的女子�
 umayuru,3,うまゆる|马娘四格,摇曳马娘,311,《赛马娘》的迷你动画，在官方YouTube频道播出
 moto_teki_kanbu-san_wa_mahou_shoujo_ni_o_netsu,3,元敵幹部さんは魔法少女にお熱|もとまほ,前敌方干部对魔法少女着迷,310,作者Raru Buran（诗瑞）创作的原创百合魔法少女全彩网络漫画及同人系列
 asobi_ni_iku_yo!,3,cat_planet_cuties|あそびにいくヨ!|一起去玩吧,玩伴猫耳娘,310,神野オキナ的轻小说，描写少年与猫耳外星人的同居生活
-kamichu!,3,かみちゅ!|神是中学生,神是中学生,310,Brain's Base 2005年的动画，讲述中学生成为地方神
+kamichu!,3,かみちゅ!,神是中学生,310,Brain's Base 2005年的动画，讲述中学生成为地方神
 mahou_senshi_elixir_knights,3,魔法战士圣杯骑士|魔法戦士エリクサーナイト,魔法戦士エリクシルナイツ,310,Triangle开发的成人游戏，为魔法战士系列的变身题材作品
 manaria_friends,3,Mysteria Friends|玛娜利亚学院,玛娜莉亚的朋友们,310,2019年冬动画，改编自《巴哈姆特之怒》的玛娜莉亚魔法学院活动
-power_rangers,3,powerrangers|超凡战队|金刚战士,超凡战队,310,改编自日本超级战队的美国特摄系列，1993年起播出
+power_rangers,3,powerrangers|金刚战士,超凡战队,310,改编自日本超级战队的美国特摄系列，1993年起播出
 princess_lover,3,プリンセスラバー,公主恋人,310,Ricotta2008年推出的成人向恋爱冒险游戏，并有动画改编
 jujutsu_kaisen_modulo,3,jujutsu_kaisen_mojuro,咒术回战 Modulo,309,芥见下下原作、岩崎优次作画的《咒术回战》续篇，2025年开始连载
 kiddy_grade,3,KIDDY GRADE|キディ・グレイド,银河战警,309,GONZO制作的科幻动作动画，2002年播出，以赏金猎人少女为主角
@@ -2785,8 +2785,8 @@ river_city_girls,3,River City Girls|rcgirls|rivercitygirls|河城区少女,热�
 sonic_riders_(series),3,Sonic Riders|sonicriders|音速小子競速,索尼克竞速（系列）,307,索尼克系列的悬浮滑板竞速游戏系列，共三部作品
 the_distortion_detective,3,The Distortion Detective|distortion_detective|distortiondetective,扭曲侦探,307,Project Moon的韩国网络小说，与《废墟图书馆》《边狱公司》共享世界观
 atelier_lydie_&_suelle,3,atelier_lydie_and_suelle|莉蒂与苏尔的工作室|莉迪与苏瑞的工作室,莉迪与苏瑞的炼金工房,306,《炼金工房》系列第19作，不可思议三部曲的完结篇
-fire_emblem_warriors,3,fire_emblem_musou|圣火降魔录无双|火焰之纹章无双|火焰纹章无双,火焰之纹章无双,306,光荣特库摩《无双》与《火焰之纹章》联动的动作游戏
-gundam_narrative,3,机动战士高达NT|钢弹NT,机动战士高达NT,306,2018年上映的高达剧场版，故事发生在UC0097，接续独角兽
+fire_emblem_warriors,3,fire_emblem_musou|圣火降魔录无双|火焰纹章无双,火焰之纹章无双,306,光荣特库摩《无双》与《火焰之纹章》联动的动作游戏
+gundam_narrative,3,钢弹NT,机动战士高达NT,306,2018年上映的高达剧场版，故事发生在UC0097，接续独角兽
 kampfer,3,Kampfer|カンファー,肯普法,306,筑地俊彦的轻小说，2009年改编为动画
 masamune-kun_no_revenge,3,masamune-kun's_revenge|政宗くんのリベンジ,政宗君的复仇,306,竹冈叶月原作、Tiv作画的恋爱喜剧漫画
 portal_1,3,Portal|传送门,传送门1,306,Valve推出的第一人称解谜游戏，主角雪儿用传送门枪闯关，由GLaDOS主持测试
@@ -2918,7 +2918,7 @@ tenkuu_no_crystalia,3,天空のクリスタリア,天空的水晶,288,CyberAgent
 artwhirl_mahou_gakuen_no_otome-tachi,3,,アートワール 魔法学園の乙女たち,287,以魔法学园为舞台的日本美少女游戏
 azure_striker_gunvolt_3,3,苍蓝雷霆 GUNVOLT 3,苍蓝雷霆 钢伏特3,287,《苍蓝雷霆 钢伏特》系列第三作，2022年发售
 banjo-kazooie,3,Banjo-Kazooie|班卓熊,班卓熊大冒险,287,Rare开发的平台动作游戏系列，主角为熊班卓与鸟卡祖伊
-legend_of_mana,3,Legend of Mana|圣剑传说 玛娜传奇,圣剑传说 玛娜传奇,287,史克威尔1999年在PlayStation发售的动作角色扮演游戏，圣剑传说系列第四作
+legend_of_mana,3,Legend of Mana,圣剑传说 玛娜传奇,287,史克威尔1999年在PlayStation发售的动作角色扮演游戏，圣剑传说系列第四作
 one_-_kagayaku_kisetsu_e,3,ONE 光辉的季节|ONE ～向着光辉的季节～|one,ONE 辉之季节,287,Tactics制作的成人向视觉小说，1998年发售，制作团队后来成立Key
 resort_boin,3,リゾートBOIN,Resort BOIN,287,日本成人向游戏，以度假岛为舞台
 zero_escape:_toki_no_dilemma,3,zero_escape:_toki_no_jirenma|zero_time_dilemma,极限脱出：零时困境,287,《极限脱出》系列第三作及完结篇
@@ -2961,7 +2961,7 @@ grimms_echoes,3,グリムエコーズ,Grimms Echoes,280,Square Enix于2019年推
 idolmaster_xenoglossia,3,xenoglossia|偶像大师异说,偶像大师 XENOGLOSSIA,280,以偶像大师角色改编的机甲动画，设定与游戏不同
 joshiraku,3,女子落,女子落语,280,久米田康治原作、ヤス插画的漫画，2012年由J.C.Staff动画化
 kamen_rider_hibiki_(series),3,幪面超人响鬼,假面骑士响鬼,280,平成假面骑士第6作，以音击与鬼为主题
-one_piece_(live_action),3,One Piece真人剧|onepieceliveaction|onepiecenetflix|航海王真人版,航海王真人版,280,Netflix于2023年8月推出的《航海王》真人剧集
+one_piece_(live_action),3,One Piece真人剧|onepieceliveaction|onepiecenetflix,航海王真人版,280,Netflix于2023年8月推出的《航海王》真人剧集
 soredemo_machi_wa_mawatteiru,3,And Yet the Town Moves|and_yet_the_town_moves|即便如此小镇依然转动|女僕咖啡廳,女仆咖啡厅,280,石黑正数的校园日常漫画，2010年由SHAFT改编为动画
 the_fairly_oddparents,3,fairlyoddparents|fairyoddparents|thefairlyoddparents|theoddparents|神仙鬼爸妈|趣怪守护仙,反斗家族,280,Nickelodeon播出的美国动画，讲述男孩提米与两位神仙教父的故事
 the_king_of_fighters_all-stars,3,KOF全明星|kof_allstar|kofallstar,拳皇全明星,280,Netmarble开发的手机游戏，集结拳皇角色，2018年至2024年运营
@@ -2987,10 +2987,10 @@ ueno-san_wa_bukiyou,3,"How Clumsy you are, Miss Ueno|how_clumsy_you_are_miss_uen
 wild_arms_5,3,Wild Arms 5|狂野历险5,荒野兵器5,278,《荒野兵器》系列第五作，为系列十周年纪念作品
 arifureta_shokugyou_de_sekai_saikyou,3,Arifureta|平凡职业成就世界最强,平凡职业造就世界最强,277,白米良的异世界穿越轻小说，主角南云始从平凡职业逆袭变强
 diablo_(series),3,Diablo|大菠萝,暗黑破坏神,277,暴雪娱乐出品的暗黑奇幻动作角色扮演游戏系列
-kokoro_iroduku_koi_ga_shitai,3,Kokoro Iroduku Koi ga Shitai|想谈一场让心灵染色的恋爱,想谈一场让心灵染色的恋爱,277,千种みのり创作的恋爱题材短篇漫画，源自作者的原创角色
+kokoro_iroduku_koi_ga_shitai,3,Kokoro Iroduku Koi ga Shitai,想谈一场让心灵染色的恋爱,277,千种みのり创作的恋爱题材短篇漫画，源自作者的原创角色
 lapis_re:lights,3,Lapis Re:LiGHTs|宝石幻想之光,宝石幻想,277,结合偶像与魔法元素的跨媒体企划，含手机游戏与电视动画
 lattice_sos!_~happening&panic~,3,,Lattice SOS! ~Happening & Panic~,277,同人社团アトリエちょいす 2017年发售的同人RPG
-mulan_(movie),3,mulan_(1998_film)|花木兰(1998年电影)|迪士尼花木兰,花木兰,277,迪士尼1998年动画电影，改编自花木兰从军传说
+mulan_(movie),3,mulan_(1998_film)|花木兰（1998年电影）|迪士尼花木兰,花木兰,277,迪士尼1998年动画电影，改编自花木兰从军传说
 noragami,3,Noragami,野良神,277,安达渡嘉的漫画，以神明与神器为主题，2014年起改编动画
 pokemon_ranger_(series),3,pokemon_ranger|神奇宝贝巡护员|精灵宝可梦巡护员,宝可梦巡护员,277,宝可梦的衍生游戏系列，巡护员借宝可梦力量保护自然与人们
 shenmue,3,Shenmue,莎木,277,铃木裕主导、世嘉1999年推出的开放世界动作冒险游戏
@@ -3010,7 +3010,7 @@ seitokai_no_ichizon,3,Seitokai no Ichizon|student_council's_discretion|学生会
 sonic_(live_action),3,sonic_movie|sonicmovie|索尼克真人版|音速小子真人电影,刺猬索尼克（真人电影系列）,275,派拉蒙制作的索尼克真人电影系列，含电影与剧集
 yozakura_quartet,3,Yozakura Quartet|yozakura_shijuusou|夜樱四重奏 樱之歌,夜樱四重奏,275,ヤスダスズヒト创作的漫画，讲述人类与妖怪共存的樱新町，并有动画改编
 dept._heaven,3,约束之地|公主同盟|噩梦骑士,Dept. Heaven系列,274,Sting开发的幻想RPG系列，包含《约束之地》《公主同盟》《噩梦骑士》等作
-comiket_90,3,Comic Market 90|c90|コミックマーケット90,Comic Market 90,274,Comic Market第90届同人志即卖会，2016年8月12-14日举办
+comiket_90,3,c90|コミックマーケット90,Comic Market 90,274,Comic Market第90届同人志即卖会，2016年8月12-14日举办
 granblue_fantasy_versus,3,Granblue Fantasy Versus|碧蓝幻想VS,碧蓝幻想Versus,274,Arc System Works开发、以《碧蓝幻想》为题材的2D格斗游戏
 hibi_wa_sugiredo_meshi_umashi,3,Food For The Soul|hibimeshi|ひびめし,时光流逝，饭菜依旧美味,274,P.A.WORKS制作的料理题材原创动画，2025年4月开播
 love_live!_sunshine!!_the_school_idol_movie_over_the_rainbow,3,Love Live! Sunshine!! 剧场版 彩虹之上,Love Live! Sunshine!! 学园偶像电影 彩虹之上,274,《Love Live! Sunshine!!》的剧场版动画
@@ -3059,7 +3059,7 @@ super_robot_wars_z,3,Super Robot Wars Z|机战Z,超级机器人大战Z,269,《�
 vee_(vtuber),3,vee,VEE,269,索尼音乐娱乐日本推出的虚拟人才开发管理企划，2022年启动
 gothic_wa_mahou_otome,3,ごまおつ|ゴ魔乙|哥特魔法少女,ゴシックは魔法乙女,268,CAVE于2015年推出的手机弹幕射击游戏，仅在日本地区运营
 high_school_dxd_new,3,高校DXD NEW|高校龙中龙NEW,恶魔高校D×D NEW,268,《恶魔高校D×D》的第二季电视动画，2013年播出
-kizuato,3,Kizuato|キズアト|痕,痕,268,Leaf制作的恐怖悬疑成人向视觉小说，1996年发售，后于2002年与2009年重制
+kizuato,3,Kizuato|キズアト,痕,268,Leaf制作的恐怖悬疑成人向视觉小说，1996年发售，后于2002年与2009年重制
 krt_girls,3,K.R.T.GIRLS|高雄捷运少女,高捷少女,268,高雄捷运公司委托绘制的动漫风格代言少女系列
 the_last_of_us_(series),3,最后生还者|末日余生|美国末日,最后生还者（系列）,268,顽皮狗开发的末世生存动作冒险游戏系列，以真菌疫情后的世界为舞台
 ultraman_tiga_(series),3,Ultraman Tiga|ultramantiga|超人力霸王迪卡|超人迪加,迪迦奥特曼,268,《奥特曼》系列第12作，1996年播出，平成首部，首创形态转换设定
@@ -3067,7 +3067,7 @@ wwe,3,World Wrestling Entertainment|世界摔角娱乐,WWE,268,美国最大的�
 ghost_in_the_shell_(1995),3,攻壳机动队（1995）,攻壳机动队（1995年电影）,267,押井守执导的1995年《攻壳机动队》剧场版动画，奠定了系列映像基调
 dengeki_hime,3,Dengeki Hime|電撃姫,电击姬,267,1997至2014年发行的日本美少女游戏杂志
 night_wizard,3,Night Wizard|ナイトウィザード,暗夜魔法使,267,F.E.A.R.开发的TRPG，2002年首版，并有2007年电视动画版
-sonic_the_hedgehog_(2006),3,Sonic '06|刺猬索尼克(2006),索尼克2006,267,2006年发售的PS3与Xbox360平台游戏，为系列15周年作
+sonic_the_hedgehog_(2006),3,Sonic '06|刺猬索尼克（2006）,索尼克2006,267,2006年发售的PS3与Xbox360平台游戏，为系列15周年作
 the_beatles,3,The Beatles|披头四|甲壳虫乐队,披头士,267,1960年成立于利物浦的英国摇滚乐队，流行音乐史上影响深远
 touhou_lost_branch_of_legend,3,Lost Branch of Legend|東方光耀夜,东方光耀夜,267,Alioth Studio开发的东方Project同人卡牌构筑游戏
 yokohama_kaidashi_kikou,3,Yokohama Kaidashi Kikou|横滨出行购物记,横滨购物纪行,267,芦奈野仁的治愈系漫画，讲述仿生人阿尔法的日常
@@ -3097,19 +3097,19 @@ adventure_time:_fionna_and_cake,3,fionnaandcake|探險活寶：菲奧娜與蛋�
 fate/tiger_colosseum,3,Fate/Tiger Colosseum|命运/猛虎斗技场,Fate/老虎竞技场,263,卡普空基于《Fate/stay night》制作的Q版乱斗游戏
 garo_(tokusatsu_series),3,,牙狼〈GARO〉,263,雨宫庆太创作的日本特摄系列，围绕魔戒骑士与魔兽的战斗
 giant_robo,3,Giant Robo|ジャイアントロボ|大铁人 地球静止之日,机械巨神,263,横山光辉的机器人漫画，OVA《地球静止之日》为其改编
-goodbye_sengen_(vocaloid),3,Goodbye Declaration|グッバイ宣言|再见宣言,再见宣言,263,Chinozo创作的VOCALOID歌曲，由flower演唱，并有漫画与广播剧改编
+goodbye_sengen_(vocaloid),3,Goodbye Declaration|グッバイ宣言,再见宣言,263,Chinozo创作的VOCALOID歌曲，由flower演唱，并有漫画与广播剧改编
 servamp,3,,SERVAMP,263,田中Strike的漫画，描写高中生与吸血鬼仆人缔结契约的战斗
 arcana_heart_2,3,Arcana Heart 2|阿卡纳之心2,圣灵之心2,262,《圣灵之心》系列第二作，Examu开发的街机格斗游戏
 mahou_senshi_princess_tear,3,,魔法戦士プリンセスティア,262,魔法战士系列的成人游戏与OVA作品
 mahou_shoujo_tart_magica,3,puella_magi_tart_magica|tart_magica|魔法少女Tart☆玛吉卡|魔法少女塔特☆玛吉卡,魔法少女Tart☆Magica,262,魔法少女小圆的外传漫画，以贞德为主角，2013至2017年连载
-mega_man_x6,3,rockman_x6|洛克人X6,洛克人X6,262,洛克人X系列第六作
+mega_man_x6,3,rockman_x6,洛克人X6,262,洛克人X系列第六作
 queen's_blade_unlimited,3,QUEEN'S BLADE UNLIMITED,女王之刃 UNLIMITED,262,女王之刃的重启作，大崎シンヤ重新设计角色，主角为艾莉娜
 si_land,3,,SI LAND,262,在讲谈社Comic Days连载的日本漫画
 mondo_muyo!_tanetsuke_kyoka-sho,3,問答無用!種付け許可証~劣等遺伝子の俺でも国家権力でナカ出し放題~|問答無用!種付け許可証,问答无用！播种许可证,261,同人社团Diesel Mine开发的成人向文字冒险游戏，副标题为「劣等基因的我也能靠国家权力随便内射」
 bliss_(image),3,Bliss|Windows XP桌面壁纸|windows_xp_background|幸福,Bliss（Windows XP壁纸）,261,Windows XP的默认桌面壁纸，画面是蓝天白云与绿色丘陵
 cyberbots,3,钢铁战士,Cyberbots,261,CAPCOM的机甲格斗街机游戏，1995年推出并移植至家用机
 doko_demo_issyo,3,doko_demo_issho,到哪都相伴,261,索尼电脑娱乐推出的生活模拟游戏系列，主角为井上多罗
-koumajou_densetsu_2,3,koumajo_densetsu_2|touhouvania_2|红魔城伝説2|红魔城传说II,红魔城传说II,261,《红魔城传说》系列第二作，2023年以红魔城蕾米莉亚II之名重制
+koumajou_densetsu_2,3,koumajo_densetsu_2|touhouvania_2|红魔城伝説2,红魔城传说II,261,《红魔城传说》系列第二作，2023年以红魔城蕾米莉亚II之名重制
 kumo_desu_ga_nani_ka?,3,我是蜘蛛又怎样|轉生成蜘蛛又怎樣！,转生成蜘蛛又怎样！,261,讲述少女转生为蜘蛛并在异世界迷宫求生的轻小说，已改编动画
 ryuu_ga_gotoku_1,3,yakuza_1|人中之龙1|龙が如く1,如龙1,261,如龙系列首作，讲述桐生一马出狱后追查事件真相
 sketchbook_full_colors,3,Sketchbook ～full color's～|素描簿full colors,素描簿,261,小箱とたん的漫画，2007年改编为动画，描写美术部的日常
@@ -3225,7 +3225,7 @@ inou-battle_wa_nichijou-kei_no_naka_de,3,Inou Battle|inobato|inou_battle_wa_nich
 mayo_chiki!,3,Mayo Chiki!|mayo_chiki|迷途管家與懦弱的我,迷茫管家与懦弱的我,249,朝野始创作的轻小说，2011年被改编为动画
 wrestle_angels_survivor_2,3,レッスルエンジェルス サバイバー2,摔角天使幸存者2,249,《摔角天使幸存者》的续作游戏
 zom_100:_zombie_ni_naru_made_ni_shitai_100_no_koto,3,Zom 100|僵尸百分百～变成僵尸前想做的100件事～,僵尸百分百,249,麻生羽吕原作、高田康太郎作画的漫画，后改编为动画与真人电影
-bravely_second:_end_layer,3,BRAVELY SECOND|bravely_second|勇气默示录2：终结次元|勇气默示录Second,勇气默示录2：终结次元,248,勇气默示录系列的续作，在3DS平台推出的角色扮演游戏
+bravely_second:_end_layer,3,BRAVELY SECOND|bravely_second|勇气默示录Second,勇气默示录2：终结次元,248,勇气默示录系列的续作，在3DS平台推出的角色扮演游戏
 daredevil_(series),3,,夜魔侠,248,漫威漫画系列，主角为盲人律师马特·默多克化身的超级英雄
 gal_gun_(series),3,Gal Gun|Gal*Gun|少女射击Double Peace,少女射击,248,Inti Creates开发的系列游戏，含初代、Double Peace与2等作品
 phantom_kingdom,3,makai_kingdom|ファントム・キングダム|幻域王国,Phantom Kingdom,248,日本一软件出品的策略RPG，为魔界战记系列外传，海外改编为Makai Kingdom
@@ -3272,31 +3272,31 @@ monster_(manga),3,MONSTER|m0nster,怪物,244,浦泽直树的悬疑漫画，讲�
 witch's_heart,3,Witch's Heart|witch'sheart|witchsheart|ウィッチズ・ハート,魔女之心,244,IZ用RPG Maker制作的恐怖解谜游戏，少女被困诅咒洋馆的故事
 comic_unreal,3,,Comic Unreal,243,KILL TIME COMMUNICATION 2008年创刊的成人漫画杂志
 destiny_(game),3,Destiny|destiny2|天命,命运,243,Bungie开发的科幻第一人称射击游戏系列
-gravity_daze_2,3,Gravity Rush 2|重力眩晕2,重力眩晕2,243,《重力眩晕》的续作，2017年发售于PlayStation 4的动作游戏
+gravity_daze_2,3,Gravity Rush 2,重力眩晕2,243,《重力眩晕》的续作，2017年发售于PlayStation 4的动作游戏
 hololive_china,3,Hololive中国分部|holocn|hololive CN|hololive_cn|hololivecn,Hololive 中国,243,hololive曾在中国大陆运营的分部，主要在Bilibili活动
-poketoon,3,POKÉTOON|ポケトゥーン|宝可梦小动画,POKÉTOON,243,宝可梦Kids TV频道推出的宝可梦短篇动画系列
+poketoon,3,ポケトゥーン|宝可梦小动画,POKÉTOON,243,宝可梦Kids TV频道推出的宝可梦短篇动画系列
 portal_2,3,Portal 2,传送门2,243,传送门的续作，2011年推出，新增合作模式与更多剧情
-real_drive,3,RD潜脑调查室|Real Drive,RD潜脑调查室,243,Production I.G与士郎正宗合作的科幻动画
-sensha_otoko,3,战车男,战车男,243,TYPE-MOON 2009年愚人节企划，戏仿电车男
+real_drive,3,Real Drive,RD潜脑调查室,243,Production I.G与士郎正宗合作的科幻动画
+sensha_otoko,3,,战车男,243,TYPE-MOON 2009年愚人节企划，戏仿电车男
 superman_(2025),3,,超人（2025）,243,2025年由詹姆斯·古恩执导的超人真人电影，开启新DC宇宙
-the_great_ace_attorney_2:_resolve,3,dai_gyakuten_saiban_2|大逆转裁判2|大逆转裁判2 -Resolve-,大逆转裁判2,243,大逆转裁判系列的续作，2017年发售
+the_great_ace_attorney_2:_resolve,3,dai_gyakuten_saiban_2|大逆转裁判2 -Resolve-,大逆转裁判2,243,大逆转裁判系列的续作，2017年发售
 wild_arms_4,3,Wild Arms 4|狂野历险4,荒野兵器4,243,Media.Vision开发的西部题材RPG《荒野兵器》系列第四作
 gotcha!,3,Acacia|gotcha|宝可梦MV GOTCHA!,GOTCHA!,242,2020年宝可梦主题MV，使用BUMP OF CHICKEN的歌曲《Acacia》
 masou_gakuen_hxh,3,魔装学園H×H,魔装学园H×H,242,久慈マサムネ创作的轻小说，以机甲装备战斗为题材
 metroid_prime_3:_corruption,3,Metroid Prime 3: Corruption|银河战士Prime3 腐蚀,密特罗德Prime 3：腐蚀,242,Prime三部曲最终作，登陆Wii
 star_ocean:_integrity_and_faithlessness,3,Star Ocean 5|star_ocean_5|star_ocean_integrity_and_faithlessness|星之海洋5,星之海洋5 忠诚与背叛,242,《星之海洋》系列第五作
 terminator_2:_judgment_day,3,魔鬼终结者2,终结者2：审判日,242,詹姆斯·卡梅隆执导的1991年电影，为终结者系列第二部
-the_chara_cafe,3,THEキャラ|THE CHARA CAFE,THE CHARA CAFE,241,日本与各类ACG作品联动的主题咖啡厅品牌
+the_chara_cafe,3,THEキャラ,THE CHARA CAFE,241,日本与各类ACG作品联动的主题咖啡厅品牌
 coefont,3,CoeFont Studio|coefont_studio|coefontstudio,CoeFont,241,CoeFont公司运营的在线文字转语音服务，提供多位AI语音角色
-comiket_89,3,CM89|Comic Market 89|c89,Comic Market 89,241,Comic Market第89届同人志即卖会，2015年12月29-31日举办
+comiket_89,3,CM89|c89,Comic Market 89,241,Comic Market第89届同人志即卖会，2015年12月29-31日举办
 facebook,3,Facebook|脸谱,脸书,241,马克·扎克伯格创立的社交网络平台
-manemane_nichinichi,3,マネマネにちにち,マネマネにちにち,241,山本崇一朗创作的棒球题材搞笑漫画，2024年开始连载
+manemane_nichinichi,3,,マネマネにちにち,241,山本崇一朗创作的棒球题材搞笑漫画，2024年开始连载
 project-sp,3,project_sp,Project SP,241,在bilibili活动的中国VTuber企划，又称psplive
 psychic_hearts,3,,Psychic Hearts,241,日本桌面角色扮演游戏，并提供角色检索服务
-super_metroid,3,Super Metroid|超级密特罗德,超级密特罗德,241,1994年登陆SFC的《银河战士》系列第三作
+super_metroid,3,Super Metroid,超级密特罗德,241,1994年登陆SFC的《银河战士》系列第三作
 twinbee,3,TwinBee|ツインビー,兵蜂,241,科乐美1985年推出的街机纵向卷轴射击游戏，以蜜蜂造型战机为特色
 zanki_mugen-chan_vs_deathtrap_dungeon,3,,残機無限ちゃんvsデストラップダンジョン,241,窓口基创作的网络漫画，讲述拥有无限残机的少女挑战死亡陷阱地牢的故事
-sin:_nanatsu_no_taizai,3,seven_mortal_sins|Sin七つの大罪|七つの大罪(ホビージャパン)|sin七つの大罪XTASY|sin 七大罪|sin 七つの大罪,sin 七大罪,240,Hobby Japan企划的魔王题材多媒体作品，以手办为起点，2017年改编动画
+sin:_nanatsu_no_taizai,3,seven_mortal_sins|Sin七つの大罪|七つの大罪(ホビージャパン)|sin七つの大罪XTASY|sin 七つの大罪,sin 七大罪,240,Hobby Japan企划的魔王题材多媒体作品，以手办为起点，2017年改编动画
 air_gear,3,Air Gear|飛輪少年,飞轮少年,240,大暮维人创作的漫画，以空中轮滑运动为题材
 avatar_2.0_project,3,avatar2.0,Avatar 2.0 Project,240,TWIN PLANET、pixiv 与 SHOWROOM 于 2018 年共同启动的虚拟艺人企划，使用 VRoid Studio 制作角色模型
 corpse_party,3,Corpse Party|コープスパーティー,尸体派对,240,Team GrisGris的同人恐怖游戏，后在PSP等平台重制
@@ -3308,7 +3308,7 @@ soulcalibur_v,3,soul_calibur_v|刀魂5|剑魂5,灵魂能力5,240,《灵魂能力
 warzard,3,Red Earth|Warzard|red_earth_(game),红色大地,240,Capcom于1996年推出的CPS3格斗游戏，日版名为Warzard
 blazblue_remix_heart,3,ブレイブルー リミックスハート|蒼翼默示錄 Remix Heart,苍翼默示录 Remix Heart,239,苍翼默示录的漫画外传作品
 freezing_(series),3,Freezing|结界女王,零度战姬,239,韩国漫画Lim Dall-Young原作、金广贤作画的战斗漫画，2011年改编动画
-hengen_souki_shine_mirage,3,変幻装姫シャインミラージュ,変幻装姫シャインミラージュ,239,でぃふぃーと创作的成人向变身英雄小说，另有游戏与高浜太郎绘制的漫画改编
+hengen_souki_shine_mirage,3,,変幻装姫シャインミラージュ,239,でぃふぃーと创作的成人向变身英雄小说，另有游戏与高浜太郎绘制的漫画改编
 hourou_musuko,3,Wandering Son|wandering_son|放浪息子,放浪男孩,239,志村贵子的漫画，讲述性别认同困惑的少男少女，2011年动画化
 kaii_to_otome_to_kamikakushi,3,Mysterious Disappearances|kaii_to_otome_to_kamigakushi|mysterious_disappearances|怪異と乙女と神隠し,怪异与少女与神隐,239,ぬじま的漫画，2024年春改编为动画
 kamen_rider_black_(series),3,假面騎士BLACK|幪面超人Black,假面骑士Black,239,假面骑士系列第8作，1987年播出
@@ -3347,9 +3347,9 @@ armored_core:_for_answer,3,ACFA|Armored Core: For Answer|装甲核心4A,装甲�
 bokutachi_wa_hitotsu_no_hikari,3,僕たちはひとつの光|我们是同一束光,我们是一束光,235,Love Live!剧场版的片尾曲，由μ's演唱
 drawfee,3,,Drawfee,235,由多位画师主持的喜剧向绘画YouTube频道
 japan_railways,3,JR日本铁路|JR日本铁道|Japan Railways,日本铁路,235,日本国有铁道民营化后成立的七家JR铁路公司集团
-kirby:_triple_deluxe,3,卡比三重豪华|星之卡比 三重豪华,星之卡比 三重豪华,235,任天堂3DS上的首款卡比游戏，2014年发售，沿用传统玩法并加入新能力
+kirby:_triple_deluxe,3,卡比三重豪华,星之卡比 三重豪华,235,任天堂3DS上的首款卡比游戏，2014年发售，沿用传统玩法并加入新能力
 mahou_shoujo_madoka_magica_portable,3,,魔法少女小圆Portable,235,万代2012年在PSP平台发行的小圆游戏，首次公开主角们的魔女形态
-metroid:_zero_mission,3,密特罗德：零点任务,密特罗德：零点任务,235,初代《密特罗德》的重制版，2004年登陆GBA
+metroid:_zero_mission,3,,密特罗德：零点任务,235,初代《密特罗德》的重制版，2004年登陆GBA
 vchiban,3,V-Chiban,Vchiban,235,2023年成立的小型VTuber团体，以咖啡店与拟似家庭为主题
 11eyes,3,11eyes -罪と罰と贖いの少女-|11eyes CrossOver,11eyes,234,Lass制作的成人向视觉小说，副标题为罪与罚与赎的少女
 athena_(series),3,Athena|麻宫雅典娜,雅典娜,234,SNK的横版动作游戏系列，以雅典娜公主为主角
@@ -3421,7 +3421,7 @@ isshiki-san_wa_koi_wo_shiritai.,3,Isshiki-san Wants to Know About Love|isshiki-s
 nichijou_kamoshirenai,3,,日常かもしれない,229,wolrero的网络漫画，以四位角色的搞笑日常为主题
 sengoku_musou_2,3,Samurai Warriors 2|samurai_warriors_2|戦国無双2,战国无双2,229,光荣《战国无双》系列第二作，以日本战国武将为可操作角色的动作游戏
 shachiku_succubus_no_hanashi,3,社畜サキュバスの話|社畜女梦魔的故事,社畜魅魔的故事,229,描写在现代社会当社畜的魅魔日常生活的同人漫画
-star_wars:_the_force_awakens,3,Star Wars: The Force Awakens|star_wars_episode_7|star_wars_episode_vii|星球大战7|星球大战7：原力觉醒,星球大战7：原力觉醒,229,2015年上映的星战后传三部曲首部，故事发生在绝地归来30年后
+star_wars:_the_force_awakens,3,Star Wars: The Force Awakens|star_wars_episode_7|star_wars_episode_vii|星球大战7,星球大战7：原力觉醒,229,2015年上映的星战后传三部曲首部，故事发生在绝地归来30年后
 sunoharasou_no_kanrinin-san,3,Miss Caretaker of Sunohara-sou|miss_caretaker_of_sunohara-sou|阳春庄的管理员小姐,春原庄的管理员小姐,229,ねこうめ创作的漫画，讲述少年与公寓管理员小姐的日常
 titanic_(movie),3,Titanic|铁达尼号,泰坦尼克号,229,詹姆斯·卡梅隆执导的1997年爱情灾难电影，以泰坦尼克号沉没为背景
 xianjian_qixia_zhuan,3,Xian Jian Qi Xia Zhuan|Chinese Paladin,仙剑奇侠传,229,姚壮宪创作、软星开发的仙侠题材游戏及多媒体企划
@@ -3442,7 +3442,7 @@ freedom_planet,3,Freedom Planet|freedomplanet|自由行星,自由星球,227,受�
 linux,3,,Linux,227,基于Linux内核的自由开源类Unix操作系统家族，吉祥物为企鹅Tux
 majin_tantei_nougami_neuro,3,Neuro: Supernatural Detective|neuro:_supernatural_detective|魔人侦探涅罗|魔人侦探食脑奈罗,魔人侦探脑啮涅罗,227,松井优征创作的推理漫画，2005至2009年连载于周刊少年Jump
 monster_hunter_3,3,モンスターハンター3|怪物猎人 3tri,怪物猎人3,227,怪物猎人系列第三世代首作，Wii平台发行
-paper_mario_64,3,Paper Mario 64|纸片马力欧64,纸片马力欧64,227,任天堂64上的首部纸片马力欧RPG，日版名为马力欧物语
+paper_mario_64,3,Paper Mario 64,纸片马力欧64,227,任天堂64上的首部纸片马力欧RPG，日版名为马力欧物语
 ring_dream,3,リングドリーム,Ring Dream,227,女子职业摔角题材的手机卡牌游戏，2012至2020年运营
 ruridragon,3,ruri_dragon,琉璃龙龙,227,真藤雅兴的漫画，2022年起在周刊少年Jump连载
 searching_for_a_world_that_doesn't_exist,3,,寻找不存在的世界,227,Minecraft的另类实境游戏，由YouTuber Wifies创作推广
@@ -3488,7 +3488,7 @@ tenjou_tenge,3,Tenjo Tenge,天上天下,223,大暮维人创作的格斗漫画，
 touran-sai,3,,玉钢学园斗乱祭,223,Pixiv上征集持刀穿学兰或水手服角色的插画企划
 ultraman_gaia_(series),3,ultramangaia|奥特曼盖亚|超人佳亚（港）|超人力霸王盖亚（台）,盖亚奥特曼,223,《奥特曼》系列第14作，首次加入第二位奥特曼主角与蓝色奥特曼阿古茹
 ai_shite!_homun,3,,アイして! ホムン,222,作者Endou Hiroto创作的原创角色系列
-dankira!!!,3,"ダンキラ!!!|Boys, be DANCING!",ダンキラ!!!,222,科乐美2019年推出的舞蹈节奏手游，以红鹤学园的少年舞者们为主角
+dankira!!!,3,"Boys, be DANCING!",ダンキラ!!!,222,科乐美2019年推出的舞蹈节奏手游，以红鹤学园的少年舞者们为主角
 liar_dancer_(synthesizer_v),3,ライアーダンサー,Liar Dancer,222,Masarada制作、重音テト演唱的Synthesizer V歌曲
 passion_(manhwa),3,激情|패션,Passion,222,由Yuuji原作、Kangjak作画的韩国BL网络漫画，背景为UNHRDO组织
 phantasy_star_online,3,PSO|梦幻之星在线,梦幻之星Online,222,世嘉推出的线上动作角色扮演游戏，主机平台早期网络游戏代表作
@@ -3538,7 +3538,7 @@ metal_slug_attack,3,Metal Slug Attack|合金弹头：进攻,合金弹头攻击,2
 monster_high_(g1),3,Monster High|monsterhighg1|怪兽高中|怪物高中,怪兽高中（第一代）,219,怪兽高中玩偶品牌的第一代系列，2010年起推出
 mountain_dew,3,Mountain Dew,激浪,219,百事公司旗下的碳酸饮料品牌，1940年在美国诞生
 zeno_(game),3,zeno|zeno_game|zeno_remake,ZENO,219,Umami Mazu用RPG Maker制作的心理学恐怖RPG
-resident_evil_(2026_movie),3,生化危机（2026年电影）,生化危机（2026年电影）,218,基于《生化危机》系列改编的2026年科幻恐怖喜剧电影，由奥斯汀·艾布拉姆斯主演
+resident_evil_(2026_movie),3,,生化危机（2026年电影）,218,基于《生化危机》系列改编的2026年科幻恐怖喜剧电影，由奥斯汀·艾布拉姆斯主演
 aurora_flower_(love_live!),3,aurora_flower|极光之花,AURORA FLOWER,218,《Love Live!莲之空》中三支小队共同演唱的歌曲
 gigo,3,GENDA GiGO|ギーゴ,GiGO,218,日本连锁电玩城，前身为世嘉游戏中心
 gunvolt_chronicles_luminous_avenger_ix,3,Gunvolt Chronicles: Luminous Avenger iX|白钢之X,苍蓝雷霆 光之复仇者iX,218,Inti Creates《苍蓝雷霆》的外传，以平行世界为舞台，2019年发售
@@ -3579,7 +3579,7 @@ haou_taikei_ryuu_knight,3,Lord of Lords Ryu Knight|haou_daikei_ryuu_knight|lord_
 majo_no_ochakai,3,,魔女的茶会,215,Frontwing开发的魔女题材视觉小说
 mugen_senshi_valis,3,Valis|梦幻战士法利斯,梦幻战士瓦里斯,215,日本テレネット开发的动作游戏系列，以少女麻生优子与魔剑瓦利斯为核心
 nandemo_iu_koto_wo_kiite_kureru_akane-chan_(voiceroid),3,Seyana|什么都听你的小茜,什么话都听的茜酱,215,GYARI制作的VOICEROID歌曲视频，以琴叶茜和结月缘的对话展开
-one_piece_film:_gold,3,ONE PIECE FILM GOLD|onepiecefilmgold|航海王之黄金城,航海王之黄金城,215,2016年上映的第13部《航海王》剧场版
+one_piece_film:_gold,3,ONE PIECE FILM GOLD|onepiecefilmgold,航海王之黄金城,215,2016年上映的第13部《航海王》剧场版
 pia_carrot_e_youkoso!!_3,3,Pia Carrot 3|Piaキャロットへようこそ!!3|pia_carrot_3,欢迎来到Pia Carrot!!3,215,系列第三作，2001年发售的恋爱模拟游戏
 rimworld,3,RimWorld,环世界,215,Ludeon Studios的殖民地模拟生存游戏，舞台为边境星球
 shin_megami_tensei_iv,3,Shin Megami Tensei IV|真女神转生IV,真女神转生4,215,真女神转生系列第四部编号作，2013年发售的3DS角色扮演游戏
@@ -3608,7 +3608,7 @@ shinkansen_henkei_robo_shinkalion,3,新干线变形机器人 新卡利安|新幹
 tetoris_(synthesizer_v),3,TETRIS|テトリス,Tetris,213,柊マグネタイト创作的Synthesizer V歌曲，由重音テト演唱，编曲引用俄罗斯方块主题曲
 thunderbolt_fantasy,3,Thunderbolt Fantasy|thunderboltfantasy|东离剑游记,东离剑游纪,213,虚渊玄编剧、Nitroplus与霹雳国际多媒体合作的台日布袋戏奇幻剧
 transformers:_japanese_generation_1,3,,变形金刚 日版G1,213,日本独占的G1续作动画，包含《头领战士》等多部作品
-comiket_84,3,C84|Comic Market 84,Comic Market 84,212,Comic Market第84届同人志即卖会，2013年8月10-12日举办
+comiket_84,3,C84,Comic Market 84,212,Comic Market第84届同人志即卖会，2013年8月10-12日举办
 doctor_strange_(series),3,Doctor Strange,奇异博士,212,漫威漫画中以奇异博士为主角的系列
 hisabisa_ni_atta_osananajimi_ga_iroiro_to_seichou_shiteirunoni_nounai_dake_seichou_shiteinakute_douyou_shiteiru,3,久別重逢的青梅竹马成长了但只有内心没成长而动摇,久々に会った幼馴染がいろいろと成長しているのに脳内だけ成長していなくて動揺している,212,成人漫画系列，讲述与长大的青梅竹马重逢的故事
 kyuusaikei_v-ttara_messiah-chan,3,,救済系Vッタラー✟メシアちゃん,212,ぱげらった创作的互动恐怖漫画，读者通过直播镜头观看虚拟主播メシアちゃん
@@ -3631,7 +3631,7 @@ neopets,3,Neopets|neopet|尼奥宠物站,尼奥宠物,211,1999年上线的虚拟
 summer_memories,3,,Summer Memories,211,Doujin Otome于2020年推出的成人游戏
 taito,3,TAITO|泰托,太东,211,日本老牌游戏与街机公司，总部位于东京新宿，以街机与玩具业务闻名
 tate_no_yuusha_no_nariagari_rerise,3,,盾之勇者成名录 ReRise,211,改编自盾之勇者成名录的手机游戏，2021年上线，2023年结束服务
-yes!_precure_5_kagami_no_kuni_no_miracle_daibouken!,3,映画Yes!プリキュア5_鏡の国のミラクル大冒険!|Yes! 光之美少女5 镜之国的奇迹大冒险！,Yes! 光之美少女5 镜之国的奇迹大冒险！,210,2007年上映的《Yes! 光之美少女5》剧场版动画电影
+yes!_precure_5_kagami_no_kuni_no_miracle_daibouken!,3,映画Yes!プリキュア5_鏡の国のミラクル大冒険!,Yes! 光之美少女5 镜之国的奇迹大冒险！,210,2007年上映的《Yes! 光之美少女5》剧场版动画电影
 petit_planet,3,プチプラネット|PetitPlanet|プチプラネット創造部,星布谷地,210,米哈游开发的慢生活模拟经营游戏
 final_fantasy_brave_exvius,3,FFBE|最终幻想BRAVE EXVIUS,最终幻想：勇气启示录,210,Square Enix推出的《最终幻想》系列手机RPG
 korekara_no_someday,3,Korekara no Someday,これからのSomeday,210,《Love Live!》中μ's的歌曲，作为动画插曲使用
@@ -3702,7 +3702,7 @@ magical_astronomy,3,マジカルアストロノミー|Magical Astronomy,大空�
 mighty_morphin_power_rangers,3,Mighty Morphin Power Rangers|mightymorphin|mightymorphinpowerrangers|超凡战队|金刚战士,恐龙战队,204,美国超级英雄特摄剧，改编自日本超级战队系列恐龙战队
 mortal_kombat_1_(2023),3,Mortal Kombat 1,真人快打1,204,真人快打系列2023年新作，由刘康重建时间线
 pixiv_fantasia_wizard_and_knight,3,Pixiv Fantasia: Wizard and Knight,Pixiv Fantasia 魔法师与骑士,204,2011年下半年举办的Pixiv Fantasia企划，标为第5.5届
-rojiura_satsuki:_chapter_heroine_sanctuary,3,Rojiura Satsuki: Chapter Heroine Sanctuary|路地裏さつき,路地裏さつき,204,TYPE-MOON 2013年愚人节企划的视觉小说式游戏，围绕多位女主角展开
+rojiura_satsuki:_chapter_heroine_sanctuary,3,Rojiura Satsuki: Chapter Heroine Sanctuary,路地裏さつき,204,TYPE-MOON 2013年愚人节企划的视觉小说式游戏，围绕多位女主角展开
 steins;gate:_linear_bounded_phenogram,3,STEINS;GATE 線形拘束のフェノグラム|Steins Gate Linear Bounded Phenogram,命运石之门：线性拘束的树状图,204,《命运石之门》的衍生游戏，由多个平行故事构成
 yu-gi-oh!_rush_duel,3,rushduel|游☆戏☆王RUSH DUEL|游戏王突击决斗,游戏王RUSH DUEL,204,《游戏王》的简化卡牌规则，登场于《SEVENS》与《GO RUSH!!》
 phantasy_star_iii,3,ファンタシースターIII|時の継承者|梦幻之星3 时之继承者,梦幻之星3,203,世嘉1990年在MD平台推出的科幻RPG，为《梦幻之星》系列第三作
@@ -3730,7 +3730,7 @@ lotus_eaters,3,东方醉蝶华 Lotus Eaters|东方醉蝶华：食莲者|東方�
 poker_fate,3,,Poker Fate,201,2025年上线的手机扑克游戏，由7 Points Digital Tech开发发行
 sengoku_saga,3,,戦国サーガ,201,Mobage的手机卡牌游戏
 utawarerumono:_lost_flag,3,utawareru_mono:_lost_frag|うたわれるもの ロストフラグ|传颂之物Lost Flag|传颂之物：迷失传旗,传颂之物：失落的旗帜,201,《传颂之物》系列的手机游戏衍生作品
-vimalion_pro,3,VIMALION PR|VIMALION PROJECT|VIMALION Pro|vimalion|vimalion_project|vimalionpro,VIMALION PROJECT,201,Rice Deity与CircusP发起的非商业企划，为无声库角色设计原创形象
+vimalion_pro,3,VIMALION PR|VIMALION Pro|vimalion|vimalion_project|vimalionpro,VIMALION PROJECT,201,Rice Deity与CircusP发起的非商业企划，为无声库角色设计原创形象
 yume_no_tobira,3,Yume no Tobira|ユメノトビラ,梦之扉,201,《Love Live!》第二季插入曲，由μ's演唱
 zero_kara_hajimeru_mahou_no_sho,3,Grimoire of Zero|grimoire_of_zero|从0开始的魔法书|零之魔法书,从零开始的魔法书,201,虎走かける的轻小说，并有漫画与动画改编
 bikkuriman,3,Surprise Man|ビックリマン|惊喜人,惊奇人,200,乐天的巧克力零食系列，以附赠的随机贴纸收藏闻名
@@ -3744,7 +3744,7 @@ namiuchigiwa_no_muromi-san,3,Muromi-san|むろみさん|波打際的穆罗米,�
 otome_domain,3,乙女领域|少女☆领域,少女领域,200,ぱれっとクオリア制作的成人向视觉小说，男主人公飞鸟凑以女装身份进入女子学校
 pita_ten,3,Pita-Ten|匆忙天使,迷糊天使（Pita-Ten）,200,小夏钝帆创作的漫画，讲述小天使美莎与少年小太郎的同居日常
 svc_chaos,3,SNK vs Capcom 混沌|SNK对卡普空：混沌|SVC Chaos|svc|svcchaos,SVC混沌,200,SNK与卡普空角色联动的2003年街机格斗游戏，两社人气角色跨作品对战
-greaseberries,3,Greaseberries,Greaseberries,199,士郎正宗的成人向画集系列
+greaseberries,3,,Greaseberries,199,士郎正宗的成人向画集系列
 happy_mille-feuille_(idolmaster),3,,ハッピーミルフィーユ,199,《学园偶像大师》的歌曲与服装，组合版由姬崎莉波、篠泽广、十王星南演唱
 mad_max,3,Mad Max|疯狂麦斯,疯狂的麦克斯,199,乔治·米勒执导的末世废土动作电影系列，以改装车与荒野暴走族为特色
 mofumofu_channel,3,MOFUMOFU Channel|もふもふチャンネル,毛茸茸频道,199,播出毛茸茸时间等虚拟主播节目的YouTube频道
@@ -3754,7 +3754,7 @@ ragnador,3,,Ragnador,199,Grams Inc.2021年推出的手机游戏
 shining_tears,3,Shining Tears|光明之泪·双龙,光明之泪,199,世嘉光明系列的角色扮演游戏，2004年发售于PS2
 sonic_x,3,Sonic X|sonicx|音速小子X,索尼克X,199,2003年播出、TMS制作的索尼克动画系列
 sonic_x_shadow_generations,3,Sonic X Shadow Generations|sonicxshadowgenerations|索尼克×暗影：世代|音速小子×夏特世代,索尼克×暗影世代,199,索尼克世代的重制版，追加以暗影为主角的新内容
-you_can_eat_the_girl,3,You Can Eat The Girl|食用系少女,食用系少女,199,STORIA开发、Simon Creative发行的台湾美食拟人经营游戏
+you_can_eat_the_girl,3,You Can Eat The Girl,食用系少女,199,STORIA开发、Simon Creative发行的台湾美食拟人经营游戏
 ai_the_somnium_files:_nirvana_initiative,3,AI: The Somnium Files - nirvanA Initiative|AI梦境档案 涅槃开始|AI：梦境档案2,AI：梦境档案 涅槃肇始,198,AI：梦境档案的续作，2022年发售的悬疑冒险游戏
 hoshizora_no_memoria,3,星空のメモリア|星空之记忆,星空的记忆,198,FAVORITE制作的恋爱冒险游戏，讲述主角返回故乡后与少女们的相遇，以星空与往日约定为题材
 kokoro_connect,3,Kokoro Connect|心连心|心连情结,心灵链环,198,庵田定夏的轻小说，讲述文化研究部成员遭遇交换身体等灵异现象
@@ -3923,9 +3923,9 @@ beast_wars:_transformers,3,Beast Wars: Transformers|变形金刚：野兽之战|
 comiket_85,3,C85|コミケ85,Comic Market 85,186,Comic Market第85届同人志即卖会，2013年12月29-31日举办
 fate/empire_of_dirt,3,Fate/帝国余烬|fate/empireofdirt|fate/eod|命运/尘埃帝国,Fate/Empire of Dirt,186,Luwen workshop制作的《Fate》题材同人成人战略游戏
 girls_band_cry_rpg,3,GIRLS BAND CRY RPG,少女乐队哭RPG,186,《GIRLS BAND CRY》的奇幻RPG企划，角色化为冒险者
-hajimete_no_gal,3,My First Girlfriend Is a Gal|my_first_girlfriend_is_a_gal|第一次的辣妹,第一次的辣妹,186,植野メグル的校园恋爱喜剧漫画，讲述男主与辣妹八女由佳奈的交往
+hajimete_no_gal,3,My First Girlfriend Is a Gal|my_first_girlfriend_is_a_gal,第一次的辣妹,186,植野メグル的校园恋爱喜剧漫画，讲述男主与辣妹八女由佳奈的交往
 hisho_collection,3,秘書コレクション,秘书收藏,186,GREE出品的以秘书为主题的手机游戏
-metroid:_other_m,3,Metroid: Other M|密特罗德：另一个M,密特罗德：另一个M,186,《密特罗德》系列作品，剧情为融合的前传，登陆Wii
+metroid:_other_m,3,Metroid: Other M,密特罗德：另一个M,186,《密特罗德》系列作品，剧情为融合的前传，登陆Wii
 shinigami_bocchan_to_kuro_maid,3,The Duke of Death and His Maid|the_duke_of_death_and_his_maid|死神坊ちゃんと黒メイド,死神少爷与黑女仆,186,井上小春的恋爱喜剧漫画，描写被诅咒的少爷与黑女仆
 sonic_heroes,3,Sonic Heroes|音速小子英雄,索尼克英雄,186,2003年发售的3D动作游戏，以三人小队切换能力为特色
 stellula_eques,3,ステルラエクエス|赎罪姬骑士,Stellula Eques,186,C:drive开发的成人游戏，主角为赎罪的公主骑士
@@ -3938,7 +3938,7 @@ live_a_live,3,Live A Live|livealive|ライブ・ア・ライブ,时空勇士,185
 maburaho,3,Maburaho,まぶらほ,185,筑地俊彦的轻小说，讲述魔法学校中少年与少女们的恋爱喜剧，并有动画
 moechakkafire,3,,もえちゃっかふぁいやー,185,弌誠创作的歌曲，以绝区零角色艾莲·乔的工作日常为主题
 nekojishi,3,Nekojishi,家有大猫,185,台湾Studio Klondike开发的兽人向视觉小说，主角能看见神灵
-old_school_runescape,3,2007scape|OSRS|Old School RuneScape|oldschoolrunescape|旧版RuneScape,Old School RuneScape,185,《RuneScape》基于2007年版本推出的怀旧版，并有新增角色与内容
+old_school_runescape,3,2007scape|OSRS|oldschoolrunescape|旧版RuneScape,Old School RuneScape,185,《RuneScape》基于2007年版本推出的怀旧版，并有新增角色与内容
 otomari_koibito_lolita,3,,Otomari Koibito Lolita,185,夜のひつじ制作的成人向视觉小说，原画由ぴよ寺むちゃ负责
 sankarea,3,Sankarea|sankarea:_undying_love|さんかれあ,散华礼弥,185,服部充的漫画，2012年动画化，讲述僵尸少女与少年的故事
 unlight,3,无光,Unlight,185,2010年上线的免费卡牌对战网页游戏，由日本Techway开发
@@ -3973,7 +3973,7 @@ love_live!_school_idol_festival_2,3,LoveLive! 学园偶像祭2|SIF2,Love Live! �
 lovely_x_cation_2,3,Lovely×Cation 2,LOVELY×CATION 2,183,hibiki works的2013年成人恋爱游戏，为LOVELY×CATION的续作
 neko_to_chiyo,3,,猫与千代,183,日常系喜剧漫画，2019年起在Manga Time Kirara Forward连载
 parasite_eve_i,3,Parasite Eve|寄生都市,寄生前夜1,183,系列首作，以纽约为舞台、主角阿雅·布雷亚对抗线粒体生物的恐怖RPG
-suicide_boy,3,自杀少年|Suicide Boy,自杀少年,183,Parkgee创作、在Lezhin连载的韩国网络漫画
+suicide_boy,3,Suicide Boy,自杀少年,183,Parkgee创作、在Lezhin连载的韩国网络漫画
 vershion,3,,Vershion,183,2023年成立的澳大利亚独立VTuber团体
 amnesia_(idea_factory),3,AMNESIA|恶魔之恋,失忆症,182,Idea Factory的OTOMATE开发的女性向恋爱游戏，后被改编为动画
 bondlive,3,,BondLive,182,2021年成立的日本虚拟主播事务所，业务覆盖YouTube与IRIAM
@@ -3990,7 +3990,7 @@ ikkitousen_great_guardians,3,一骑当千GG,一骑当千 Great Guardians,181,《
 kaizoku_sentai_gokaiger,3,Kaizoku Sentai Gokaiger,海贼战队豪快者,181,2011年播出的超级战队系列第35作
 kouya_no_naga_samurai,3,,荒野的长武士,181,由成人漫画家Thomasz设计的独立虚拟主播组合
 kyouran_kazoku_nikki,3,,狂乱家族日记,181,日日日的轻小说，讲述问题家庭被指定为模范家族候选的搞笑故事，并有动画
-lagtrain_(vocaloid),3,LAG TRAIN|lag_train_(vocaloid)|ラグトレイン,ラグトレイン,181,稻叶昙创作、歌爱雪演唱的VOCALOID歌曲，MV使用ぬくぬくにぎりめし的插画
+lagtrain_(vocaloid),3,LAG TRAIN|lag_train_(vocaloid),ラグトレイン,181,稻叶昙创作、歌爱雪演唱的VOCALOID歌曲，MV使用ぬくぬくにぎりめし的插画
 lilith-soft,3,Lilith|リリス,Lilith Soft,181,日本成人游戏制作公司，代表作有《对魔忍》系列等
 love-bullet,3,,Love Bullet,181,Ineesan创作的漫画系列，角色包括小春、环等少女
 macross_plus,3,Macross Plus|マクロスプラス,超时空要塞Plus,181,1994年的《超时空要塞》OVA，由河森正治与渡边信一郎执导，菅野洋子配乐
@@ -4048,7 +4048,7 @@ kamen_rider_v3_(series),3,Masked Rider V3,假面骑士V3,178,昭和假面骑士�
 kodoku_no_gourmet,3,Solitary Gourmet|solitary_gourmet|孤独のグルメ|孤独美食家,孤独的美食家,178,久住昌之原作、谷口治郎作画的美食漫画，2012年起改编为真人日剧
 kure-nai,3,くれない|红 Kurenai,红,178,片山宪太郎的轻小说，讲述纠纷处理人少年与少女紫的悬疑故事，已改编动画
 makai_gacha_wa_kyou_mo_shibui,3,,魔界ガチャは今日も渋い,178,箱六创作的漫画，在Niconico静画等平台连载
-tokyo_mew_mew_new,3,Tokyo Mew Mew New|mewmew_new|东京喵喵 New,东京喵喵 New,178,《东京猫猫》2022年播出的重启动画
+tokyo_mew_mew_new,3,Tokyo Mew Mew New|mewmew_new,东京喵喵 New,178,《东京猫猫》2022年播出的重启动画
 ultra_trailer_(synthesizer_v),3,,Ultra Trailer,178,Masarada创作、重音テト（Synthesizer V）演唱的歌曲
 hypnotic_alien_world,3,催眠异世界|催〇異世界,Hypnotic Alien World,177,A.R.T. Games制作、DMM发行的成人向异世界网页游戏《催眠异世界》的英文直译名标签
 age_of_empires_(series),3,Age of Empires|ageofempires,帝国时代系列,177,微软发行的历史题材即时战略游戏系列，初代由全效工作室开发
@@ -4061,13 +4061,13 @@ kemono_friends_kingdom,3,Kemono Friends Kingdom|动物朋友王国,兽娘动物�
 little_goody_two_shoes,3,littlegoodytwoshoes,Little Goody Two Shoes,177,AstralShift开发、Square Enix Collective发行的恐怖冒险RPG，2023年发售
 lollipop_chainsaw,3,Lollipop Chainsaw|棒棒糖电锯,电锯甜心,177,Grasshopper Manufacture开发、须田刚一监制的动作游戏，主角为朱丽叶
 onii-chan_dakedo_ai_sae_areba_kankeinai_yo_ne,3,OniAi|おにあい|哥哥只要有爱就可以了,就算是哥哥，有爱就没问题了，对吧,177,铃木大辅的轻小说及动画，简称OniAi
-otome_function,3,乙女ファンクション,乙女ファンクション,177,Mu Soft的成人向游戏，原画由INO负责
+otome_function,3,,乙女ファンクション,177,Mu Soft的成人向游戏，原画由INO负责
 sangoku_infinity,3,,三国INFINITY,177,以三国历史人物为角色的Android角色扮演游戏
 snow_fox,3,,雪狐,177,中島コンタ创作的原创角色与插画系列，含雪乃、雪香等角色
 aikatsu_on_parade!,3,Aikatsu on Parade|星梦学园 on Parade,偶像活动 on Parade!,176,偶像活动系列第四作，汇集历代作品的联动动画
 cartoon_network,3,CN|Cartoon Network|cartoonnetwork,卡通频道,176,美国的电视动画频道，以原创动画与Toonami时段闻名
 franken_fran,3,Franken Fran|科学怪人芙兰,弗兰肯·弗兰,176,木木津克久的黑色恐怖喜剧漫画，描绘少女弗兰与怪物的日常
-fushigiboshi_no_futago_hime_gyu,3,Fushigiboshi no Futago Hime Gyu|双子星公主 Gyu!,双子星公主 Gyu!,176,《不可思议星的双胞胎公主》的第二季动画，新增角色与道具
+fushigiboshi_no_futago_hime_gyu,3,Fushigiboshi no Futago Hime Gyu,双子星公主 Gyu!,176,《不可思议星的双胞胎公主》的第二季动画，新增角色与道具
 guilty_dragon,3,ギルティドラゴン,Guilty Dragon,176,万代南梦宫的手机角色扮演游戏，以《.hack》系列的世界观为舞台
 hellboy_(comic),3,Hellboy|地狱男孩,地狱男爵,176,迈克·米格诺拉创作的漫画，讲述B.P.R.D.特工地狱男爵的调查故事
 kagome_no_inyoku,3,,笼目之淫欲,176,red-rum创作的成人同人作品
@@ -4116,7 +4116,7 @@ duck_hunt,3,Duck Hunt|猎鸭,打鸭子,174,任天堂1984年FC光枪射击游戏�
 koimonogatari,3,恋物語|物语系列 恋物语,恋物语,174,西尾维新《物语》系列第九部，以战场原黑仪、贝木泥舟与千石抚子为中心
 netoge_no_yome_wa_onna_no_ko_janai_to_omotta?,3,Netoge|线上游戏的老婆不可能是女生？|网络游戏的老婆不可能是女生,线上游戏的老婆不可能是女生,174,听猫芝居的轻小说，2016年改编动画，围绕线上游戏社团的恋爱喜剧
 nyan_koi!,3,Nyan Koi!|にゃんこい!|喵恋,猫愿三角恋,174,漫画改编动画，主角因被猫诅咒而能听懂猫语
-oshioki_sweetie,3,Oshioki Sweetie|惩罚甜心,惩罚甜心,174,はだし少女于2005年推出的成人向视觉小说，原画由INO负责
+oshioki_sweetie,3,Oshioki Sweetie,惩罚甜心,174,はだし少女于2005年推出的成人向视觉小说，原画由INO负责
 susanghan_messenger,3,Mystic Messenger|mystic_messenger|mysticmessenger|可疑的信使,神秘信使,174,Cheritz开发的韩国女性向手机游戏，以聊天界面推进剧情
 variable_geo,3,V.G.|ヴァリアブル・ジオ,Variable Geo,174,1990年代的成人格斗游戏系列，并有3集OVA
 ai_yori_aoshi,3,蓝より青し|藍より青し,青出于蓝,173,以大学生与未婚妻同居生活为题材的恋爱漫画，后改编为动画
@@ -4132,7 +4132,7 @@ immaterial_and_missing_power,3,Immaterial and Missing Power|萃梦想,东方萃�
 kikou_souseiki_mospeada,3,Genesis Climber MOSPEADA|genesis_climber_mospeada|機甲創世記モスピーダ,机甲创世纪,173,龙之子与ARTMIC制作的科幻机器人电视动画，描绘地球被外星势力占领后人类反攻的故事
 kishuku_gakkou_no_juliet,3,Boarding School Juliet|boarding_school_juliet|juliet_anime|寄宿学校のジュリエット,寄宿学校的朱丽叶,173,金田阳介创作的校园恋爱漫画，以同一寄宿学校中互相对立的两座宿舍为背景
 kung_fu_panda,3,Kung Fu Panda,功夫熊猫,173,梦工厂的3D动画电影系列，讲述熊猫阿宝成为神龙大侠的故事
-mospeada,3,MOSPEADA|モスピーダ|机甲创世纪,机甲创世纪,173,龙之子与ARTMIC制作的科幻机器人动画《机甲创世纪》，以可变形摩托动力装甲与人类反攻外星占领者为特色
+mospeada,3,MOSPEADA|モスピーダ,机甲创世纪,173,龙之子与ARTMIC制作的科幻机器人动画《机甲创世纪》，以可变形摩托动力装甲与人类反攻外星占领者为特色
 osu!_tatakae!_ouendan,3,应援团|激情应援团,押忍！战斗！应援团,173,任天堂在NDS推出的节奏游戏，后改编为英文版《Elite Beat Agents》
 rayman_(series),3,Rayman|雷曼系列,雷曼,173,育碧发行的平台动作游戏系列，主角为无肢英雄雷曼
 seizon_honnou_valkyria_(idolmaster),3,生存本能Valkyria|生存本能ヴァルキュリア,生存本能瓦尔基里,173,《偶像大师 灰姑娘女孩》的歌曲，由五人组合Einherjar演唱
@@ -4216,7 +4216,7 @@ yuuki_yuuna_wa_yuusha_de_aru:_hanayui_no_kirameki,3,Yuki Yuna is a Hero: Bouquet
 .hack//tasogare_no_udewa_densetsu,3,.hack//Twilight|.hack//legend_of_the_twilight|.hack//legend_of_the_twilight_bracelet|.hack//lott|.hack//黄昏の腕輪伝説,黑客时空//黄昏腕轮传说,167,《.hack》系列的漫画及改编动画，以获得凯特与黑玫瑰角色形象的双胞胎修吾和玲奈为主角
 charisma_house,3,,カリスマハウス,167,King Records旗下厂牌发起的多媒体企划，围绕魅力男士展开
 fault!!,3,fault -milestone-|fault系列,fault!!,167,Ceil制作的成人游戏，原画与角色设计为Tony
-getter_robo_(classic),3,Getter Robo（初代）|getter_robo_(1st_series)|盖塔机器人（初代）,盖塔机器人（初代）,167,1974年播出的盖塔机器人初代作品，漫画与动画剧情差异较大
+getter_robo_(classic),3,Getter Robo（初代）|getter_robo_(1st_series),盖塔机器人（初代）,167,1974年播出的盖塔机器人初代作品，漫画与动画剧情差异较大
 kingdom_hearts_x,3,Kingdom Hearts χ|kingdom_hearts_chi|王国之心χ,王国之心X,167,系列手机社交RPG，玩家扮演键刃使者，后续版本为Union χ
 kurone_no_kimochi,3,,クロネのキモチ,167,2024年推出的角色扮演游戏，讲述失忆少女库洛涅在小村中协助魔女
 lookism,3,Lookism,看脸时代,167,朴泰俊的韩国网络漫画，讲述能切换两具身体的主角与外貌歧视的社会
@@ -4243,7 +4243,7 @@ globie,3,,globie,166,Brave Group旗下位于欧洲的虚拟YouTuber事务所，2
 golden_boy,3,GOLDEN BOY|goldenboy|黄金ボーイ,黄金小子,166,江川达也的成人喜剧漫画，描绘自由人金太的游历，改编OVA
 judge_eyes,3,Judge Eyes|judgeeyes|judgment_(game)|审判之眼：死神的遗言,审判之眼,166,世嘉《如龙》系列同世界观的动作冒险游戏
 koi_suru_kanojo_no_bukiyou_na_butai,3,恋する彼女の不器用な舞台,恋爱少女的笨拙舞台,166,Cube出品的恋爱视觉小说，2014年发售，插画由カントク负责
-la_corda_d'oro,3,金色のコルダ|金色琴弦,金色琴弦,166,光荣Ruby Party开发的女性向恋爱养成游戏系列，以音乐比赛为主题
+la_corda_d'oro,3,金色のコルダ,金色琴弦,166,光荣Ruby Party开发的女性向恋爱养成游戏系列，以音乐比赛为主题
 majestic_prince,3,Majestic Prince|银河机攻队MAJESTIC PRINCE,银河机攻队,166,绫峰栏人原作、新岛光作画的科幻漫画，2013年改编为机器人动画
 onikko_hunter_tsuina-chan,3,Onikko Hunter Tsuina-chan,鬼っ子ハンターついなちゃん,166,以鬼之子猎人ついな为主角的语音剧与多媒体企划
 our_battle_has_just_begun!,3,,Our Battle Has Just Begun!,166,Vridge Inc.于2021年推出的视觉小说
@@ -4286,7 +4286,7 @@ aoi_ch.,3,Fuji Aoi|富士葵频道,富士葵,163,日本个人势虚拟YouTuber�
 beyblade:_burst,3,战斗陀螺 爆裂世代|爆旋陀螺 击爆战魂,战斗陀螺Burst,163,《战斗陀螺》系列Burst世代的漫画与动画
 dragon_ball_z_dokkan_battle,3,Dokkan Battle|dokkanbattle|龙珠Z Dokkan Battle,龙珠Z爆裂大战,163,万代南梦宫与Akatsuki合作的龙珠手机抽卡游戏，2015年上线
 himegoto,3,Himegoto|ひめゴト,搞姬日常,163,佃煮のりお的四格漫画，2014年改编为动画
-kokoro_(vocaloid),3,Kokoro|ココロ,ココロ,163,トラボルタP创作、镜音铃演唱的VOCALOID歌曲，讲述科学家造出的机器人少女
+kokoro_(vocaloid),3,Kokoro,ココロ,163,トラボルタP创作、镜音铃演唱的VOCALOID歌曲，讲述科学家造出的机器人少女
 lofi_girl_(youtube),3,Lo-fi女孩|lo-fi_girl|lofi_hip_hop_radio_-_beats_to_relax/study_to|lofi学习女孩,Lo-fi Girl,163,YouTube上播放低保真音乐供人学习放松的频道，常指其封面中的少女
 mushiking,3,Mushiking|甲虫王者ムシキング,甲虫王者,163,世嘉推出的甲虫对战卡牌街机游戏
 neet_de_otaku_na_kunoichi_to_naze_ka_dousei_hajimemashita,3,I'm Living with an Otaku NEET Kunoichi|NEET忍者同居|i'm_living_with_an_otaku_neet_kunoichi|neet_kunoichi,和NEET宅女忍者不知为何开始同居了,163,koyuki的网络漫画，讲述上班族与宅女忍者同居的喜剧
@@ -4321,7 +4321,7 @@ comiket_87,3,C87|コミケ87,Comic Market 87,161,Comic Market第87届同人志�
 danjo_no_yuujou_wa_seiritsu_suru?,3,Danjo no Yuujou wa Seiritsu Suru?|男女友情会成立吗,男女之间的友情能成立吗？,161,七菜なな的恋爱喜剧轻小说，2025年改编为动画
 gen'ei_wo_kakeru_taiyou,3,Day Break Illusion|day_break_illusion|genei_wo_kakeru_taiyou|幻影的太阳,幻影太阳,161,AIC 2013年制作的暗黑魔法少女动画，少女们使用塔罗牌力量
 knight's_&_magic,3,Knights & Magic|ナイツ&マジック,骑士&魔法,161,天酒之瓢原作的轻小说，主角转生魔法世界并制造幻晶骑士，2017年动画化
-mario_party,3,马力欧派对|马里奥聚会,马力欧派对,161,马力欧角色参与的棋盘派对游戏系列
+mario_party,3,马里奥聚会,马力欧派对,161,马力欧角色参与的棋盘派对游戏系列
 misskey.io,3,,Misskey.io,161,Misskey去中心化社交软件的最大实例，由村上个人运营
 mushihimesama,3,mushihime,虫姬,161,Cave于2004年推出的虫题材街机弹幕射击游戏
 obey_me!_(series),3,,Obey Me!系列,161,乙女向手游《Obey Me!》的系列统称标签
@@ -4336,7 +4336,7 @@ commando_(movie),3,Commando|魔鬼司令（台湾译名）,独闯龙潭,160,1985
 "dateless_bar_""old_adam""",3,"Dateless Bar ""Old Adam""|旧約酒場",旧约酒场,160,ZUN's Music Collection第9弹音乐CD，2016年夏季Comiket发售
 hakurei_frontier_spell_strive,3,,博丽前线 Spell Strive,160,免费的东方Project同人浏览器游戏，以符卡对战为主要玩法
 hanebado!,3,羽球战争|轻羽!,轻羽飞扬,160,滨田浩辅的羽毛球题材漫画，2018年改编为13集动画
-himegami_kagura,3,ひめがみ神楽|幻想神姬|姬神神乐,幻想神姬,160,弘煜科技开发的神话题材角色扮演手游，以神灵和妖怪少女化为特色，日本发行名为《ひめがみ神楽》
+himegami_kagura,3,ひめがみ神楽|姬神神乐,幻想神姬,160,弘煜科技开发的神话题材角色扮演手游，以神灵和妖怪少女化为特色，日本发行名为《ひめがみ神楽》
 hoshikuzu_telepath,3,Stardust Telepath|stardust_telepath|星屑テレパス,星屑Telepath,160,大熊らすこ的漫画，讲述不擅交流的少女与外星人的故事
 i_can_friday_by_day!,3,,I Can Friday by Day!,160,鹤卷和哉为日本动画人博览会制作的短篇动画
 john_wick,3,John Wick|捍卫任务（台湾译名）,疾速追杀,160,基努·里维斯主演的美国新黑色动作惊悚电影系列
@@ -4350,11 +4350,11 @@ the_boy_who_fell,3,,The Boy Who Fell,160,围绕少年Ren坠入地狱后与恶魔
 toriko_(series),3,Toriko|toriko_(copyright)|美食猎人,美食的俘虏,160,岛袋光年创作的美食猎人题材漫画，有动画与剧场版改编
 killkiss_(bang_dream!),3,,KiLLKiSS（BanG Dream!）,159,乐队Ave Mujica演唱的《BanG Dream! Ave Mujica》片头曲KiLLKiSS
 aimai_moratorium,3,あいまいモラトリウム,暧昧延宕期,159,创作者Takepoison连载的原创图集系列
-age_of_empires_ii,3,世纪帝国II|帝国时代II,帝国时代II,159,帝国时代系列第二作，横跨中世纪至文艺复兴时期
+age_of_empires_ii,3,世纪帝国II,帝国时代II,159,帝国时代系列第二作，横跨中世纪至文艺复兴时期
 altered_pink,3,,Altered Pink,159,BLACKRAINBOW制作的成人向视觉小说，以变身战队与怪物的战斗为题材
 aohada_bocchi,3,Blue Skin Big Tits And A Fucking Loner|苍肤巨乳与废柴,青肌巨乳与废柴,159,Zyugoya的网络漫画，描写青肤巨乳少女与废柴的日常
 cool_doji_danshi,3,play_it_cool_guys,クールドジ男子,159,那多ここね的漫画，2022年由Pierrot改编为动画
-eternal_arcadia,3,Skies of Arcadia|skies_of_arcadia|永恒的阿卡迪亚(日版)|苍空骑士,永恒的阿卡迪亚,159,Overworks开发、世嘉发行的Dreamcast角色扮演游戏，欧美名Skies of Arcadia
+eternal_arcadia,3,Skies of Arcadia|skies_of_arcadia|永恒的阿卡迪亚（日版）|苍空骑士,永恒的阿卡迪亚,159,Overworks开发、世嘉发行的Dreamcast角色扮演游戏，欧美名Skies of Arcadia
 flyable_heart,3,flyableheart|飞行之心,Flyable Heart,159,UNiSONSHIFT制作的校园恋爱视觉小说游戏
 fumetsu_no_anata_e,3,To Your Eternity|to_your_eternity|不灭的你,致不灭的你,159,大今良时创作的漫画，描绘不死之物在人间巡礼，已改编为动画
 happy_saint_sheol,3,,Happy Saint Sheol,159,HUNGRYCULT的同人成人文字冒险游戏，2022年首发并于2024年登上Steam
@@ -4386,7 +4386,7 @@ future_card_buddyfight,3,Buddyfight|Future Card Buddyfight|未来卡片搭档对
 hajime_no_ippo,3,疾风第一神拳,第一神拳,157,森川让次的拳击题材漫画及动画，讲述幕之内一步的拳击生涯
 horizon_(game),3,,地平线（系列）,157,Guerrilla Games开发的末世机械兽题材游戏系列
 koi_to_senkyo_to_chocolate,3,Love Election and Chocolate|love_election_and_chocolate|恋选举与巧克力,恋爱与选举与巧克力,157,Sprite出品的恋爱冒险游戏，2012年改编动画，以学园选举为背景
-metroid_prime_2:_echoes,3,Metroid Prime 2|密特罗德Prime 2：回声|银河战士PRIME 2,密特罗德Prime 2：回声,157,Prime子系列第二作，登陆GameCube
+metroid_prime_2:_echoes,3,Metroid Prime 2|银河战士PRIME 2,密特罗德Prime 2：回声,157,Prime子系列第二作，登陆GameCube
 pirates_of_the_caribbean,3,,加勒比海盗,157,迪士尼乐园游乐设施改编的电影系列，主角为杰克船长
 resonance_solstice,3,,雷索纳斯,157,GameDuchy开发的手机抽卡游戏，玩家扮演列车长穿越末世
 ultraman_z_(series),3,Ultraman Z|ultramanz|奥特曼Z,泽塔奥特曼,157,《奥特曼》系列第32作，主角为泽塔奥特曼
@@ -4448,7 +4448,7 @@ granblue_fantasy:_relink,3,projectre:link|relink|碧蓝幻想Relink|碧蓝幻想
 kingdom_hearts:_chain_of_memories,3,Kingdom Hearts CoM|chain_of_memories|kingdom_hearts_chain_of_memories|王国之心记忆之链,王国之心：记忆之链,153,系列第二作，最初登陆GBA，后移植PS2，连接一代与二代剧情
 koharu_and_minato,3,Koharu And Minato|小春と湊 わたしのパートナーは女の子,小春与凑,153,ひあるろん＆達磨创作的百合日常漫画，以作者经历为基础，描绘相差十岁的小春与凑的恋爱和同居生活
 kusari_hime:_euthanasia,3,Kusari Hime|锁公主：安乐死,腐姬,153,Liar-soft出品的成人向视觉小说，以病村与轮回为主题
-kyousougiga,3,kyousogiga|京骚戏画(动画),京骚戏画,153,以京都为舞台的奇幻动画，讲述镜都中一家人的故事，2013年播出
+kyousougiga,3,kyousogiga|京骚戏画（动画）,京骚戏画,153,以京都为舞台的奇幻动画，讲述镜都中一家人的故事，2013年播出
 le_sserafim,3,lesserafim|勒塞拉芬|르세라핌,LE SSERAFIM,153,韩国Source Music与HYBE推出的女子组合，2022年出道
 monster_hunter_world:_iceborne,3,MHW Iceborne|iceborne|怪物猎人世界冰原,怪物猎人世界：冰原,153,怪物猎人：世界的大型扩展，加入大师等级与众多怪物
 murenase!_shiiton_gakuen,3,Seton Academy|seton_academy:_join_the_pack!|西顿学园,成群结伴！西顿学园,153,山下文吾的动物拟人校园漫画，2020年改编为动画
@@ -4487,14 +4487,14 @@ my_emo_crush,3,My Emo Crush!,My Emo Crush,151,dreamycakesss在WEBTOON CANVAS连�
 shigofumi,3,死后文 シゴフミ,死后文,151,2008年播出的奇幻动画，以死后传递的书信为主题
 shin_sekaiju_no_meikyuu,3,Etrian Odyssey Untold|etrian_odyssey_untold|世界树迷宫 千年的少女|新世界树迷宫,新·世界树的迷宫：千年少女,151,世界树的迷宫初代的3DS重制版，追加剧情模式
 silverlight,3,,Silverlight,151,微软浏览器插件Silverlight的拟人化角色形象
-super_mario_world_2:_yoshi's_island,3,Yoshi's Island|耀西岛|超级马力欧世界2：耀西岛,超级马力欧世界2：耀西岛,151,以耀西为主角、护送婴儿马力欧的平台动作游戏
+super_mario_world_2:_yoshi's_island,3,Yoshi's Island|耀西岛,超级马力欧世界2：耀西岛,151,以耀西为主角、护送婴儿马力欧的平台动作游戏
 sword_world,3,,剑世界,151,Group SNE制作的日本奇幻桌上角色扮演游戏，1989年推出初版
 tengen_toppa_gurren_lagann:_parallel_works,3,天元突破红莲螺岩 平行作品,天元突破红莲螺岩 Parallel Works,151,天元突破红莲螺岩的官方音乐短篇动画集，描绘平行世界中的角色
 tokyo_xanadu,3,ザナドゥ东京|东京XANADU,东京迷城,151,日本Falcom2015年发售的现代都市动作角色扮演游戏
 tombow_mono,3,Tombow MONO|蜻蜓MONO橡皮,蜻蜓MONO,151,蜻蜓铅笔公司推出的MONO系列文具，以蓝白黑条纹橡皮闻名
 amatarasu_riddle_star,3,あまたらすリドルスター,天照谜星,150,seal于2013年发售的成人美少女游戏
 a_nightmare_on_elm_street,3,A Nightmare on Elm Street|半夜鬼上床|榆树街噩梦,猛鬼街,150,韦斯·克雷文1984年开创的美国恐怖电影系列，共九部影片
-akudama_drive,3,AKUDAMA DRIVE|全员恶玉,全员恶玉,150,2020年播出的原创动画，描写一群犯罪者在关西的逃亡
+akudama_drive,3,AKUDAMA DRIVE,全员恶玉,150,2020年播出的原创动画，描写一群犯罪者在关西的逃亡
 apt._(rose_&_bruno_mars),3,APT|apt.|아파트,APT.,150,BLACKPINK成员Rosé与Bruno Mars的合作歌曲
 borderlands_2,3,,无主之地2,150,无主之地系列第二作，2012年发售
 dc_animated_universe,3,DCAU|DC动画电影宇宙,DC动画宇宙,150,以《蝙蝠侠动画系列》为起点的DC动画作品共同宇宙
@@ -4589,7 +4589,7 @@ i_do_me!_(love_live!),3,,I Do Me!,145,《Love Live!莲之空女学院》的歌�
 j._league,3,J.LEAGUE|J联盟,J联赛,145,日本男子职业足球联赛，由J联赛官方运营
 kindaichi_shounen_no_jikenbo,3,The Kindaichi Case Files|the_kindaichi_case_files|金田一少年事件簿,金田一少年之事件簿,145,以名侦探金田一耕助的孙子为主角的推理漫画，改编为动画与真人剧
 majime_na_kouhai_kara_kairaku_zeme_sareru_nante_kiitenai!,3,,真面目な後輩から快楽責めされるなんて聞いてない！,145,きゃぺつ与ふろっこりー创作的成人向同人漫画，以职场前辈与后辈东的恋爱为主线
-mario_kart_wii,3,Mario Kart Wii|马力欧卡丁车Wii,马力欧卡丁车Wii,145,系列第六作，2008年登陆Wii平台
+mario_kart_wii,3,Mario Kart Wii,马力欧卡丁车Wii,145,系列第六作，2008年登陆Wii平台
 mega_man_zero_4,3,Rockman Zero 4|rockman_zero_4|洛克人Z4,洛克人Zero 4,145,洛克人Zero系列第四作也是最终作
 mortal_kombat_11,3,MK11|Mortal Kombat 11|mortalkombat11,真人快打11,145,真人快打系列第11部正传格斗游戏，重启时间线
 noir_(anime),3,NOIR,黑街二人组,145,Bee Train制作、真下耕一执导的2001年枪战动画，为「少女与枪」三部曲首作
@@ -4616,7 +4616,7 @@ minna_no_rhythm_tengoku,3,Rhythm Heaven Fever|rhythm_heaven_fever|大家的节�
 nijigen_project,3,,Nijigen Project,144,越南的虚拟YouTuber偶像企划，成员按世代分组活动
 oretachi_ni_tsubasa_wa_nai,3,俺たちに翼はない|我们没有羽翼,我们没有翅膀,144,Navel的2009年成人向视觉小说，并有漫画、前传与后日谈及动画改编
 pixellink,3,,PixelLink,144,虚拟主播事务所，2025年3月停止运营，部分成员保留角色版权
-pokemon_conquest,3,Pokémon Conquest|pokemon_+_nobunaga_no_yabou|宝可梦+信长的野望,宝可梦+信长的野望,144,宝可梦与信长的野望的跨界游戏，以战国武将统率宝可梦
+pokemon_conquest,3,Pokémon Conquest|pokemon_+_nobunaga_no_yabou,宝可梦+信长的野望,144,宝可梦与信长的野望的跨界游戏，以战国武将统率宝可梦
 renri_no_chigiri_wo_kimi_to_shiru,3,,与君共知连理之契,144,izumi(stardustalone)发表的pixiv原创小说
 shadow_hearts_ii,3,影之心2|影之心2 导演剪辑版,影之心II,144,2004年发售的PS2角色扮演游戏，延续一战前后的黑暗奇幻故事
 shinma_x_keishou!_ragnabreak,3,,神魔×継承！ラグナブレイク,144,CROOZ运营的手机社交游戏，以卡牌战斗为核心
@@ -4641,7 +4641,7 @@ girls_und_panzer_gekitou!_maginot-sen_desu!!,3,Girls und Panzer: Gekitou! Magino
 high_school_dxd_cross,3,,高校D×D Cross,142,《恶魔高校D×D》手机卡牌游戏中x（Cross）稀有度卡片的相关图像
 james_cameron's_avatar,3,詹姆斯·卡梅隆的阿凡达|阿凡达（2009）,阿凡达,142,詹姆斯·卡梅隆执导的科幻电影系列，舞台为潘多拉星球
 kaede_to_suzu,3,楓と鈴|楓與鈴,枫与铃,142,京町创作的成人漫画，由Pink Pineapple改编为动画
-king_of_prism_by_prettyrhythm,3,KING OF PRISM by PrettyRhythm|kingofprismbyprettyrhythm|棱镜少男,KING OF PRISM by PrettyRhythm,142,《美妙旋律 彩虹演奏会》的续篇剧场版，KING OF PRISM系列首作
+king_of_prism_by_prettyrhythm,3,kingofprismbyprettyrhythm|棱镜少男,KING OF PRISM by PrettyRhythm,142,《美妙旋律 彩虹演奏会》的续篇剧场版，KING OF PRISM系列首作
 mad_max:_fury_road,3,Mad Max: Fury Road|疯狂的麦克斯4：狂暴之路,疯狂的麦克斯：狂暴之路,142,2015年上映的废土动作电影，为该系列时隔三十年的第四部
 men_in_black,3,MIB|Men in Black|黑超特警组,黑衣人,142,改编自漫画的科幻喜剧电影系列，讲述监控外星人的秘密机构
 miku_with_you_(vocaloid),3,Miku With You|mikuwithyou|初音未来 未来有你演唱会,未来有你,142,Crypton在中国举办的初音未来等Piapro角色年度演唱会
@@ -4674,7 +4674,7 @@ sonic_forces,3,Sonic Forces|音速小子 武力,索尼克力量,141,2017年发�
 taketori_monogatari,3,The Tale of the Bamboo Cutter|the_tale_of_the_bamboo_cutter|竹取物語,竹取物语,141,日本最古老的物语文学，讲述竹中诞生的辉夜姬的故事
 tamayura,3,Tamayura|たまゆら,玉响,141,以摄影与濑户内海小镇为舞台的治愈系动画，含OVA与电视系列
 teenage_mutant_ninja_turtles_(1987),3,teenage_mutant_ninja_turtles_(80s),忍者神龟（1987动画）,141,忍者神龟的首部动画改编，1987年至1996年播出共十季
-the_batman_(2022),3,The Batman|thebatman|新蝙蝠侠(2022)|蝙蝠侠(2022),新蝙蝠侠,141,马特·里夫斯执导、罗伯特·帕丁森主演的2022年蝙蝠侠电影
+the_batman_(2022),3,The Batman|thebatman|新蝙蝠侠（2022）|蝙蝠侠（2022）,新蝙蝠侠,141,马特·里夫斯执导、罗伯特·帕丁森主演的2022年蝙蝠侠电影
 vcr_gta,3,,VCR GTA,141,以《侠盗猎车手5》为舞台的大型主播角色扮演活动
 waka-chan_wa_kyou_mo_azatoi,3,和歌ちゃんは今日もあざとい,和歌酱今天也很腹黑,141,岛村创作的校园恋爱条漫，围绕大学生友哉与表里不同的樱庭和歌展开
 yuuwaku_namaiki_lolita,3,,Yuuwaku Namaiki Lolita,141,夜のひつじ制作的成人向同人视觉小说
@@ -4685,7 +4685,7 @@ animate_(company),3,,Animate,140,日本大型动漫周边连锁店，在全国�
 gears_of_war,3,Gears of War|gearsglory|gearsofwar|战争器械,战争机器,140,Epic Games开创、微软发行的第三人称射击游戏系列，围绕与兽族的战争
 hoshi_wo_miru_hito,3,,观星之人,140,Another开发、HOT-B于1987年发行的FC角色扮演游戏
 james_bond_(series),3,007|James Bond|詹姆斯·邦德系列,007系列,140,改编自伊恩·弗莱明小说的英国特工电影系列，共25部
-jaws_(movie),3,Jaws|大白鲨(电影),大白鲨,140,斯皮尔伯格1975年执导的鲨鱼题材惊悚电影
+jaws_(movie),3,Jaws|大白鲨（电影）,大白鲨,140,斯皮尔伯格1975年执导的鲨鱼题材惊悚电影
 langrisser_ii,3,Der Langrisser|ラングリッサーII|梦幻模拟战2,梦幻模拟战II,140,《梦幻模拟战》系列第二作，1994年登陆Mega Drive，漆原智志担任人设
 m@gical_cure!_love_shot!_(vocaloid),3,M@GICAL☆CURE! LOVE ♥ SHOT!|magical_cure_love_shot_(vocaloid),M@gical Cure! Love Shot!,140,SAWTOWNE创作、初音未来演唱的VOCALOID歌曲，获MIKU EXPO十周年歌曲大赛大奖
 musou_orochi,3,Warriors Orochi|warriors_orochi|无双OROCHI,无双大蛇,140,光荣特库摩的无双系列联动作品，融合三国与战国武将
@@ -4719,13 +4719,13 @@ konchuu_kansatsu,3,昆蟲姦察,昆虫奸察,138,CYCLET开发的拔作成人视�
 captain_america:_the_first_avenger,3,Captain America: The First Avenger|美国队长,美国队长：复仇者先锋,138,漫威电影宇宙第五部电影，讲述史蒂夫·罗杰斯的起源
 chitose-kun_wa_ramune_bin_no_naka,3,Chiramune|Chitose is in the Ramune Bottle|chitose_is_in_the_ramune_bottle|千岁同学在汽水瓶里|千歳くんはラムネ瓶のなか,千岁同学在波子汽水瓶中,138,裕梦的校园轻小说，Raemz负责插画，已改编为动画
 code_geass:_dakkan_no_roze,3,,Code Geass 夺回的罗塞,138,《Code Geass》系列动画，舞台设在《复活的鲁路修》五年后
-comiket_82,3,C82|Comic Market 82|コミックマーケット82,Comic Market 82,138,Comic Market第82届同人志即卖会，2012年8月10-12日举办
+comiket_82,3,C82|コミックマーケット82,Comic Market 82,138,Comic Market第82届同人志即卖会，2012年8月10-12日举办
 fii-tan_the_figure,3,Fii-tan the Figure|フィーたん,フィギュアのフィーたん,138,在萌えよ！秋叶原人博客连载的四格漫画，主角为手办吉祥物Fii-tan
-ghost_of_tsushima,3,Ghost of Tsushima|ghostoftsushima|对马岛之魂|对马战鬼,对马岛之魂,138,Sucker Punch开发、索尼发行的PS4开放世界动作游戏，舞台为元日战争时的对马岛
+ghost_of_tsushima,3,Ghost of Tsushima|ghostoftsushima|对马战鬼,对马岛之魂,138,Sucker Punch开发、索尼发行的PS4开放世界动作游戏，舞台为元日战争时的对马岛
 girls_creation,3,,Girls Creation,138,DMM的美术作品拟人化游戏，将画家与作品化为少女
 gokushufudou,3,The Way of the Househusband|the_way_of_the_househusband|极道主夫,极主夫道,138,大野康介的漫画，描绘前黑道成员成为家庭主夫的喜剧，改编动画与日剧
 guild_cq,3,,Guild CQ,138,日本的独立虚拟主播团体，成员以原创角色形象进行直播活动
-hanayori_jyoshiryou,3,Hanayori Joshiryou|花寄女子寮,花寄女子寮,138,2019年出道的四名女性虚拟主播组成的团体，2021年解散
+hanayori_jyoshiryou,3,Hanayori Joshiryou,花寄女子寮,138,2019年出道的四名女性虚拟主播组成的团体，2021年解散
 hypnosis_mic:_rule_the_stage,3,,催眠麦克风 Rule the Stage,138,以催眠麦克风世界观为基础的舞台剧系列
 ishida_to_asakura,3,Ishida to Asakura|石田とあさくら|石田和朝仓,石田与朝仓,138,河野（masao）的BL漫画，2013年改编为两分钟短篇动画
 jubeat,3,ジュビート,jubeat,138,KONAMI的街机音乐节奏游戏
@@ -4739,7 +4739,7 @@ pixiv_fantasia_2,3,PF2|pixiv幻想祭2|ピクシブファンタジア 2,Pixiv Fa
 re:lief_~shin'ai_naru_anata_e~,3,,Re:Lief ～致心爱的你～,138,日本视觉小说，由RASK制作
 sly_cooper_(series),3,,狡狐大冒险,138,Sucker Punch开发的潜行动作游戏系列，主角为浣熊怪盗
 venus_blade,3,ヴィーナスブレイド|维纳斯之刃,Venus Blade,138,日本的手机游戏，日文名为ヴィーナス†ブレイド
-virtual_ant_channel,3,virtual_anto_channel|ばーちゃるあんとちゃんねる|Virtual Ant Channel,Virtual Ant Channel,138,蟻塚暗都、蟻塚フォミカ等以蟻塚一家为设定活动的日本VTuber频道企划
+virtual_ant_channel,3,virtual_anto_channel|ばーちゃるあんとちゃんねる,Virtual Ant Channel,138,蟻塚暗都、蟻塚フォミカ等以蟻塚一家为设定活动的日本VTuber频道企划
 winged_fusiliers,3,,Winged Fusiliers,138,Asterisk Kome的奇幻漫画，舞台为鸟人存在的架空历史世界
 with_you,3,With You ~みつめていたい~,With You,138,Cocktail Soft与F&C于1999年推出的恋爱视觉小说
 world_rally_championship,3,WRC|World Rally Championship,世界汽车拉力锦标赛,138,FIA主办的世界汽车拉力锦标赛，简称WRC
@@ -4747,7 +4747,7 @@ ramen_daisuki_koizumi-san,3,ms._koizumi_loves_ramen_noodles|ラーメン大好�
 ashita_no_joe,3,Tomorrow's Joe|tomorrow's_joe|あしたのジョー|明日的丈,明日之丈,137,梶原一骑与千叶彻弥的拳击漫画，讲述矢吹丈的拳击人生
 circle_of_inevitability,3,Circle of Inevitability|《宿命之环》,宿命之环,137,爱潜水的乌贼的网络小说，《诡秘之主》的续作
 dungeon_de_ohanatsumi_nanka_yurushimasen!!,3,,ダンジョンでお花摘みなんか許しません!!,137,花乃美堂创作的漫画作品
-holohoneygaoka_koukou,3,holohoneygaoka koukou|ほろはにヶ丘高校,ほろはにヶ丘高校,137,hololive与HoneyWorks合作的歌曲企划，舞台为虚构高中
+holohoneygaoka_koukou,3,holohoneygaoka koukou,ほろはにヶ丘高校,137,hololive与HoneyWorks合作的歌曲企划，舞台为虚构高中
 kami-sama_no_memo-chou,3,Heaven's Memo Pad|heaven's_memo_pad|神様のメモ帳,神的记事本,137,杉井光的轻小说，2011年由J.C.Staff动画化
 metal_hero,3,,金属英雄,137,东映制作的金属英雄特摄系列，含宇宙刑事等作品
 pokemon:_the_first_movie_-_mewtwo_strikes_back,3,Pokémon: The First Movie|pokemon_m01|精灵宝可梦：超梦的逆袭,超梦的逆袭,137,宝可梦系列首部剧场版，讲述超梦与梦幻的冲突与复制宝可梦
@@ -4758,7 +4758,7 @@ avengers:_age_of_ultron,3,Avengers: Age of Ultron|复仇者联盟：奥创纪元
 black_myth:_wukong,3,Black Myth: Wukong|blackmythwukong|黑神话悟空,黑神话：悟空,136,游戏科学开发的动作角色扮演游戏，2024年发售，取材自西游记
 boukun_habanero,3,Boukun Habanero|暴君ハバネロ|暴君辣椒,暴君哈瓦那辣椒,136,东鸠推出的哈瓦那辣椒味零食，包装上有暴君角色
 castlevania:_nocturne,3,,恶魔城：夜曲,136,Netflix动画恶魔城的独立续篇，改编自血之轮回与月下夜想曲
-comiket_83,3,C83|Comic Market 83|コミックマーケット83,Comic Market 83,136,Comic Market第83届同人志即卖会，2012年12月29-31日举办
+comiket_83,3,C83|コミックマーケット83,Comic Market 83,136,Comic Market第83届同人志即卖会，2012年12月29-31日举办
 dead_rising,3,Dead Rising|deadrising|死亡復甦,丧尸围城,136,卡普空推出的丧尸题材动作游戏，初代登陆Xbox 360
 demonherd,3,,Demonherd,136,讲述沉睡千年苏醒的精灵法师与恶魔共享身体的成人RPG
 macne_series,3,Macne Series|Mac音シリーズ|Mac音娜娜系列|macloid,Mac音系列,136,MI7 Japan为Mac与GarageBand开发的歌声合成软件系列，代表角色为Mac音Nana
@@ -4815,7 +4815,7 @@ ikoku_meiro_no_croisee,3,Croisée in a Foreign Labyrinth|croisee_in_a_foreign_la
 kuromukuro,3,Kuromukuro|クロムクロ|黑骸KUROMUKURO,黑骸,134,P.A.WORKS制作的原创机器人动画，2016年播出，冈村天斋执导
 kyonyuu_fantasy,3,Funbag Fantasy|funbag_fantasy|巨乳ファンタジー,巨乳幻想,134,Waffle出品的成人向奇幻游戏系列，舞台为名为Eurodia的中世纪幻想世界
 makai_senki_disgaea_7,3,Disgaea 7|Makai Senki Disgaea 7|魔界戦記ディスガイア7,魔界战记7,134,《魔界战记》系列第七作，以和风时代剧风格的魔界为舞台
-netflix,3,Netflix|奈飛|奈飞,奈飞,134,美国的视频流媒体平台，对推动线上观看潮流影响深远，以自制剧集与电影闻名
+netflix,3,Netflix|奈飛,奈飞,134,美国的视频流媒体平台，对推动线上观看潮流影响深远，以自制剧集与电影闻名
 omariposa,3,,Omariposa,134,madnopost创作的《OMORI》同人平行世界设定
 riviera,3,Riviera|約束の地リヴィエラ|约束之地 利维艾拉|里维埃拉,约束之地,134,Sting的《约束之地》RPG，属于Dept. Heaven系列，2024年推出重制
 ryuu_ga_gotoku_8,3,Like a Dragon: Infinite Wealth|like_a_dragon:_infinite_wealth|人中之龙8|如龙8 无尽财富|龍が如く8,如龙8,134,如龙系列第八作，副标题无限财富，春日一番与桐生一马登场
@@ -4823,7 +4823,7 @@ sakigake!!_cromartie_koukou,3,Cromartie High School|Sakigake!! Cromartie Koukou|
 sket_dance,3,SKET DANCE|Skett Dance|sketdance,学园救援团,134,篠原健太的校园喜剧漫画，2011年由龙之子制作改编动画
 stardust_project,3,StarDust,StarDust星云社,134,创立于2022年5月20日、活跃于哔哩哔哩平台的中国虚拟主播社团
 treasure_cafe,3,,Treasure Cafe,134,《魔法少女的魔女审判》与江之岛ENOSHIMA TREASURE CAFE联动的合作企划
-ultraman_geed_(series),3,Ultraman Geed|ultramangeed|ウルトラマンジード|捷德奥特曼|超人捷德,捷德奥特曼,134,《奥特曼》系列第29作，2017年播出，主角为捷德奥特曼
+ultraman_geed_(series),3,Ultraman Geed|ultramangeed|ウルトラマンジード|超人捷德,捷德奥特曼,134,《奥特曼》系列第29作，2017年播出，主角为捷德奥特曼
 16bit_sensation,3,16bit Sensation|16bit 感动|16bit_anime|16bital|16bitsensation|16bitセンセーション,16bit的感动,133,以90年代美少女游戏开发为题材的漫画，2023年改编为动画
 1hp_club,3,,1HP Club,133,以一群朋友游玩龙与地下城为主题的英文网络漫画
 amano_megumi_wa_suki_darake!,3,Amano Megumi wa Suki Darake!|天野めぐみはスキだらけ！|天野惠浑身都是破绽,天野惠浑身是破绽！,133,猫口创作的校园恋爱喜剧漫画
@@ -4867,7 +4867,7 @@ steins;gate:_my_darling's_embrace,3,Steins;Gate: My Darling's Embrace|シュタ�
 super_robot_wars_alpha,3,Super Robot Wars Alpha|スーパーロボット大戦α|机战α,超级机器人大战α,132,《超级机器人大战》的子系列，包含四部作品
 the_first_take,3,THEFIRSTTAKE|The First Take,THE FIRST TAKE,132,日本YouTube音乐企划，歌手以一次不剪辑的方式演唱代表作
 tomodachi_no_imouto_ga_ore_ni_dake_uzai,3,,朋友的妹妹只缠着我,132,三河ごーすと创作、トマリ插画的校园恋爱轻小说，有动画改编
-ultraman_trigger_(series),3,Ultraman Trigger|ultramantrigger|ウルトラマントリガー|特利迦奥特曼|超人Trigger,特利迦奥特曼,132,《奥特曼》系列第33作，2021年播出，为《迪迦奥特曼》的平行重制
+ultraman_trigger_(series),3,Ultraman Trigger|ultramantrigger|ウルトラマントリガー|超人Trigger,特利迦奥特曼,132,《奥特曼》系列第33作，2021年播出，为《迪迦奥特曼》的平行重制
 young_justice,3,Young Justice|youngjustice|少年正義聯盟,少年正义联盟,132,DC漫画的少年英雄团队，并有同名动画剧集
 gang_beasts,3,ギャングビースト|GangBeasts,基佬大乱斗,131,英国独立工作室Boneloaf开发的2014年多人乱斗派对游戏
 akuyaku_reijou_tensei_ojisan,3,From Bureaucrat to Villainess: Dad's Been Reincarnated!|from_bureaucrat_to_villainess:_dad's_been_reincarnated!|从公务员转生为反派大小姐：爸爸转生了！|悪役令嬢転生おじさん,恶役千金转生大叔,131,上山道郎创作的漫画，讲述52岁公务员转生为反派千金
@@ -4910,7 +4910,7 @@ prototype_(game),3,Prototype|原型兵器|虐杀原型,虐杀原形,130,Radical 
 saw_(movie),3,saw|夺魂锯|恐惧斗室|电锯惊魂系列,电锯惊魂,130,2004年起推出的美国恐怖电影系列，围绕竖锯杀手设下的死亡游戏
 shining_star,3,Shining Star|シャイニングスター|샤이닝스타,闪耀之星,130,韩国的魔法少女偶像题材动画
 shoujo_kakumei_utena_adolescence_mokushiroku,3,Adolescence of Utena|adolescence_of_utena|revolutionary_girl_utena_adolescence_apocalypse|revolutionary_girl_utena_the_movie|劇場版少女革命|少女革命外传 思春期默示录,少女革命 思春期默示录,130,少女革命的1999年剧场版动画，采用不同的角色关系与美术
-square_live,3,SquareLive|台湾Vtuber事务所SquareLive,SquareLive,130,台湾的虚拟主播事务所，旗下有多组VTuber
+square_live,3,台湾Vtuber事务所SquareLive,SquareLive,130,台湾的虚拟主播事务所，旗下有多组VTuber
 sword_oratoria,3,Sword Oratoria|ダンジョン外伝 剣姫神譚|剑姬神圣谭外传,剑姬神圣谭,130,《在地下城寻求邂逅是否搞错了什么》外传，主角为剑姬艾丝·华伦斯坦
 togainu_no_chi,3,Togainu no Chi|咎犬之血|咎狗の血,咎狗之血,130,Nitro+CHiRAL2005年发售的BL题材视觉小说，有漫画与动画改编
 tsui_no_sora_(remake),3,Tsui no Sora Remake|終ノ空remake|终空重制版,终之空 重制版,130,ケロQ推出的《终之空》重制版视觉小说
@@ -4958,9 +4958,9 @@ otogi_frontier,3,,Otogi Frontier,128,KMS开发、DMM GAMES 2017年推出的童�
 pixiv_fantasia_1,3,,Pixiv Fantasia 1,128,Pixiv Fantasia首届企划，描写被灾难侵袭、由五个王国组成的世界
 seihantai_na_kimi_to_boku,3,,正相反的你我,128,阿贺泽红茶的恋爱喜剧漫画，2026年冬季动画化
 sonic_racing:_crossworlds,3,,索尼克赛车：交叉世界,128,2025年发售的索尼克系列竞速游戏，主打跨世界赛道
-vandread,3,Vandread（动画）|ヴァンドレッド|银河冒险战记,银河冒险战记,128,GONZO制作的2000年科幻机甲动画，舞台为男女分居的两个行星
+vandread,3,Vandread（动画）|ヴァンドレッド,银河冒险战记,128,GONZO制作的2000年科幻机甲动画，舞台为男女分居的两个行星
 hai_to_no_monogatari,3,廃都の物語|Ruina: Fairy Tale of the Forgotten Ruins,废都物语,127,枯草章吉于2008年12月24日使用RPG制作大师2000创作的奇幻RPG游戏
-angel_blade,3,Angel Blade|エンジェルブレイド|天使之刃（OVA）,Angel Blade,127,大张正己执导的成人向OVA系列，以神宫寺萌奈变身为Angel Blade为主线，另有续篇《Angel Blade Punish》
+angel_blade,3,エンジェルブレイド|天使之刃（OVA）,Angel Blade,127,大张正己执导的成人向OVA系列，以神宫寺萌奈变身为Angel Blade为主线，另有续篇《Angel Blade Punish》
 angel_chromosome_xx,3,Angel Chromosome XX|エンジェルクロモソームXX|天使染色体XX（作品）,使徒XX,127,将新世纪福音战士中的使徒拟人化为少女的手办系列，由吉崎观音设计
 asobi_asobase,3,Asobi Asobase|あそびあそばせ|来玩游戏吧,游戏三人娘,127,凉川りん的校园搞笑漫画，描写三名少女的日常
 awoke_(love_live!),3,,Awoke,127,《Love Live!莲之空女学院学园偶像俱乐部》DOLLCHESTRA的出道曲
@@ -4994,7 +4994,7 @@ no-rin,3,No-Rin|のうりん|农林（动画/小说）,农林,126,白鸟士郎�
 ookami_game_(studio_wasabi),3,okami_game_(werewolf)|werewolf_game_(studio_wasabi)|wolf_game_(studio_wasabi),Ookami Game,126,Studio Wasabi的手机悬疑生存游戏，十二名参加者被迫互相残杀或找出凶手
 silent_hill_4:_the_room,3,Silent Hill 4: The Room|silent_hill_4|寂静岭4|沉默之丘4：密室（台）,寂静岭4：密室,126,寂静岭系列第四作，以被封闭在公寓房间中的主角为视角
 strange_eden,3,,Strange Eden,126,THINKR发起的多媒体企划，由三田诚负责世界观与剧本
-stratos_4,3,Stratos 4|ストラトス・フォー|斯特拉托斯4,Stratos 4,126,Studio Fantasia制作的科幻动画，讲述近地轨道防卫队的故事
+stratos_4,3,ストラトス・フォー|斯特拉托斯4,Stratos 4,126,Studio Fantasia制作的科幻动画，讲述近地轨道防卫队的故事
 the_noexistencen_of_you_and_me,3,The Noexistencen of You and Me,不存在的你，和我,126,0x0Real Studio制作的视觉小说，讲述主角与突然出现的神秘少女共同探寻存在与自我的故事
 tomie,3,Tomie|富江系列|富江（伊藤润二）,富江,126,伊藤润二创作的恐怖漫画，女主角富江拥有魅惑他人与再生的能力
 towako_(akane_shinsha),3,Towako,永远娘,126,茜新社发行的不定期成人漫画杂志，以萝莉老太婆题材为主
@@ -5009,7 +5009,7 @@ choujuushin_gravion,3,Choujuushin Gravion|超重神|超重神グラヴィオン,
 date_a_live:_rinne_utopia,3,Date A Live: Rinne Utopia|デート・ア・ライブ 凛祢ユートピア,约会大作战：凛祢乌托邦,125,《约会大作战》的PS3文字冒险游戏，原创角色园神凛祢登场
 fate_trigger:_the_novita,3,白厄战境|Fate Trigger|Fate Trigger: The Novita,命运扳机,125,Saroasis Studios开发的英雄战术射击游戏，包含空岛大逃杀与团队据点攻防玩法
 fushigi_yuugi,3,Fushigi Yuugi|不思議遊戯|魔幻游戏,不可思议的游戏,125,渡濑悠宇的少女穿越漫画，描绘女主角进入书中世界成为巫女
-gira_gira,3,Gira Gira|GiraGira（Ado歌曲）|闪闪发光（意译）,Gira Gira,125,Ado演唱的歌曲，衍生出角色Gira-Gira酱
+gira_gira,3,GiraGira（Ado歌曲）|闪闪发光（意译）,Gira Gira,125,Ado演唱的歌曲，衍生出角色Gira-Gira酱
 gwent_(game),3,Gwent|巫师3内置卡牌游戏|巫师之昆特牌,昆特牌,125,源自《巫师》系列的集换式卡牌游戏，后发展为独立的对战游戏
 haze/reverb,3,Haze/Reverb,苍雾残响,125,中国的巨大娘题材手机游戏，以角色收集与战斗为主要玩法
 kakkou_no_iinazuke,3,,杜鹃的婚约,125,吉河美希的恋爱喜剧漫画，2022年改编为动画
@@ -5165,7 +5165,7 @@ callsign:_cedar,3,codename:_cedar,代号：雪松,119,中国开发的即时战�
 dororon_enma-kun,3,Dororon Enma-kun|ghastly_prince_enma_burning_up|ドロロンえん魔くん|怪童炎魔君,咚隆隆炎魔君,119,永井豪创作的妖怪题材漫画，1973年由东映动画改编为电视动画，另有2011年动画版
 grimgrimoire,3,GrimGrimoire|格林魔书（游戏）,格林魔书,119,Vanillaware开发、日本一发行的PS2魔法题材即时战略游戏
 jerma985,3,Jerma,Jerma985,119,美国Twitch主播Jeremy Elbertson，以怪诞幽默与梗闻名
-jojo_no_kimyou_na_bouken:_eyes_of_heaven,3,Eyes of Heaven|JOJO的奇妙冒险 天堂之眼,JOJO的奇妙冒险 天堂之眼,119,CyberConnect2开发的JOJO题材3D对战游戏
+jojo_no_kimyou_na_bouken:_eyes_of_heaven,3,Eyes of Heaven,JOJO的奇妙冒险 天堂之眼,119,CyberConnect2开发的JOJO题材3D对战游戏
 joker_game,3,JOKER GAME,鬼牌游戏,119,柳广司的间谍小说，2016年春改编为电视动画
 kamen_rider_x_(series),3,假面骑士X（昭和）|幪面超人X,假面骑士X,119,昭和假面骑士系列第3作
 kamikakushi_no_eden,3,,神隐的伊甸,119,sahara386创作的2023年漫画，连载于Comic Vamp
@@ -5187,7 +5187,7 @@ arms_note,3,,ARMS NOTE,118,深井涼介的插画系列，描绘持未来武器�
 daiakuji,3,,大恶司,118,AliceSoft 2001年推出的模拟类成人游戏，Dai系列首作
 feiren_zai,3,,非人哉,118,一汪空气创作的中国漫画，取材自中国神话角色
 gankutsuou,3,岩窟王（动画）|巌窟王,岩窟王,118,GONZO 2004年制作的科幻动画，改编自《基督山伯爵》
-hello_planet_(vocaloid),3,ハロー、プラネット。,ハロー、プラネット。,118,sasakure.UK创作、初音未来演唱的VOCALOID歌曲
+hello_planet_(vocaloid),3,,ハロー、プラネット。,118,sasakure.UK创作、初音未来演唱的VOCALOID歌曲
 kawaikereba_hentai_demo_suki_ni_natte_kuremasu_ka?,3,HenSuki|只要可爱即使是变态你也喜欢吗|変好き,只要长得可爱，即使是变态你也喜欢吗？,118,花间灯原作、sune插画的恋爱喜剧轻小说，2019年动画化
 keijo!!!!!!!!,3,Keijo|竞女|竞技女孩,竞女！！！！！！！！,118,空咏大智的漫画，以水上竞技场用胸臀较量的运动题材
 kiss_x_sis,3,Kiss×sis|亲吻姐妹,亲吻姐姐,118,ぢたま某创作的恋爱后宫漫画，讲述少年与两位继姐的同居日常，有动画改编
@@ -5203,7 +5203,7 @@ the_citadel,3,Citadel|the_citadel_game|堡垒,The Citadel,118,doekuramori制作�
 torikissa!,3,とりきっさ!,Torikissa!,118,ノブヨシ侍创作的四格漫画，以鸟人姐妹经营的咖啡厅为舞台
 watashi_no_tame_ni_nuginasai!,3,为我而脱|私のために脱ぎなさいっ！,为了我脱光吧！,118,Kurou创作的百合漫画
 cursed_embrace,3,,Cursed Embrace,117,由匿名约稿方发起的原创企划
-7th_dragon_iii,3,セブンスドラゴンⅢ|第七龙神3|第七龙神III code:VFD,第七龙神III code:VFD,117,第七龙神系列最后一作，登陆3DS，舞台为2100年的东京
+7th_dragon_iii,3,セブンスドラゴンⅢ|第七龙神3,第七龙神III code:VFD,117,第七龙神系列最后一作，登陆3DS，舞台为2100年的东京
 abbey_road,3,Abbey Road|修道院之路,艾比路,117,披头士乐队1969年发行的专辑，封面为斑马线上的四人
 arcturus,3,,Arcturus,117,韩国Gravity与Sonnori开发的角色扮演游戏，2000年推出
 dora_the_explorer,3,,爱探险的朵拉,117,尼克儿童频道播出的美国儿童动画，主角为拉丁裔女孩朵拉
@@ -5220,7 +5220,7 @@ ragnarok_origin,3,RO起源|Ragnarok Origin|仙境传说RO：起源,仙境传说�
 raramagi,3,,Raramagi,117,Wright Flyer Studio与A-1 Pictures开发的学园冒险RPG手机游戏
 refrain_no_chika_meikyuu_to_majo_no_ryodan,3,Labyrinth of Refrain: Coven of Dusk|labyrinth_of_refrain:_coven_of_dusk|ルフランの地下迷宮と魔女ノ旅団|魔女的旅团,鲁弗兰的地下迷宫与魔女的旅团,117,日本一软件的迷宫探索角色扮演游戏，以魔女与人形兵团为中心，原田たけひと负责角色设计
 rise_up_high!_(love_live!),3,Rise Up High|rise_up_high!,Rise Up High!,117,《Love Live!虹咲学园学园偶像同好会》剧场版中樱坂雫演唱的歌曲
-shiawasena_neet_no_sodatekata,3,幸せなニートの育て方|幸福家里蹲的养成方法|Raising a Happy NEET|幸福尼特的养育方法,幸福家里蹲的养成方法,117,るりりソフト制作的同居养成游戏，玩家照顾远亲家里蹲少女雫，通过工作、学习和日常交流帮助她成长
+shiawasena_neet_no_sodatekata,3,幸せなニートの育て方|Raising a Happy NEET|幸福尼特的养育方法,幸福家里蹲的养成方法,117,るりりソフト制作的同居养成游戏，玩家照顾远亲家里蹲少女雫，通过工作、学习和日常交流帮助她成长
 taiyou_no_kiba_dougram,3,Fang of the Sun Dougram|fang_of_the_sun_dougram|太阳之牙Dougram|太陽の牙ダグラム,太阳之牙达格拉姆,117,高桥良辅执导、日升制作的1981年写实系机器人电视动画，全75集
 the_devil_and_s-13,3,Devil and S-13|The Devil and S13,The Devil and S-13,117,Suyohara在WEBTOON CANVAS发布的奇幻恋爱喜剧漫画，以Dominique与Steen为主角
 turning_red,3,Turning Red|变红|青春变形记 2022,青春变形记,117,皮克斯2022年上映的动画电影，华裔少女情绪激动时会变成红熊猫
@@ -5257,7 +5257,7 @@ shocking_party,3,Shocking PARTY|ショッキングパーティー,Shocking Party
 taimadou_gakuen_35_shiken_shoutai,3,Anti-Magic Academy: The 35th Test Platoon|anti-magic_academy:_the_35th_test_platoon|対魔導学園35試験小隊,对魔导学园35试验小队,116,柳实冬贵创作的轻小说，2015年改编为电视动画
 tetsujin_28-gou,3,Tetsujin 28-gō|鉄人28号|铁人28,铁人28号,116,横山光辉1956年起连载的机器人漫画，为最早的超级机器人动画之一
 the_king_of_fighters_2000,3,KOF 2000|KOF2000|格斗之王2000,拳皇2000,116,SNK拳皇系列第七作，追加援护角色系统
-toaru_kagaku_no_accelerator,3,To Aru Kagaku no Accelerator|to_aru_kagaku_no_accelerator|とある科学の一方通行|某科学的一方通行,某科学的一方通行,116,《魔法禁书目录》外传漫画及动画，以一方通行为主角
+toaru_kagaku_no_accelerator,3,To Aru Kagaku no Accelerator|to_aru_kagaku_no_accelerator|とある科学の一方通行,某科学的一方通行,116,《魔法禁书目录》外传漫画及动画，以一方通行为主角
 viprpg,3,VIP RPG|VIPRPG系列,VIPRPG,116,2ch VIP板用户用RPG Maker制作的游戏群
 youkoso!_sukebe_elf_no_mori_e,3,ようこそ！スケベエルフの森へ|欢迎来到涩涩精灵森林,欢迎来到好色精灵的森林,116,Lune于2017年推出的成人游戏，葵渚负责原画
 cutie_honey_flash,3,キューティーハニーF,甜心战士F,115,东映动画制作的《甜心战士》少女向改编电视动画，1997年2月至1998年1月播出
@@ -5298,7 +5298,7 @@ fields_of_mistria,3,,Fields of Mistria,114,NPC Studio开发的农场模拟与RPG
 futurama,3,Futurama,飞出个未来,114,马特·格罗宁创作的美国科幻喜剧动画，主角弗莱从千年前冷冻苏醒
 juukishi_cutie_bullet,3,Cutie Bullet|Juukishi Cutie Bullet|銃騎士 Cutie☆Bullet,铳骑士Cutie★Bullet,114,Effordom Soft的视觉小说，原画与角色设计为结城鶸
 kamen_rider_amazon_(series),3,Kamen Rider Amazon|假面骑士AMAZON|幪面超人亚马逊,假面骑士亚马逊,114,1974年播出的假面骑士系列第4作
-koumajou_densetsu_1,3,Touhouvania|koumajo_densetsu_1|touhouvania_1|红魔城伝説|红魔城传说 绯色交响曲,红魔城传说 绯色交响曲,114,东方Project同人游戏《红魔城传说》第一作，恶魔城风格的动作游戏
+koumajou_densetsu_1,3,Touhouvania|koumajo_densetsu_1|touhouvania_1|红魔城伝説,红魔城传说 绯色交响曲,114,东方Project同人游戏《红魔城传说》第一作，恶魔城风格的动作游戏
 koutsugou_semi-friend,3,Convenient Semi-Friend|convenient_semi-friend.|便利半友|好都合セミフレンド,好都合半朋友,114,千种みのり创作的百合四格漫画，英文标题Convenient semi-friend
 kuso_zako_choroin_nishiga_hachi,3,Kuso Zako Choroin Nishiga Hachi|渣渣小卒西贺蜂,クソザコチョロイン西賀蜂,114,kamatama在pixiv连载的搞笑网络漫画，2019年起发布
 luminous_arc_2,3,Luminous Arc 2|ルミナスアーク2|光辉之弧2,弧光之源2,114,《弧光之源》系列第二作，NDS平台的战略角色扮演游戏
@@ -5323,8 +5323,8 @@ viper_rsr,3,V.RSR|VIPER RSR|viper-rsr,VIPER-RSR,114,Sogna的《VIPER》系列成
 wario_land:_shake_it!,3,Wario Land: Shake It!|Wario Land: The Shake Dimension|wario_land:_the_shake_dimension|wario_land_shake|瓦里奥大陆：摇晃！,瓦利欧大陆 摇晃,114,《瓦利欧大陆》系列在Wii平台的作品，由Good-Feel开发
 where's_wally?,3,where's_waldo|where's_wally,威利在哪里？,114,Martin Handford的图画书系列，读者需在人群中找出威利
 cafe_sourire,3,カフェ・スーリル|カフェ・ソーリル,Cafe Sourire,113,CUFFS 2011年发售的成人恋爱冒险游戏
-comiket_78,3,C78|Comic Market 78,Comic Market 78,113,Comic Market第78届同人志即卖会，2010年8月13-15日举办
-comiket_80,3,C80|Comic Market 80,Comic Market 80,113,Comic Market第80届同人志即卖会，2011年8月12-14日举办
+comiket_78,3,C78,Comic Market 78,113,Comic Market第78届同人志即卖会，2010年8月13-15日举办
+comiket_80,3,C80,Comic Market 80,113,Comic Market第80届同人志即卖会，2011年8月12-14日举办
 dear_vocalist,3,,Dear Vocalist,113,Rejet出品的乙女向广播剧系列，插画由suou绘制
 densetsu_no_yuusha_no_densetsu,3,The Legend of the Legendary Heroes|伝説の勇者の伝説,传说中勇者的传说,113,镜贵也创作、丰田沙织插画的轻小说，2010年改编动画
 elf_all-stars_datsuijan,3,,エルフオールスターズ脱衣雀,113,日本出品的脱衣麻将游戏系列
@@ -5341,7 +5341,7 @@ magicorps_(alterkyon),3,,Magicorps,113,画师alterkyon的原创魔法少年系�
 mahou_no_yousei_persia,3,,魔法の妖精ペルシャ,113,Studio Pierrot1984年夏季制作的魔法少女动画，为系列第二作
 mega_man_x3,3,Mega Man X3|Rockman X3|rockman_x3|洛克人X3代,洛克人X3,113,洛克人X系列第三作
 memories_off_2nd,3,,秋之回忆2,113,KID于2001年发售的《秋之回忆》系列第二作恋爱冒险游戏
-miracle_paint_(vocaloid),3,Miracle Paint|ミラクルペイント|奇迹油漆,ミラクルペイント,113,OSTER project创作、初音未来演唱的爵士风VOCALOID歌曲
+miracle_paint_(vocaloid),3,Miracle Paint|奇迹油漆,ミラクルペイント,113,OSTER project创作、初音未来演唱的爵士风VOCALOID歌曲
 negative_frames,3,,Negative Frames,113,parororo创作的网络漫画
 oishinbo,3,Oishinbo|美味しんぼ|美味大挑戰,美味大挑战,113,雁屋哲原作、花咲アキラ作画的料理漫画，1983年起连载并有动画
 pia_carrot_e_youkoso!!_g.o.,3,,欢迎来到Pia Carrot!!G.O.,113,系列作品G.O.，2006年发售的恋爱模拟游戏
@@ -5376,7 +5376,7 @@ new_super_marisa_land,3,NEW Super Marisa Land|新MARISA大陆|魔理沙大陆,�
 ouchi_no_mahou_shoujo,3,,おうちの魔法少女,112,もやし製造所创作的原创漫画系列，描写魔法少女的居家日常
 seisen_cerberus,3,圣战Cerberus|聖戦ケルベロス|龙心战纪,圣战刻耳柏洛斯,112,GREE的手机卡牌游戏，并改编为冒险动画
 streets_of_rage,3,Bare Knuckle|bare_knuckle|格斗三人组|格鬥三人組,怒之铁拳,112,世嘉1991年在Mega Drive平台推出的横版清版动作游戏
-suiyou_dou_de_shou,3,How do you like Wednesday?|水曜どうでしょう,水曜どうでしょう,112,北海道电视台制作的旅行综艺节目，1996年开播
+suiyou_dou_de_shou,3,How do you like Wednesday?,水曜どうでしょう,112,北海道电视台制作的旅行综艺节目，1996年开播
 tamon-kun_ima_docchi,3,tamon's_b-side,多闻君现在是哪一边？,112,以偶像与粉丝关系为主题的少女漫画，讲述多闻君的两面性
 the_king_of_fighters_xi,3,The King of Fighters 11|kof_11|拳皇11|格斗之王XI,拳皇XI,112,SNK拳皇系列第十一作，胜负由时间环边缘的判定计决定
 tsukiatte_agetemo_ii_kana,3,,交往了也可以吗,112,たみふる创作的百合漫画，以大学生美和与冴子的恋爱关系为中心
@@ -5412,7 +5412,7 @@ senran_kagura_burst_re:newal,3,,闪乱神乐 Burst Re:Newal,111,闪乱神乐Burs
 shuumatsu_no_harem,3,World's End Harem|world's_end_harem|ワールズエンド・ハーレム|世界末日的后宫,终末的后宫,111,LINK原作、宵野コタロー作画的漫画，描写病毒后男性锐减的世界
 skibidi_toilet_(series),3,,斯基比迪马桶人,111,Alexey Gerasimov创作的YouTube动画系列，2023年起播出
 sofmap,3,ソフマップ,Sofmap,111,日本电器与动漫周边连锁店，Bic Camera的子公司
-sumomomo_momomo,3,Sumomomo Momomo|地上最強のヨメ|地上最强新娘,地上最强新娘,111,大高忍创作的格斗恋爱喜剧漫画
+sumomomo_momomo,3,Sumomomo Momomo|地上最強のヨメ,地上最强新娘,111,大高忍创作的格斗恋爱喜剧漫画
 super_robot_wars_z2,3,再世篇|机战Z2|破界篇,超级机器人大战Z2,111,《机战Z》三部曲第二部，因平台限制分为两篇
 the_royal_family_(tv_series),3,,The Royal Family,111,改编自早见和真小说的日本TBS剧集，2025年播出，以赛马马主世界为舞台
 touhou_ningyougeki,3,Touhou Ningyougeki|东方人形剧场|東方人形劇,东方人形剧,111,以宝可梦玩法为基础的东方Project同人游戏
@@ -5425,7 +5425,7 @@ akutoku_no_judgement_(vocaloid),3,Judgement of Corruption|judgement_of_corruptio
 bishoujo_terror,3,Bishoujo Terror|HORROR美少女|恐怖美少女,美少女恐怖,110,寿屋美少女系列中以恐怖电影反派为主角的性转手办线
 cinderella_(vocaloid),3,Cinderella|シンデレラ|灰姑娘之歌,灰姑娘（VOCALOID歌曲）,110,DECO*27创作、初音未来演唱的VOCALOID歌曲
 comiket_79,3,C79|コミケ79|第79回Comic Market,Comic Market 79,110,Comic Market第79届同人志即卖会，2010年12月29-31日举办
-danball_senki_wars,3,LBX WARS|ダンボール戦機WARS|纸箱战机WARS,纸箱战机WARS,110,《纸箱战机》系列第三作，2013年动画与游戏同步展开
+danball_senki_wars,3,LBX WARS|ダンボール戦機WARS,纸箱战机WARS,110,《纸箱战机》系列第三作，2013年动画与游戏同步展开
 edomae_elf,3,Otaku Elf|otaku_elf|江戸前エルフ|阿宅精灵,江户前精灵,110,樋口彰彦创作的喜剧漫画，主角是在神社工作的宅女精灵
 el_hazard,3,El Hazard|エルハザード|神秘世界艾尔哈扎德,神秘的世界,110,1990年代动画与OVA，讲述高中生被卷入异世界，是早期异世界题材代表作
 fire_punch,3,Fire Punch|firepunch|火焰拳|藤本树炎拳,炎拳,110,藤本树创作的末世题材漫画，2016至2018年连载
@@ -5545,7 +5545,7 @@ promethiverse,3,,Promethiverse,106,由约稿方lmasayoshi通过持续约稿构�
 atom:_the_beginning,3,原子小金刚起源,阿童木起源,106,《铁臂阿童木》的前传漫画，描写天马与茶水博士的青年时代
 calpis,3,卡尔必思,可尔必思,106,日本的乳酸菌发酵饮料，味道近似酸奶
 campus_mode!!_(idolmaster),3,,Campus mode!!,106,《学园偶像大师》的歌曲，由初星学园的偶像们演唱
-choujikuu_seiki_orguss,3,the_super_dimension_century_orguss|超时空世纪Orguss,超时空世纪Orguss,106,1983年首播的机甲科幻电视动画，全35集
+choujikuu_seiki_orguss,3,the_super_dimension_century_orguss,超时空世纪Orguss,106,1983年首播的机甲科幻电视动画，全35集
 civilization_(series),3,Civ|sid_meier's_civilization|席德·梅尔的文明,文明,106,席德·梅尔创立的回合制策略游戏系列，自1991年起描绘文明从远古发展至现代的过程
 diabolik_lovers,3,diaboliklovers|暗黑恋人,魔鬼恋人,106,Rejet出品的乙女向吸血鬼题材作品，有游戏与动画
 dnf_duel,3,dnfduel|地下城与勇士：决斗,DNF对决,106,Arc System Works与Eighting开发的DNF衍生格斗游戏，2022年发售
@@ -5555,7 +5555,7 @@ jitsuha_imouto_deshita.,3,实は妹でした。,其实是义妹。,106,白井ム
 kono_healer_mendokusai,3,,这个治疗师很麻烦,106,丹念に発酵创作的奇幻搞笑漫画，描写战士阿尔文与暗精灵治疗师卡菈的冒险
 mega_man_legends_3,3,rockman_dash_3|洛克人传奇3,洛克人DASH 3,106,中止开发的洛克人DASH系列续作
 monster_hunter_xx,3,怪猎XX,怪物猎人XX,106,怪物猎人X的加强版，追加G级与新怪物
-nanami_to_konomi_no_oshiete_abc,3,おしえてABC|ななみとこのみのおしえてA・B・C,ななみとこのみのおしえてA・B・C,106,Studio Ring制作的成人向视觉小说，以西村ななみ与西村このみ这对双胞胎为中心
+nanami_to_konomi_no_oshiete_abc,3,おしえてABC,ななみとこのみのおしえてA・B・C,106,Studio Ring制作的成人向视觉小说，以西村ななみ与西村このみ这对双胞胎为中心
 national_football_league,3,NFL,国家橄榄球联盟,106,美国职业美式橄榄球最高级别联赛
 nevermind,3,别介意,Nevermind,106,美国摇滚乐队Nirvana的第二张录音室专辑，1991年发行
 reverse_collapse_(series),3,,逆向坍缩（系列）,106,散爆网络自2013年《面包房少女》起的系列作品统称
@@ -5593,7 +5593,7 @@ nursery_rhyme,3,nurseryrhyme|ナーサリィライム,Nursery Rhyme,105,Lump of 
 plivyou,3,,Plivyou,105,由yasuyuki创立的虚拟主播团体，2019年11月解散
 precure_connection_puzzlun,3,Precure Connection 拼图,光之美少女连接拼图,105,光之美少女题材的消除类手游，2017至2020年在iOS与安卓运营
 ratchet_&_clank,3,,瑞奇与叮当,105,Insomniac Games开发的平台动作游戏系列
-rwby_chibi,3,RWBY Chibi,RWBY Chibi,105,以Q版角色演出的RWBY衍生搞笑动画
+rwby_chibi,3,,RWBY Chibi,105,以Q版角色演出的RWBY衍生搞笑动画
 shin_sekaiju_no_meikyuu_2,3,etrian_odyssey_2_untold|新・世界树的迷宫2 法夫尼尔的骑士,新·世界树的迷宫2：法夫尼尔的骑士,105,世界树的迷宫2的3DS重制版，追加新剧情
 sleeping_beauty_(fairy_tale),3,,睡美人（童话）,105,讲述公主被诅咒沉睡、后被王子唤醒的欧洲童话故事
 sony's_spider-man_universe,3,,索尼蜘蛛侠宇宙,105,哥伦比亚影业与漫威合作、以蜘蛛侠相关角色为中心的真人电影共享宇宙
@@ -5607,7 +5607,7 @@ viper_gts,3,,Viper GTS,105,Sogna的《VIPER》系列成人游戏
 wonder_momo,3,奇妙莫莫,Wonder Momo,105,南梦宫1987年推出的街机动作游戏，以舞台剧女英雄为主角
 x-men_vs._street_fighter,3,X-Men vs. Street Fighter,X战警VS街头霸王,105,卡普空1996年推出的街机跨界对战格斗游戏
 debut_or_die!,3,debwi_mos_hamyeon_jugneun_byeong_geollim|데못죽|데뷔_못_하면_죽는_병_걸림|DebutOrDie|出道死,不出道的话就死定了,104,白德秀创作的韩国网络小说及改编条漫，讲述主角穿越回三年前并以男团成员身份出道的经历
-magical_explorer,3,マジカル★エクスプローラー|Magical★Explorer|マジエク|マジエクス|エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる|majieku,Magical★Explorer,104,入栖创作、神奈月升插画的轻小说，讲述转生为黄油友人角色后利用游戏知识自由生活
+magical_explorer,3,マジカル★エクスプローラー|マジエク|マジエクス|エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる|majieku,Magical★Explorer,104,入栖创作、神奈月升插画的轻小说，讲述转生为黄油友人角色后利用游戏知识自由生活
 sweet_home_(chinese_game),3,Sweet Home（国产游戏）,纸房子,104,2025年发售的中国高中校园背景黑白画风百合视觉小说
 akagami_no_shirayukihime,3,snow_white_with_the_red_hair,赤发白雪姬,104,秋月空太创作、白泉社连载的少女漫画，2015年改编为动画
 another_code,3,异码,Another Code,104,Cing开发、任天堂发行的解谜冒险游戏系列，以少女阿什莉追查家族与记忆的秘密为中心
@@ -5724,7 +5724,7 @@ fast_&_furious,3,The Fast and the Furious|fastandfurious|the_fast_and_the_furiou
 fruits_fulcute!,3,,Fruits Fulcute!,101,DMM的水果拟人化少女抽卡游戏，2023年停服
 ga_bunko,3,GA文庫,GA文库,101,SB Creative旗下的日本轻小说文库
 girly_air_force,3,,Girly Air Force,101,夏海公司的轻小说，2019年改编动画，描绘少女飞行员与战斗机
-haiena_chan_ni_nerawarete,3,ハイエナちゃんに狙われて|被鬣狗酱盯上了,ハイエナちゃんに狙われて,101,日文原创漫画，讲述被鬣狗系少女盯上的恋爱喜剧
+haiena_chan_ni_nerawarete,3,被鬣狗酱盯上了,ハイエナちゃんに狙われて,101,日文原创漫画，讲述被鬣狗系少女盯上的恋爱喜剧
 haimiya-senpai_wa_kowakute_kawaii,3,,灰宫前辈又可怕又可爱,101,校园恋爱喜剧漫画，讲述后辈与可怕却可爱的灰宫前辈的日常
 halo:_combat_evolved,3,,光环：战斗进化,101,《光环》系列首作，2001年发售的第一人称射击游戏
 hana_sakeba_yume_kakeru,3,,花咲けば夢翔ける,101,《Love Live!莲之空》Bloom Garden Party的主题曲
@@ -5745,7 +5745,7 @@ transformers:_rise_of_the_beasts,3,Transformers: Rise of the Beasts|riseofthebea
 type-moon_gakuen_chibichuki!,3,TYPE-MOON学園 ちびちゅき！|型月学园,TYPE-MOON学园,101,華々つぼみ创作的搞笑漫画，集结多部TYPE-MOON作品角色在学园中共同生活
 ultraman_(hero's_comics),3,奥特曼（新连载）|机动奥特曼,ULTRAMAN（漫画）,101,清水荣一与下口智裕的漫画，在《月刊HERO'S》连载，为初代奥特曼的后续世界
 wander_over_yonder,3,,星际漫步,101,Craig McCracken为迪士尼频道创作的动画，讲述流浪者与伙伴的星际冒险
-yu-gi-oh!_(toei),3,Yu-Gi-Oh! (Toei)|yu-gi-oh!_(season_0)|游戏王Season 0|游戏王（东映版）,游戏王（东映版）,101,东映1998年制作的首部《游戏王》动画，改编漫画前59话
+yu-gi-oh!_(toei),3,Yu-Gi-Oh! (Toei)|yu-gi-oh!_(season_0)|游戏王Season 0,游戏王（东映版）,101,东映1998年制作的首部《游戏王》动画，改编漫画前59话
 ac_japan,3,ACジャパン,AC Japan,100,日本公共广告机构，制作公益广告，以问候的魔法等广告闻名
 bans,3,,Bans,100,日本独立虚拟主播团体，成员多有被平台封禁的经历
 bishoujo_mangekyou:_kami_ga_tsukuritamouta_shoujo-tachi,3,美少女万华镜 -神之造物少女们-|美少女万華鏡 -神が造りたもうた少女たち-,美少女万华镜3 神明所创造的少女们,100,《美少女万华镜》系列第三作，舞台为未来并讲述创造女仆机器人的故事
@@ -5767,7 +5767,7 @@ marvelous,3,Marvelous Inc.|マーベラス,Marvelous,100,日本的游戏开发�
 moira_(sound_horizon),3,,Moira,100,Sound Horizon发行的专辑，以希腊神话与命运为主题
 mom's_touch,3,MOM's TOUCH|妈妈手,Mom's Touch,100,韩国快餐连锁品牌，主打炸鸡汉堡，常与蔚蓝档案联动
 natsu_no_ame,3,,夏ノ雨,100,CUBE社的成人恋爱游戏，原画为兼清みわ与カントク
-natsuzuka-san_no_himitsu,3,奈都塚さんの秘密|奈都塚的秘密,奈都塚さんの秘密,100,Ryo创作的原创漫画系列
+natsuzuka-san_no_himitsu,3,奈都塚的秘密,奈都塚さんの秘密,100,Ryo创作的原创漫画系列
 neko_atsume,3,Neko Atsume|ねこあつめ|猫咪收集,猫咪后院,100,Hit Point开发的猫咪收集养成手机游戏
 oso-teki_kinoko_gijinka_zukan,3,,oso的菌类拟人图鉴,100,画师oso(toolate)创作的蘑菇拟人化少女系列，2014年出版图鉴并有2016年更新
 persona_q:_shadow_of_the_labyrinth,3,PERSONA Q|Persona Q: Shadow of the Labyrinth|persona_q|女神异闻录Q 暗影迷宫,女神异闻录Q 迷宫暗影,100,Atlus在3DS推出的迷宫RPG，集结P3与P4角色，玩法仿世界树迷宫
@@ -5806,7 +5806,7 @@ hitman_(game),3,Hitman|杀手47,杀手,99,IO Interactive开发的潜行暗杀游
 innocent_red,3,イノセントレッド,Innocent Red,99,渡井亘创作的轻小说，讲述破坏神转生为日本高中生真田辰季后的生活，另有よしだひでゆき绘制的漫画版
 ive_(group),3,,IVE,99,Starship娱乐旗下的韩国女子偶像组合
 kagaku_chop,3,カガクチョップ,Kagaku Chop,99,カヅホ的化学题材四格漫画
-kouhai_wa_inkya_agari_no_infuruensaa,3,後輩は陰キャ上がりのインフルエンサー|社恐出身的后辈网红,後輩は陰キャ上がりのインフルエンサー,99,讲述从阴角逆袭成为网红的后辈的漫画作品
+kouhai_wa_inkya_agari_no_infuruensaa,3,社恐出身的后辈网红,後輩は陰キャ上がりのインフルエンサー,99,讲述从阴角逆袭成为网红的后辈的漫画作品
 little_nightmares,3,Little Nightmares|littlenightmares|小小噩梦,小小梦魇,99,Tarsier Studios开发、万代南梦宫发行的解谜平台恐怖游戏，2017年发售
 lostorage_wixoss,3,Lostorage incited WIXOSS|lostorage_incited_wixoss|ロストレージ・ウィクロス,Lostorage WIXOSS,99,《WIXOSS》系列第三部电视动画，2016年秋季播出，采用全新角色
 machine_robo,3,マシンロボ|机器罗伯,Machine Robo,99,1982年起由Popy与万代推出的变形机器人玩具系列，并有动画
@@ -5822,7 +5822,7 @@ queen_bonjourno,3,,Queen Bonjourno,99,G.J.的成人向游戏，佐野俊英负�
 ratatouille,3,Ratatouille|五星大厨（港）,美食总动员,99,皮克斯2007年动画电影，主角为想当厨师的老鼠雷米
 rebellion_godsoul,3,,Rebellion Godsoul,99,U-Secret Studio开发、2025年在Steam开启抢先体验的RPG
 ryo_to_mikoto,3,諒とみこと,Ryo to Mikoto,99,つきのおまめ创作的原创漫画与插画系列，以谅和みこと兄妹为主角
-sagara-san'chi_no_etsuraku_life,3,相楽さん家の悦楽ライフ♪|相良家的悦乐生活,相楽さん家の悦楽ライフ♪,99,ZyX制作的成人视觉小说，2003年发行
+sagara-san'chi_no_etsuraku_life,3,相良家的悦乐生活,相楽さん家の悦楽ライフ♪,99,ZyX制作的成人视觉小说，2003年发行
 street_fighter_x_tekken,3,Street Fighter X Tekken|街霸X铁拳,街头霸王X铁拳,99,Capcom与万代南梦宫合作的跨界格斗游戏
 sultan's_game,3,Sultan's Game,苏丹的游戏,99,中国团队Double Cross开发、2025年发售的卡牌RPG
 the_personification_of_atmosphere,3,The Personification of Atmosphere|空気少女注意報,空气少女注意报,99,Simon Creative创作的气候拟人化角色企划，曾与台湾环保部门合作
@@ -5849,7 +5849,7 @@ jewelpet_magical_change,3,ジュエルペット マジカルチェンジ|宝石�
 jinrouki_winvurga,3,,人狼机Winvurga,98,纲岛志朗的机器人科幻漫画，舞台为女尊男卑的世界
 kage_kara_mamoru!,3,Kage kara Mamoru!|陰からマモル!,阴守护卫,98,阿智太郎的轻小说，2006年改编为动画
 kanon_2006,3,カノン,Kanon（2006年版）,98,京都动画2006年改编的《Kanon》电视动画
-kirby_cafe,3,Kirby Café|卡比咖啡厅,卡比咖啡厅,98,官方推出的卡比主题咖啡厅与周边企划，造型餐点也出现在游戏中
+kirby_cafe,3,Kirby Café,卡比咖啡厅,98,官方推出的卡比主题咖啡厅与周边企划，造型餐点也出现在游戏中
 kyoto_xanadu,3,,Kyoto Xanadu,98,Falcom于2026年推出的横版动作角色扮演游戏，为《东京幻都》的续作
 m&m's,3,M&M|M&M巧克力豆|M豆,M&M's,98,玛氏公司旗下的巧克力豆品牌，以彩色糖衣与字母印字为特色
 marvel_2099,3,,漫威2099,98,漫威宇宙的赛博朋克分支系列，1993年推出
@@ -5866,7 +5866,7 @@ rahxephon,3,RahXephon|ラーゼフォン|翼神世音,翼神传说,98,出渊裕�
 rance_ix,3,Rance IX|ランス9|兰斯9：赫尔曼革命,兰斯9,98,《兰斯》系列第9作，成人向战棋RPG《赫尔曼革命》
 saitama_seibu_lions,3,Seibu Lions|埼玉西武ライオンズ|西武狮,埼玉西武狮,98,日本职业棒球太平洋联盟的球队，主场在埼玉
 shounen_no_abyss,3,Boy's Abyss|少年のアビス,少年的深渊,98,峰浪りょう的漫画，描写封闭小镇中少年少女的绝望青春
-stalker_2:_heart_of_chornobyl,3,S.T.A.L.K.E.R. 2: Heart of Chornobyl|潜行者2：切尔诺贝利之心,潜行者2：切尔诺贝利之心,98,《潜行者》系列第四作，2024年发售的开放世界第一人称射击游戏
+stalker_2:_heart_of_chornobyl,3,S.T.A.L.K.E.R. 2: Heart of Chornobyl,潜行者2：切尔诺贝利之心,98,《潜行者》系列第四作，2024年发售的开放世界第一人称射击游戏
 strike_witches_(lionheart_witch),3,Lionheart Witch|ストライクウィッチーズ ライオンハートウィッチ|獅子の魔女,狮子之魔女,98,兼光Danika创作的《强袭魔女》世界观衍生系列，主角为汉内洛蕾·克梅尔
 super_mario_galaxy_2,3,,超级马力欧银河2,98,2010年登陆Wii的《超级马力欧银河》续作
 transformers:_cybertron,3,transformers_cybertron|transformers_galaxy_force,变形金刚：塞伯坦传奇,98,宇宙大帝三部曲第三部，日版原为独立重启作品
@@ -5933,7 +5933,7 @@ love_letter_(idolmaster),3,ラブレター|情书,Love Letter,96,《偶像大师
 mega_man_legends,3,,洛克人DASH（初代）,96,洛克人DASH系列首作
 meshi_mase!_nekomimi_nyan_dafuru,3,召しませ!ネコミミにゃんだふる─クーデレメイドのにゃんにゃん奮闘記|Meshi Mase! Nekomimi Nyan Dafuru,召しませ！ネコミミにゃんだふる,96,LOLOL制作的成人向同人角色扮演游戏，以寻找母亲的猫人女仆樱为主角
 nandome_ka_no_hajimemashite,3,,第几次的初次见面,96,Purple software的成人视觉小说，由Sekai Project发行
-nayutalien,3,NayutalieN|nayutan_sejin|なゆたん星人|ナユタン星人,ナユタン星人,96,日本音乐制作人，作品以宇宙与外星人为主题
+nayutalien,3,NayutalieN|nayutan_sejin|なゆたん星人,ナユタン星人,96,日本音乐制作人，作品以宇宙与外星人为主题
 rental_magica,3,Rental Magica|レンタルマギカ|魔法使借贷公司,出租魔法使,96,三田诚的轻小说，2007年由Zexcs动画化
 rokujouma_no_shinryakusha!?,3,六叠间的入侵者|六榻榻米的侵略者|六畳間の侵略者!?,三坪房间的侵略者！？,96,健速创作的幻想战斗轻小说，2014年改编为动画
 saku_(series),3,伊头家系列|鬼畜作系列,遗作·臭作·鬼作系列,96,elf制作的《遗作》《臭作》《鬼作》成人游戏系列
@@ -5980,19 +5980,19 @@ transformers:_victory,3,transformers_victory,变形金刚：胜利之斗争,95,�
 turing_love,3,Turing Love|チューリングラブ,图灵之爱,95,ナユタン星人创作、ナナヲアカリ演唱的歌曲，《理科生坠入情网》片尾曲
 waku_waku_puyo_dungeon,3,,Waku Waku Puyo Dungeon,95,Compile于1998年推出的迷宫探险游戏，登陆世嘉土星与PS1
 woman_with_a_parasol,3,,撑阳伞的女人,95,莫奈的油画组画，描绘其妻子与儿子在夏日风中散步
-working!!_(web_manga),3,WORKING!!（web篇）|WWW.WORKING!!|迷糊餐厅（网络版）,WWW.WORKING!!,95,高津カリノ在个人网站连载的前身网络漫画
+working!!_(web_manga),3,WORKING!!（web篇）|迷糊餐厅（网络版）,WWW.WORKING!!,95,高津カリノ在个人网站连载的前身网络漫画
 yat_anshin_uchuu_ryokou,3,YAT Anshin! Uchuu Ryokou|YAT安心!宇宙旅行,安心！宇宙旅行,95,Group TAC制作的动画，1996至1998年在NHK播出
 alps_no_shoujo_heidi,3,アルプスの少女ハイジ|小天使|阿尔卑斯山的少女,阿尔卑斯山的少女海蒂,94,世界名作剧场动画，改编自海蒂的小说，宫崎骏等人参与制作
 corona_(brand),3,Corona|Corona Extra|corona_extra|科罗娜啤酒,科罗娜,94,墨西哥的啤酒品牌，以瓶口插青柠的喝法闻名
 daicon_iv,3,DAICON 4|daicon_4|daiconiv|ダイコンIV|大根4,Daicon IV,94,1983年第22届日本SF大会的开场动画，由Daicon Film制作
 five_nights_in_anime_(fangame),3,FNiA|five_nights_in_anime|五夜惊魂：动漫版,Five Nights in Anime,94,Mairusu制作的《玩具熊的五夜后宫》成人向同人游戏系列
-hajimete_no_koi_ga_owaru_toki_(vocaloid),3,When the First Love Ends|when_the_first_love_ends_(vocaloid)|はじめての恋が終わる時|初恋终结之时,初恋终结之时,94,ryo与supercell创作的初音未来歌曲，插画由三轮士郎负责
+hajimete_no_koi_ga_owaru_toki_(vocaloid),3,When the First Love Ends|when_the_first_love_ends_(vocaloid)|はじめての恋が終わる時,初恋终结之时,94,ryo与supercell创作的初音未来歌曲，插画由三轮士郎负责
 halo_4,3,,光环4,94,《光环》系列第四作，2012年由343 Industries开发并发售
 kemono_friends_r,3,Kemono Friends R|けものフレンズR,兽娘动物园R,94,以另一位少女为主角重新演绎兽娘动物园2的同人小说企划
 kikou_senki_dragonar,3,Metal Armor Dragonar|metal_armor_dragonar|机甲战记Dragonar|機甲戦記ドラグナー,机甲战记龙骑兵,94,日升制作的48集机器人动画，1987至1988年播出
 killer_in_the_mirror,3,,Killer in the Mirror,94,以自由学校「芽吹之园」为舞台的悬疑作品，主角与同学参加合宿
 langrisser_iii,3,,梦幻模拟战III,94,《梦幻模拟战》系列第三作，1996年发行于世嘉土星
-loki_(disney+),3,Loki|洛基(剧集),洛基,94,漫威电影宇宙的Disney+剧集，讲述洛基在时间变异管理局的经历
+loki_(disney+),3,Loki|洛基（剧集）,洛基,94,漫威电影宇宙的Disney+剧集，讲述洛基在时间变异管理局的经历
 look_back,3,,蓦然回首,94,藤本树创作的单篇短篇网络漫画，2021年发表于少年Jump+，讲述两位少女的漫画之路
 luigi's_mansion_3,3,Luigi's Mansion 3|路易吉鬼楼3|路易鬼屋3,路易吉洋楼3,94,任天堂Switch平台的动作冒险游戏，路易吉在酒店中捕捉幽灵
 machine_maiden_next,3,,Machine Maiden Next,94,エヴォリューション 2002年发售的成人游戏
@@ -6124,7 +6124,7 @@ today's_han_yoil_is_a_woman,3,,Who's That Girl?,91,韩国Naver连载的网络漫
 tron,3,Tron|创|创光速战记,电子世界争霸战,91,1982年起源于迪士尼的科幻系列，含电影《创》与《创：战纪》
 ultraman_blazar_(series),3,,布莱泽奥特曼,91,《奥特曼》系列第35作，主角为布莱泽奥特曼
 yandere_no_onna_no_ko_ni_shinu_hodo_aisarete_nemurenai_cd,3,ヤンデレCD|被病娇女孩爱到睡不着CD|被病娇少女爱到无法入眠CD,病娇CD,91,Edge Records出品的病娇少女题材广播剧CD系列
-yume_wazurai,3,Yumewazurai|ユメワズライ,ユメワズライ,91,《Love Live!莲之空》中Cerise Bouquet演唱的歌曲
+yume_wazurai,3,Yumewazurai,ユメワズライ,91,《Love Live!莲之空》中Cerise Bouquet演唱的歌曲
 zoku_satsuriku_no_django,3,杀戮的姜戈 续|続・殺戮のジャンゴ,续·杀戮的姜戈,91,Nitroplus于2007年推出的成人游戏，充满西部片致敬
 arthurian_legend,3,,亚瑟王传说,90,围绕亚瑟王与圆桌骑士的英国传说体系
 brave_fencer_musashiden,3,Brave Fencer Musashi|Brave Fencer Musashiden|勇敢的剑士武藏传,武藏传,90,史克威尔1998年推出的PS动作角色扮演游戏
@@ -6151,7 +6151,7 @@ oppai_baka,3,おっぱいバカ,Oppai Baka,90,OLE 2007年发售的成人游戏
 pastel_memories,3,,Pastel Memories,90,FURYU开发的蒸汽朋克题材手机游戏，2019年推出电视动画
 pop_mart,3,,POP MART,90,中国潮流玩具公司，以盲盒与设计师玩具闻名
 psycho_soldier,3,Psycho Soldier|サイコソルジャー,超能力战士（SNK）,90,SNK的街机动作游戏，拳皇超能力战士队的角色来源
-siren_(series),3,Siren|サイレン|死魂曲,死魂曲,90,索尼开发的恐怖游戏系列，以日本村庄的尸人化为题材
+siren_(series),3,Siren|サイレン,死魂曲,90,索尼开发的恐怖游戏系列，以日本村庄的尸人化为题材
 sousei_no_aquarion,3,Genesis of Aquarion|创圣的阿克艾利昂|創聖のアクエリオン,创圣的大天使（初代）,90,河森正治创作、Satelight制作的2005年合体机器人动画
 study_steady_2,3,,Study Steady 2,90,Marmalade于2022年发售的成人游戏
 super_robot_wars_dd,3,,超级机器人大战DD,90,2019年推出的《超级机器人大战》手机游戏，含扭蛋要素
@@ -6164,7 +6164,7 @@ x_(manga),3,,X（漫画）,90,CLAMP的末世题材未完结漫画，衍生剧场
 yukkuri_youmu_to_hontou_wa_kowai_cthulhu_shinwa,3,Yukkuri Youmu to Hontou wa Kowai Cthulhu Shinwa|ゆっくり妖夢と本当はこわいクトゥルフ神話,ゆっくり妖梦与可怕的克苏鲁神话,90,Niconico上发布的克苏鲁神话题材视频系列，共32章
 365_days_(love_live!),3,,365 Days,89,《Love Live!莲之空女学院学园偶像俱乐部》的歌曲，由莲之空成员演唱
 adventurer's_guild_girls,3,,冒险者公会的少女们,89,以冒险者公会少女为主题的原创插画系列
-astral_buddy,3,Astral Buddy|アストラル・バディ|灵魂伴侣,Astral Buddy,89,镰池和马原作的《某科学的超电磁炮》外传漫画，主角为帆风润子
+astral_buddy,3,アストラル・バディ|灵魂伴侣,Astral Buddy,89,镰池和马原作的《某科学的超电磁炮》外传漫画，主角为帆风润子
 bohemian_rhapsody,3,波希米亚狂想曲,波西米亚狂想曲,89,皇后乐队1975年的摇滚歌曲，以独特的音乐录影带闻名
 catherine:_full_body,3,Catherine: Full Body|catherinefullbody|凯瑟琳：浓郁口感|凯萨琳 Full Body,凯瑟琳Full Body,89,凯瑟琳的加强版作品，追加新角色与新剧情
 dance_with_devils,3,Dance with Devils|与恶魔共舞,与魔共舞,89,Rejet的乙女向音乐剧企划，讲述恶魔寻找魔导书的故事
@@ -6263,9 +6263,9 @@ like_mother_like_daughter,3,,"Like Mother, Like Daughter",87,韩国惊悚网络�
 momoiro_montage,3,,ももいろモンタージュ,87,前岛创作的2022年开始连载的漫画
 mousou_dairinin,3,Paranoia Agent|paranoia_agent,妄想代理人,87,今敏执导的2004年悬疑动画，围绕神秘少年袭击事件
 new_mutants,3,,新变种人,87,漫威《X战警》系列的分支，主角为泽维尔学院的新一代变种人学员
-oyasumi_sex,3,おやすみせっくす,おやすみせっくす,87,三上ミカ创作的成人向兄妹题材同人漫画，另有小说与OVA改编
+oyasumi_sex,3,,おやすみせっくす,87,三上ミカ创作的成人向兄妹题材同人漫画，另有小说与OVA改编
 round1,3,round_one,Round1,87,日本的室内娱乐连锁店，提供保龄球、街机与卡拉OK等设施
-sefri_no_ichihara_ga_nigashite_kurenai,3,セフレの市原が逃がしてくれない|Sefri no Ichihara ga Nigashite Kurenai,セフレの市原が逃がしてくれない,87,きゃぺつ／ふろっこりー创作的成人向恋爱漫画，围绕梶川与市原之间的关系展开
+sefri_no_ichihara_ga_nigashite_kurenai,3,Sefri no Ichihara ga Nigashite Kurenai,セフレの市原が逃がしてくれない,87,きゃぺつ／ふろっこりー创作的成人向恋爱漫画，围绕梶川与市原之间的关系展开
 shinken-zemi,3,進研ゼミ,进研Zemi,87,Benesse面向儿童的通信教育课程，以直邮广告漫画闻名
 spectral_souls,3,新纪幻想,Spectral Souls,87,Idea Factory在PSP与PS2平台推出的战略角色扮演游戏
 star_wars:_the_old_republic,3,,星球大战：旧共和国,87,BioWare开发的星战题材MMO，背景设定承自旧共和国武士
@@ -6319,7 +6319,7 @@ wjsn,3,,宇宙少女,86,韩国Starship与乐华娱乐推出的中韩女子组合
 asuka_120%,3,asuka_120|asuka_120_percent,あすか120%,85,1994年的全女性角色格斗游戏，以大小姐学校的社团对抗为题材
 battleship_girl,3,,钢铁少女,85,Zeco与Kurudaz的舰船拟人漫画，连载于Comic Gum并有游戏版
 ben_10:_ultimate_alien,3,,少年骇客：终极英雄,85,《少年骇客》系列动画，延续《外星势力》的剧情并启用终极变身器
-buckshot_roulette,3,Buckshot Roulette|buckshotroulette|霰弹枪轮盘,霰弹枪轮盘,85,Mike Klubnika开发的独立恐怖游戏，玩法为霰弹枪轮盘赌
+buckshot_roulette,3,Buckshot Roulette|buckshotroulette,霰弹枪轮盘,85,Mike Klubnika开发的独立恐怖游戏，玩法为霰弹枪轮盘赌
 bunnimals,3,,Bunnimals,85,Sakura-Gear推出的兽人兔女郎手办系列
 doko_e_iku_no_ano_hi,3,,どこへ行くの、あの日,85,MOONSTONE 2004年推出的成人视觉小说
 doom_i,3,,毁灭战士1,85,id Software 1993年推出的第一人称射击游戏，系列首作
@@ -6376,7 +6376,7 @@ kizuna_kirameku_koi_iroha,3,絆きらめく恋いろは,羁绊闪耀的恋之伊
 koi_kakeru_shin-ai_kanojo,3,,恋×シンアイ彼女,84,Us:track出品的恋爱视觉小说，2015年发售
 lisa_(series),3,,LISA,84,LOVEBRADgames的角色扮演游戏系列，含The First、The Painful等作，风格黑暗荒诞
 madou_monogatari_1-2-3,3,,魔导物语123,84,《魔导物语》系列首作的合集，第一人称地牢探索RPG
-monopoly,3,Monopoly|地产大亨,地产大亨,84,经典桌面游戏，玩家通过买卖地产使对手破产
+monopoly,3,Monopoly,地产大亨,84,经典桌面游戏，玩家通过买卖地产使对手破产
 moshimo_ashita_ga_hare_naraba,3,もしあし|もしも明日が晴れならば,如果明天放晴,84,Palette社的恋爱视觉小说，日文简称もしらば
 nekura_megane,3,,根暗眼镜,84,コロツケ创作的原创漫画与插画系列，以根暗眼镜少女及其周围人物为中心
 night_demon,3,,night demon,84,AliceSoft的成人游戏，原画由CARNELIAN负责
@@ -6427,7 +6427,7 @@ kimihagu,3,,きみはぐ,83,Front Wing开发、2007年发售的恋爱冒险游�
 kirarin_revolution,3,,偶像宣言,83,中原杏创作的偶像题材漫画，讲述少女月岛希良梨踏入演艺圈的故事
 linkin_park,3,linkinpark,林肯公园,83,美国加州的新金属与另类摇滚乐队，2000年发行首张专辑
 material_sniper,3,,Material Sniper,83,开发者tanaka_u制作的狙击题材Flash游戏
-nakazawa-san_no_ikisugita_yoru.,3,中澤さんのいきすぎた夜。,中澤さんのいきすぎた夜。,83,ACTIVA出版的成人向原创同人漫画，属 R-otome Comic 系列
+nakazawa-san_no_ikisugita_yoru.,3,,中澤さんのいきすぎた夜。,83,ACTIVA出版的成人向原创同人漫画，属 R-otome Comic 系列
 okinawa_de_suki_ni_natta_ko_ga_hougen_sugite_tsurasugiru,3,okitsura,在冲绳喜欢上的女孩方言太重让人受不了,83,空えぐみ的校园恋爱漫画，讲述从东京转学冲绳的男生与当地少女的恋爱
 otoko_girai_na_bijin_shimai_wo_namae_mo_tsugezu_ni_tasuketara_ittai_dounaru?,3,,不报姓名救了讨厌男人的美女姐妹会怎样？,83,以救助讨厌男性的美人姐妹为开端的恋爱喜剧作品
 paprika,3,盗梦侦探,红辣椒,83,今敏执导的科幻动画电影，改编自筒井康隆同名小说，以梦境为主题
@@ -6648,7 +6648,7 @@ yesterday_wo_utatte,3,sing_yesterday_for_me|singyesterday,昨日之歌,79,冬目
 100-kai_furareta_zetsubou-teki_ni_motenai_ore_o_awarenda_kareshi_ari_onna_tomodachi_ga_nandemo_eroi_koto_yarasete_kureta!!,3,,100回フラレた絶望的にモテない俺を哀れんだ彼氏有り女友達が何でもエロいことやらせてくれた!!,78,成人向漫画，讲述屡次失恋的男主角与有男友的女性友人们的交往
 active_raid,3,,Active Raid,78,2016年播出的原创动画，讲述机动强袭室第八系的警察故事
 aika_zero,3,aikazero,AIKa ZERO,78,AIKa系列2009年发售的前传OVA
-akuyome,3,あくヨメ,あくヨメ,78,マツダユウスケ创作的奇幻恋爱喜剧漫画，描绘人类丈夫与恶魔妻子的异种族婚后生活
+akuyome,3,,あくヨメ,78,マツダユウスケ创作的奇幻恋爱喜剧漫画，描绘人类丈夫与恶魔妻子的异种族婚后生活
 ayano_no_koufuku_riron_(vocaloid),3,ayano's_theory_of_happiness_(vocaloid),文乃的幸福理论,78,じん创作的IA歌曲，收录于《Mekakucity Records》
 binchou-tan,3,,备长炭,78,以备长炭拟人化少女为主角的治愈系漫画及动画
 blood_lad,3,BLOOD LAD,血意少年,78,小玉有起的漫画，2009至2016年连载，2013年改编为电视动画
@@ -6668,7 +6668,7 @@ grendizer_u,3,UFO机器金刚U,古连泰沙U,78,永井豪《UFO机器人古连�
 heartopia,3,,心动小镇,78,免费多人生活模拟游戏，玩家可种植、钓鱼与养育宠物
 how_to_train_your_dragon_2,3,,驯龙高手2,78,梦工厂2014年的3D动画电影，系列第二作
 indiana_jones_(series),3,印第安纳·琼斯,夺宝奇兵,78,乔治·卢卡斯创作的考古冒险电影系列，1981年首映
-isei_ni_ikou_ne_(cevio),3,異星にいこうね,異星にいこうね,78,iyowa创作、CeVIO声库Sekai演唱的歌曲
+isei_ni_ikou_ne_(cevio),3,,異星にいこうね,78,iyowa创作、CeVIO声库Sekai演唱的歌曲
 johnny_bravo_(series),3,,拼命郎约翰尼,78,Cartoon Network 1997年开播的美国搞笑动画
 kenran_butou_sai,3,,绚烂舞踏祭,78,2004年播出的机器人动画，以火星为舞台，讲述少年少女与古代遗物的战斗
 koibito_ga_jibun_ni_dake_misete_kureru_sugao_ga_toutoi,3,,恋人が自分にだけ見せてくれる素顔が尊い,78,以只对自己展露的素颜为主题的恋爱类作品标签
@@ -6775,7 +6775,7 @@ marathon_(series),3,,马拉松,76,Bungie开发的科幻第一人称射击游戏�
 milk_junkies,3,MILK・ジャンキー,Milk Junkies,76,Blue Gale旗下ブルゲ ON DEMAND的成人向恋爱冒险游戏系列，另有OVA改编
 monmusu_harem,3,MonHare|モンハレ|モン娘☆は～れむ,魔物娘☆后宫,76,FuRyu运营的魔物娘养成手机游戏，2019年停止服务
 my_student_spirit,3,,我的学生之灵,76,Phoenix Studios的网络动画，舞台为俄罗斯莫斯科
-neo_geo_battle_coliseum,3,Neo Geo Battle Coliseum|ネオジオバトルコロシアム,Neo Geo Battle Coliseum,76,SNK的2对2跨作品组队格斗游戏，登场拳皇、饿狼传说与合金弹头等角色
+neo_geo_battle_coliseum,3,ネオジオバトルコロシアム,Neo Geo Battle Coliseum,76,SNK的2对2跨作品组队格斗游戏，登场拳皇、饿狼传说与合金弹头等角色
 ou-sama_no_propose,3,,国王的求婚,76,橘公司的轻小说，讲述世界最强魔女与少年之间的恋爱奇幻故事
 para-sol,3,,Para-Sol,76,Root出品、Carnelian负责原画的日本成人游戏
 parquet_(yuzusoft),3,,PARQUET,76,柚子社出品的全年龄视觉小说，题材为近未来都市
@@ -6788,7 +6788,7 @@ ryoushin_no_shakkin,3,両親の借金を肩代わりしてもらう条件は日�
 ryuu_ga_gotoku_kiwami,3,Yakuza Kiwami|yakuza_kiwami|人中之龍 極|人中之龙 极,如龙 极,76,如龙初代的重制版，2016年发行
 sakigake_generation!,3,サキガケ⇒ジェネレーション!,Sakigake Generation!,76,Clochette制作的成人向恋爱冒险游戏，御敷仁负责角色设计与原画
 sengoku_ace,3,Sengoku Ace|战国王牌|戦国エース,战国ACE,76,Psikyo发行的战国题材纵版射击街机游戏
-shin_sekai_yori,3,From the New World|from_the_new_world|来自新世界,来自新世界,76,贵志祐介的科幻小说，描写千年后日本的超能力社会，2012年动画化
+shin_sekai_yori,3,From the New World|from_the_new_world,来自新世界,76,贵志祐介的科幻小说，描写千年后日本的超能力社会，2012年动画化
 slipknot,3,,活结乐队,76,1995年在美国艾奥瓦州结成的金属乐队，成员以面具造型著称
 song_of_the_south,3,,南方之歌,76,迪士尼1946年的真人与动画结合电影，因种族刻板印象引发争议
 starship_troopers,3,Starship Troopers|星河舰队|星舰战将,星河战队,76,海因莱因的科幻小说，及据此改编的1997年科幻电影
@@ -6918,7 +6918,7 @@ gamers_(store),3,,ゲーマーズ,73,日本销售角色周边的连锁商店，�
 garakuta_road_(idolmaster),3,,Garakuta Road,73,《学园偶像大师》中由十三名可操作角色演唱的歌曲
 garten_of_banban,3,,Garten of Banban,73,以幼儿园为舞台的吉祥物恐怖游戏系列
 growlanser_i,3,,梦幻骑士（初代）,73,《梦幻骑士》系列首作，讲述主人公与同伴旅行的策略角色扮演游戏
-himitsu_houjin_death_maker,3,秘密法人デスメイカー,秘密法人デスメイカー,73,鰻田まあち创作的黑色喜剧漫画，讲述憧憬被英雄打败的怪人在人间建立组织、制造怪人的日常
+himitsu_houjin_death_maker,3,,秘密法人デスメイカー,73,鰻田まあち创作的黑色喜剧漫画，讲述憧憬被英雄打败的怪人在人间建立组织、制造怪人的日常
 ilion_sled_dog_sanctuary,3,,ILION Sled Dog Sanctuary,73,lapithai发起的原创企划，汇集画师设计的雪橇犬少女
 iron_attack!,3,,Iron Attack!,73,日本同人音乐社团，以东方Project的重金属改编曲为主
 isekai_shokudou,3,Restaurant to Another World|异世界餐厅,异世界食堂,73,犬冢惇平的异世界美食轻小说，2017年由SILVER LINK动画化
@@ -6961,7 +6961,7 @@ tsumihoroboshi-hen,3,罪滅し編|罪滅篇,罪灭篇,73,《寒蝉鸣泣之时�
 ultraman_cosmos_(series),3,,高斯奥特曼,73,《奥特曼》系列第16作，全65集，为系列最长作品，兼纪念35周年
 "unique_job_""tanetsuke_oji-san""_o_kakutoku_shimashita",3,,我获得了稀有职业「播种大叔」,73,以「播种大叔」这一特殊职业为题材的成人向漫画
 viper_gtb,3,,Viper GTB,73,Sogna的《VIPER》系列成人游戏
-wanko_to_lily,3,Wanko to Lily|小狗与莉莉,小狗与莉莉,73,CUFFS于2006年发售的成人游戏
+wanko_to_lily,3,Wanko to Lily,小狗与莉莉,73,CUFFS于2006年发售的成人游戏
 yararara_(synthesizer_v),3,,ヤラララ,73,saku ram使用重音テト制作的合成歌声歌曲，主题为反抗社会规训
 zettai_bouei_leviathan,3,Leviathan: The Last Defense|leviathan:_the_last_defense|絕對防衛利維坦,绝对防卫利维坦,73,GONZO制作的2013年改编动画
 """rouhou""_ore_no_iinazuke_ni_natta_jimiko_ie_dewa_kawaii_shikanai.",3,My Plain-looking Fiance is Secretly Sweet With Me|【朗報】俺の許嫁になった地味子、家では可愛いしかない。,【朗报】成为我未婚妻的朴素女孩，在家却可爱得不行,72,Kadokawa富士见Fantasia文库的恋爱喜剧轻小说，2021年出版单行本
@@ -7149,7 +7149,7 @@ angel_sanctuary,3,,天使禁猎区,69,由贵香织里1994年起连载的奇幻�
 asatte_no_houkou,3,,后天的方向,69,山田J太创作的漫画，少女五百川体变成成人、野上椒子变成儿童，围绕年龄变化后的生活展开
 ayakashi,3,,アヤカシ,69,Crossnet的视觉小说，2005年发售，并有2007年的动画改编
 beatmania_iidx_22_pendual,3,,beatmania IIDX 22 PENDUAL,69,《beatmania IIDX》系列第22作，2014年登陆街机
-boku_to_nurse_no_kenshuu_nisshi,3,ボクと彼女（ナース）の研修日誌,ボクと彼女（ナース）の研修日誌,69,プレカノ制作的恋爱视觉小说，描写年轻医生与护士之间的故事；有 ENTERGRAM 发行的主机版
+boku_to_nurse_no_kenshuu_nisshi,3,,ボクと彼女（ナース）の研修日誌,69,プレカノ制作的恋爱视觉小说，描写年轻医生与护士之间的故事；有 ENTERGRAM 发行的主机版
 bokujou_monogatari:_waku_waku_animal_march,3,harvest_moon:_animal_parade,牧场物语 欢欣雀跃的动物进行曲,69,牧场物语系列作品，以照料动物为主题
 chiyu_mahou_no_machigatta_tsukaikata,3,The Wrong Way to Use Healing Magic|治癒魔法の間違った使い方,治愈魔法的错误使用方法,69,くろかた创作、KeG 插画的异世界轻小说，讲述治愈魔法使兔里加入救命团并接受严酷训练的故事；有漫画和动画改编
 dadadada_tenshi_(nanawo_akari),3,,ダダダダ天使,69,ナナヲアカリ演唱、NayutalieN制作的歌曲，MV中有天使酱登场
@@ -7164,9 +7164,9 @@ harper's_bazaar,3,,时尚芭莎,69,美国的老牌女性时尚杂志，内容涵
 harukanaru_toki_no_naka_de_3,3,Haruka: Beyond the Stream of Time 3|haruka:_beyond_the_stream_of_time_3|遥かなる時空の中で3,遥远时空中3,69,《遥远时空中》系列第三作，舞台为源平合战时期的日本
 heisei_gals!!!!_(love_live!),3,,平成ギャルズ!!!!,69,《Love Live!莲之空女学院学园偶像俱乐部》中るり&と的歌曲
 hero-san_to_moto_onna_kanbu-san,3,,英雄小姐与前女干部小姐,69,somechime的百合漫画，讲述女英雄与昔日反派干部的恋爱喜剧
-hibikino-san-chi_wa_eroge-ya-san!,3,響野さん家はエロゲ屋さん！,響野さん家はエロゲ屋さん！,69,Sonora制作的成人向恋爱视觉小说，围绕响野家三姐妹经营成人游戏商店及主人公的打工生活展开
+hibikino-san-chi_wa_eroge-ya-san!,3,,響野さん家はエロゲ屋さん！,69,Sonora制作的成人向恋爱视觉小说，围绕响野家三姐妹经营成人游戏商店及主人公的打工生活展开
 hisone_to_masotan,3,Dragon Pilot: Hisone and Masotan|dragon_pilot:_hisone_and_masotan|ひそねとまそたん,飞龙女孩,69,BONES的2018年原创动画，讲述少女与龙飞行员的故事
-hoshi_furu_yoru_no_farnese,3,星降る夜のファルネーゼ,星降る夜のファルネーゼ,69,ミィティ制作的成人向推理冒险游戏，以奇幻世界中的魔女审判为主题
+hoshi_furu_yoru_no_farnese,3,,星降る夜のファルネーゼ,69,ミィティ制作的成人向推理冒险游戏，以奇幻世界中的魔女审判为主题
 how_about_paipai_mask?_(houshou_marine),3,,How About Paipai Mask?,69,宝钟玛琳演唱的hololive原创歌曲
 isekai_shinige_ojousama,3,異世界死にゲーお嬢様,异世界死亡游戏大小姐,69,おやじ草创作的异世界动作喜剧漫画，以大小姐挑战高难度、反复死亡重来的游戏世界为题材
 joukyou_seikatsuroku_ichijou,3,Ichijou: Life in Tokyo|ichijou:_life_in_tokyo|上京生活録イチジョウ,上京生活录一条,69,《赌博默示录》的外传漫画，福本伸行监修
@@ -7347,7 +7347,7 @@ dragon_quest_rivals,3,,勇者斗恶龙 对手,66,勇者斗恶龙题材的手机�
 falslander,3,,Falslander,66,画师neco的插画系列，描绘穿未来化历史战斗装备的少女
 for_honor,3,,For Honor,66,育碧2017年推出的多人对战游戏，骑士、维京与武士三方争夺希斯莫尔地区
 galleria_no_chika_meikyuu_to_majo_no_ryodan,3,labyrinth_of_galleria:_the_moon_society,ガレリアの地下迷宮と魔女ノ旅団,66,日本一软件2020年的回合制地下城RPG，英文名Labyrinth of Galleria
-girl_friends_(manga),3,GIRLFRIENDS|Girl Friends|女朋友,Girl Friends,66,森永みるく创作的百合漫画，描绘少女之间的恋爱
+girl_friends_(manga),3,GIRLFRIENDS|女朋友,Girl Friends,66,森永みるく创作的百合漫画，描绘少女之间的恋爱
 girls_revolution_project,3,Girls Revolution Project,少女革命计划,66,KAMITSUBAKI STUDIO与FUKAIKA主导的企划，由PALOW负责角色设计
 graduation_(series),3,,卒业系列,66,以毕业为主题的恋爱模拟游戏系列，含多部正传与外传作品
 hirotta_nazo_seibutsu_no_kansatsu_nikki,3,拾った謎生物の観察日記,捡回家的谜之生物观察日记,66,ぱげらった创作的网络漫画，以绘画日记的形式记录大学生捡到奇妙生物后的生活
@@ -7409,7 +7409,7 @@ kaiserreich,3,,Kaiserreich,65,《钢铁雄心》系列的架空历史mod，设�
 karumaruka_circle,3,,カルマルカ*サークル,65,Saga Planets的成人游戏
 katahane,3,,片羽,65,Tarte的百合视觉小说《片羽》
 kde,3,,KDE,65,开发自由开源软件的国际社区，代表作为KDE Plasma
-kocchi_muite_baby_(vocaloid),3,"Look This Way, Baby|look_this_way_baby_(vocaloid)|こっち向いてBaby|看向这边Baby",看向这边Baby,65,ryo（supercell）创作、初音未来演唱的VOCALOID歌曲，收录于Project DIVA
+kocchi_muite_baby_(vocaloid),3,"Look This Way, Baby|look_this_way_baby_(vocaloid)|こっち向いてBaby",看向这边Baby,65,ryo（supercell）创作、初音未来演唱的VOCALOID歌曲，收录于Project DIVA
 kono_shima_ni_wa_midara_de_jaaku_na_mono_ga_sumu,3,,这座岛上栖息着淫乱邪恶之物,65,原つもい的悬疑漫画，以保留特殊风俗的孤岛为舞台
 league_of_angels,3,,League of Angels,65,游族网络2013年发行的网页与手机MMORPG，曾译成多国语言运营
 litchi_hikari_club,3,lychee_light_club,荔枝光俱乐部,65,古屋兔丸的漫画，改编自同名舞台剧，讲述少年们的残酷故事，并有动画
@@ -7504,7 +7504,7 @@ super_robot_wars_t,3,Super Robot Wars T|スーパーロボット大戦T|机战T,
 taiyou_de_are!,3,,太陽であれ！,64,Love Live!莲之空女学院学园偶像俱乐部的歌曲，由DOLLCHESTRA演唱
 thousand_memories,3,,Thousand Memories,64,2013年由アカツキ推出的手机RPG
 toushin_toshi_ii,3,,斗神都市2,64,1994年发售于PC-98的《斗神都市》系列第二作
-tsukimi_shokudouki,3,Tsukimi Shokudouki|月见食堂记,月见食堂记,64,ゆきなぎ创作的网络漫画，日文名月見食堂記
+tsukimi_shokudouki,3,Tsukimi Shokudouki,月见食堂记,64,ゆきなぎ创作的网络漫画，日文名月見食堂記
 water_blue_new_world,3,,Water Blue New World,64,Aqours演唱的《Love Live! Sunshine!!》电视动画第二季第12话插曲
 yamato_transport,3,Yamato Transport|ヤマト運輸|黑猫宅急便,大和运输,64,日本大型宅配快递公司，以黑猫标志被称为黑猫宅急便
 yume_no_crayon_oukoku,3,,梦之蜡笔王国,64,东映制作的1997年动画系列
@@ -7546,7 +7546,7 @@ ok_k.o.!_let's_be_heroes,3,,OK K.O.! Let's Be Heroes,63,美国Cartoon Network出
 ore_no_ichizu_wo_jama_suru_aitsu,3,,Ore no Ichizu wo Jama suru Aitsu,63,とりぶり创作、2026年起连载的漫画
 peak_(game),3,,PEAK,63,2025年推出的多人合作攀爬游戏，玩家需协作登上事故后的山顶
 planetes,3,PLANETES|プラネテス|行星,星空清理者,63,幸村诚创作的硬科幻漫画，讲述太空垃圾回收员的故事，并有动画版
-queen's_blade_spiral_chaos,3,Queen's Blade: Spiral Chaos|クイーンズブレイド スパイラルカオス|女王之刃 螺旋混沌,女王之刃 螺旋混沌,63,万代南梦宫为PSP制作的战棋RPG，含游戏原创角色
+queen's_blade_spiral_chaos,3,Queen's Blade: Spiral Chaos|クイーンズブレイド スパイラルカオス,女王之刃 螺旋混沌,63,万代南梦宫为PSP制作的战棋RPG，含游戏原创角色
 rance_vi,3,,兰斯6,63,《兰斯》系列第6作的成人向RPG
 revenger,3,,Revenger,63,以江户时代为舞台的原创复仇剧动画
 rose_to_tasogare_no_kojou,3,A Rose in the Twilight|a_rose_in_the_twilight|薔薇と黄昏の古城|黄昏之城中的玫瑰,玫瑰与黄昏的古城,63,日本一软件发行的哥特风格解谜动作游戏
@@ -7581,7 +7581,7 @@ haruka_naru_enkei_sekai,3,,Haruka Naru Enkei Sekai,62,鬼虫兵库制作的视�
 harukanaru_toki_no_naka_de_4,3,Haruka: Beyond the Stream of Time 4|haruka:_beyond_the_stream_of_time_4|遙かなる時空の中で4|遥远的时空中4,遥远时空中4,62,《遥远时空中》系列第四作，以古代日本与异世界为舞台
 himawari!,3,Himawari!|向日葵！,ひまわり!,62,Studio ARMS制作的2006年动画，另有同名漫画
 htol#niq:_hotaru_no_nikki,3,htoL#NiQ ホタルノニッキ|htoL#NiQ: The Firefly Diary|萤火虫日记,htoL#NiQ 萤火虫日记,62,日本一软件2014年为PS Vita推出的解谜动作游戏
-jitsuwa_kankin_mankitsu?_kurumi-chan!,3,実は監禁満喫っ？くるみちゃん！,実は監禁満喫っ？くるみちゃん！,62,Mugcat 制作的成人同人游戏，以胡桃（くるみ）为主角
+jitsuwa_kankin_mankitsu?_kurumi-chan!,3,,実は監禁満喫っ？くるみちゃん！,62,Mugcat 制作的成人同人游戏，以胡桃（くるみ）为主角
 jojo_no_kimyou_na_bouken:_all_star_battle,3,JOJO的奇妙冒险 全明星乱斗|JoJo's Bizarre Adventure: All Star Battle|ジョジョの奇妙な冒険 オールスターバトル,JOJO的奇妙冒险 群星之战,62,2013年以JOJO历代角色对战为主题的PS3格斗游戏
 just_because!,3,,Just Because!,62,Pine Jam 2017年秋的原创动画，比村奇石负责角色原案，吉井弘幸负责动画角色设计
 kon'ya_wa_neko-chan,3,Kon'ya wa Neko-chan,今夜はネコちゃん,62,bkub创作的猫咪搞笑漫画，2016年起在讲谈社《Morning Two》连载
@@ -7737,7 +7737,7 @@ jin-roh,3,Jin-Roh: The Wolf Brigade|人狼 JIN-ROH,人狼,60,1999年上映的动
 kidatsu!_dungeons_lord,3,Kidatsu! Dungeons Lord,姫奪！ダンジョンズロード,60,Spicysoft推出的Mobage卡牌战斗RPG，玩家扮演失去力量的魔王，通过召唤同伴与争夺公主恢复力量
 kimitachi_wa_dou_ikiru_ka,3,,你想活出怎样的人生,60,宫崎骏执导、吉卜力制作的动画电影，片名取自吉野源三郎的同名著作
 kirby_mass_attack,3,,集合！卡比,60,任天堂DS上的卡比游戏，把卡比分成十只共同闯关
-koeru_otoge-san,3,Koeru Otoge-san|こえる大峠さん,こえる大峠さん,60,根雪れい创作的自行车漫画，讲述大峠通过骑行挑战山坡与减肥的故事
+koeru_otoge-san,3,Koeru Otoge-san,こえる大峠さん,60,根雪れい创作的自行车漫画，讲述大峠通过骑行挑战山坡与减肥的故事
 kutsu_no_muku_mama,3,,靴の向くまま,60,2022年起连载的漫画
 magical_antique,3,,Magical Antique,60,Leaf于2000年发售的成人游戏
 maou_to_ore_no_hangyakuki,3,魔王と俺の叛逆記,魔王与我的叛逆记,60,吉川英朗的异世界战斗漫画，讲述获神剑之力的少年与魔王一起反抗人类对异族的压迫
@@ -8080,7 +8080,7 @@ toumei_answer_(vocaloid),3,透明アンサー,透明Answer,56,自然の敌P创�
 ultimate_x-men_(2024),3,,终极X战警（2024）,56,桃桃子创作的漫威漫画，舞台是新终极宇宙，讲述日本的变种人少年团队
 viper_ctr,3,,Viper CTR,56,Sogna的《VIPER》系列成人游戏，1997年发售，为V10的续作
 wan_nyan_a_la_mode!,3,,Wan Nyan A La Mode!,56,SkyFish的美少女游戏，以犬耳猫耳少女为题材
-wanko_to_kurasou,3,和狗狗一起生活,和狗狗一起生活,56,ivory制作的成人向恋爱冒险游戏，以人类与猫犬等拟人化宠物共同生活的世界为舞台
+wanko_to_kurasou,3,,和狗狗一起生活,56,ivory制作的成人向恋爱冒险游戏，以人类与猫犬等拟人化宠物共同生活的世界为舞台
 world_sportscar_championship,3,,世界跑车锦标赛,56,FIA认证的耐力赛事，1953至1992年举办，以原型车与GT赛车为主
 xp-pen,3,,XP-Pen,56,生产数位板与数位屏的绘图设备品牌
 yasha_legends_of_the_demon_blade,3,,百剑讨妖传绮谭,56,以江户妖怪与妖刀为题材的动作角色扮演游戏
@@ -8219,7 +8219,7 @@ powerpuff_girls_doujinshi,3,,飞天小女警 同人漫画,54,Bleedman创作的�
 precure_all_stars_f,3,プリキュアオールスターズF（日）|光之美少女All Stars F,光之美少女全明星F,54,全明星系列第10部剧场版，2023年上映的20周年纪念作
 project_blue_(vtuber),3,,Project Blue,54,日本VTuber企划及事务所「ProjectBLUE」
 pygmalion._(group),3,,Pygmalion,54,VTuber雛見沢くるみ所属的虚拟偶像组合
-rambo,3,第一滴血,第一滴血,54,以越战退伍兵约翰·兰博为主角的动作电影系列
+rambo,3,,第一滴血,54,以越战退伍兵约翰·兰博为主角的动作电影系列
 reizoku_ichiba,3,,奴隶市场,54,pixiv上的原创R-18企划
 rescute,3,Rescute,濒临绝种团,54,台湾虚拟主播团体，隶属Square Live
 rin-chan_now!_(vocaloid),3,,Rin-chan Now!,54,Owata-P作曲的VOCALOID歌曲，插画由Tamura Hiro负责
@@ -8246,7 +8246,7 @@ vreverie,3,,Vreverie,54,2022至2024年运营的新加坡VTuber公司
 wazamonogatari,3,,业物语,54,《物语》系列第15部，收录四篇故事，2024年纳入动画
 world_flags,3,,World Flags,54,将各国国旗拟人化为武士的多媒体企划
 yi_meng_jianghu,3,,一梦江湖,54,网易开发的武侠题材大型多人在线角色扮演手游
-yura_ga_aitsu_ni_dakareru_wake_~aisuru_tsuma_wa_kyou_mo_ano_otoko_ni_seieki_o_sosogareteyuku~,3,優来があいつに抱かれる理由|優来があいつに抱かれる理由～愛する妻は今日もあの男に精液を注がれてゆく～,優来があいつに抱かれる理由,54,アトリエさくら制作、绫风柳晶负责原画的成人视觉小说，围绕相模优来与丈夫的婚姻展开
+yura_ga_aitsu_ni_dakareru_wake_~aisuru_tsuma_wa_kyou_mo_ano_otoko_ni_seieki_o_sosogareteyuku~,3,優来があいつに抱かれる理由～愛する妻は今日もあの男に精液を注がれてゆく～,優来があいつに抱かれる理由,54,アトリエさくら制作、绫风柳晶负责原画的成人视觉小说，围绕相模优来与丈夫的婚姻展开
 akiba's_trip_the_animation,3,,秋叶原之旅 THE ANIMATION,53,2017年播出的动画，由GONZO制作，以秋叶原文化喜剧为主
 amatsu_misora_ni!,3,,あまつみそらに！,53,Clochette开发的成人向恋爱游戏，原画为しんたろ
 animal_yokochou,3,animal_lane|アニマル横町,动物横町,53,儿童向搞笑漫画，后改编为动画
