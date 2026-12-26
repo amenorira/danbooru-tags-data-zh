@@ -8239,7 +8239,7 @@ two-tone_tail,0,,两色调的尾巴,1450,由两种明显不同颜色构成的尾
 mummy,0,,木乃伊,1449,自然或人工保存的真实尸体或不死者；木乃伊装扮使用 mummy_costume
 male_underwear_pull,0,boxers_pull|briefs_pull,男式内裤下拉,1448,男式内裤被拉下但未完全脱掉的状态
 haramaki,0,腹巻,腹卷,1447,保暖腹部用的腹卷
-last_defense_academy_school_uniform,0,class_armor_(hundred_line),最终防卫学园校服,1447,《百日战纪》最终防卫学园的战斗服
+last_defense_academy_school_uniform,0,class_armor_(hundred_line),最终防卫学园校服,1447,《百日战纪 最终防卫学园》中最终防卫学园的战斗校服
 survey_corps_(emblem),0,,调查兵团徽章,1447,进击的巨人调查兵团的徽章，多印在制服袖子和背部
 double_amputee,0,,双截肢者,1446,失去两条肢体的人物
 jolly_roger,0,pirate_flag|海贼旗,海盗旗,1445,骷髅配交叉骨、交叉剑等海盗标志
@@ -11003,7 +11003,7 @@ markings,0,,标记,765,身上非纹身的图案或印记，可能随能力显现
 nunchaku,0,nunchuks|双截棍|双节棍,双节棍,765,两节短棍用链条或绳索连接的传统武器
 penguin_tail,0,,企鹅尾巴,765,角色长着企鹅的尾巴
 spiked_penis,0,barbed_penis|studded_penis,带刺阴茎,765,长有尖刺、倒钩等突起的阴茎
-witch_(manosaba),0,,魔女（魔法少女的魔女审判）,765,魔法少女的魔女审判中由承受巨大压力者化成的魔女
+witch_(manosaba),0,,魔女（魔法少女的魔女审判）,765,《魔法少女的魔女审判》中由承受巨大压力者化成的魔女
 yellow_helmet,0,,黄色头盔,765,保护头部的黄色头盔
 bad_leg,0,,腿部作画失误,764,腿部画得拙劣或比例错误
 blurry_edges,0,,模糊边缘,764,画面四角模糊，引导视线集中到中心
@@ -22402,7 +22402,7 @@ ptrd-41,0,ptrd,PTRD-41反坦克枪,127,苏联二战时期单发栓动14.5毫米�
 rope_ladder,0,,绳梯,127,用绳子做成的软梯
 rugby_ball,0,英式橄榄球,橄榄球,127,橄榄球运动所用的椭圆形球
 sageo,0,,下绪,127,武士刀鞘上用于系在腰带上的绳带
-slasher_route_(hundred_line),0,,杀戮路线（百日战纪）,127,《百日战纪》中学生被神秘杀手逐一猎杀的路线
+slasher_route_(hundred_line),0,,杀戮路线（百日战纪 最终防卫学园）,127,《百日战纪 最终防卫学园》中学生被神秘杀手逐一猎杀的路线
 supermarine_spitfire,0,spitfire,超级马林喷火战斗机,127,二战英国在不列颠空战中著名的喷火战斗机
 tape_recorder,0,,磁带录音机,127,用来录制或播放盒式磁带的设备
 thailand,0,,泰国,127,与泰国相关的图片
@@ -23359,7 +23359,7 @@ deer_head,0,,鹿头,113,鹿的头部，多为标本
 digimon_crest,0,,数码纹章,113,数码宝贝中挂在胸前承载徽章的挂坠
 diyap_(style),0,嘟嘟脸恶作剧（画风模仿）,Diyap风格,113,模仿画师Diyap的绘画风格
 dualie_squelchers_(splatoon),0,,双重清洁枪（斯普拉遁）,113,斯普拉遁中电钻形状的双枪
-g'ie_(hundred_line),0,,G'ie（Hundred Line）,113,《Hundred Line》中名为G'ie的角色
+g'ie_(hundred_line),0,ギィ|G'ie|唧,叽（百日战纪 最终防卫学园）,113,《百日战纪 最终防卫学园》中能寄生操纵活体或尸体的外星寄生生物
 gravel,0,砂利|砂砾,碎石,113,铺路或做园艺覆盖用的碎石
 holding_canteen,0,,手持水壶,113,手里拿着行军用的水壶
 holoh3roes,0,holoh3ro,holoH3roes（hololive ID 三期生）,113,hololive ID 三期生组合；三位成员或其吉祥物齐聚，或图中提及组合名时使用
@@ -30068,7 +30068,7 @@ cum_on_shoe,0,,射在鞋上,54,精液溅在鞋子上
 daddycool's_tan'yao_(meme),0,,daddycool的tan'yao（梗）,54,ASCII角色DaddyCool算错麻将役种的门清断幺梗
 daitouren_(fate),0,,大通连（Fate）,54,《Fate》中铃鹿御前的金色太刀
 dash_store_touhou_collaboration,0,,Dash Store东方联动,54,东方角色穿Dash Store联动活动服装的图
-diana_(pragmata)_(cosplay),0,,Diana（Pragmata）（角色扮演）,54,扮演游戏《Pragmata》的Diana
+diana_(pragmata)_(cosplay),0,,戴安娜（识质存在）（角色扮演）,54,扮演游戏《识质存在》的戴安娜
 double_shaka_sign,0,,双手夏卡手势,54,双手同时比出夏卡手势
 dvd_player,0,,DVD播放机,54,播放DVD光盘的设备
 dytica_(nijisanji),0,dytica,Dytica（彩虹社）,54,彩虹社 VTuber 组合；四名成员被刻意分为一组时使用
