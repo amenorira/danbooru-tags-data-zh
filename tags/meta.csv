@@ -61,7 +61,7 @@ bad_fc2_link,5,,错误FC2链接,26702,来源为FC2图片直链，而非博客文
 bad_source,5,,错误来源,26520,来源未直接指向原图或原页面，含跳转链接与主页链接
 photo_(medium),5,摄影|撮影,照片,26456,由相机拍摄的照片，大多数类型属于站内离题内容
 animated_gif,5,gif,动图GIF,26443,会动的GIF图片，由Danbooru自动添加
-derivative_work,5,derivative|plagiarism|临摹|描改|模写|盗作,临摹作,24701,部分或全部参考、描摹他人作品的再创作
+derivative_work,5,derivative|plagiarism|临摹|描改|模写|盗作,衍生作品,24701,部分或全部参考、描摹他人作品的再创作
 bad_tumblr_id,5,,错误Tumblr ID,24507,Tumblr原帖已不可见，用转发作来源时应改标第三方来源
 partially_translated,5,partial_translation|partly_translated,部分翻译,23315,带有翻译批注但翻译不完整的帖子
 unfinished,5,wip|work_in_progress|草稿|途中,未完成,23075,草稿、线稿或平涂等未完成的作品
@@ -309,7 +309,7 @@ bird_request,5,,请求鸟类,356,图中有鸟但缺具体种类标签时的请�
 first-party_extraction,5,,原作者提取,354,由原作者本人从原图中抠出角色、去除背景的图
 ugoira_conversion,5,,Ugoira转换,352,把Pixiv Ugoira转成其他动图或视频格式上传的图
 bad_pinterest_link,5,,错误Pinterest链接,351,来源为Pinterest图片直链，而非图钉页面
-chinese_audio,5,中文语音,中文音频,351,含可听中文说话声或中文歌词的作品
+chinese_audio,5,中文语音,中文音频,351,含中文人声或中文歌词的帖子
 zbrush_(medium),5,zbrush,ZBrush,349,用3D建模软件ZBrush制作或编辑的作品
 sprite_redraw,5,,像素图重绘,347,把游戏像素立绘等素材重新绘制的作品
 masking_tape_(medium),5,washi_tape_(medium)|和纸胶带,美纹纸胶带,342,用美纹纸胶带或和纸胶带拼贴创作的作品
@@ -350,7 +350,7 @@ korean_audio,5,,韩语音频,251,含韩语人声或韩语歌词的帖子
 download_link,5,,下载链接,244,来源为下载链接而非普通页面或直链的帖子
 gumroad_reward,5,,Gumroad内容,244,Gumroad的付费限定内容，现已禁止上传
 non-repeating_animation,5,non-repeating_gif,有限循环动画,242,循环次数少于10次的动画图像，包括播放一次后停止的动画
-custom_maid_3d_2,5,CM3D2|3D定制女仆2,定制女仆3D2,238,用KISS的成人游戏《定制女仆3D2》（CM3D2）制作或截取的CG
+custom_maid_3d_2,5,CM3D2|定制女仆3D2,3D定制女仆2,238,用KISS的成人游戏《3D定制女仆2》（CM3D2）制作或截取的CG
 thumbnail_surprise,5,,缩略图反差,235,缩略图与完整图观感差别很大的帖子
 reference_request,5,,请求参考,230,请求他人补充参考素材的帖子
 nai_diffusion,5,novelaidiffusion|novelaidiffusionv3|novelaidiffusionv4|NAI,NovelAI,227,用NovelAI系列模型生成的AI图
@@ -377,7 +377,7 @@ meme_attire_request,5,,请求梗服装,190,请求识别图中梗服装的标签
 fixed,5,,已修复,189,扫描瑕疵或折痕被数字修复过的干净版本
 zip_available,5,,有压缩包,188,画师在来源页面提供ZIP压缩包下载的帖子
 bad_bilibili_link,5,,错误Bilibili链接,184,来源为Bilibili图片直链，而非动态或专栏页面
-bad_dc_inside_id,5,,错误DC Inside ID,182,DcInside上的原帖已不可见
+bad_dc_inside_id,5,,错误DC Inside ID,182,DC Inside上的原帖已不可见
 bad_reddit_id,5,,错误Reddit ID,180,Reddit原帖或原图已不可见
 bad_baraag_id,5,,错误Baraag ID,179,Baraag.net上的原帖已无法访问
 style_request,5,,请求画风,179,请求他人识别图中模仿了哪种画风的帖子
@@ -538,7 +538,7 @@ engraving_(medium),5,,雕版画,56,用雕版或蚀刻版画技法制作的作品
 low_bitrate,5,,低码率,56,视频或动画出现宏块、色带等压缩瑕疵的帖子
 polish_commentary,5,,波兰文注释,55,画师注释为波兰文的帖子
 bad_dlsite_link,5,,错误DLsite链接,55,来源为DLsite图片直链，而非商品页面
-custom_order_maid_3d_2,5,,COM3D2,55,用KISS的成人游戏《3D定制女仆2》（COM3D2，CM3D2续作）制作或截取的CG
+custom_order_maid_3d_2,5,COM3D2,3D定制女仆2（COM3D2）,55,用KISS的成人游戏《3D定制女仆2》（COM3D2，CM3D2续作）制作或截取的CG
 poster_redraw,5,,海报重绘,54,重新绘制电影、活动或宣传海报构图的作品，多为二创致敬或恶搞
 kaai_yuki_(voicebank),5,,歌爱雪声库,54,包含歌爱雪VOCALOID声库音频的投稿，多为歌曲样本（如《强风大背头》）或调音短剧
 drawcrowd_sample,5,,Drawcrowd缩略图,54,从Drawcrowd抓取的缩略图样本，并非原图
@@ -573,7 +573,7 @@ extraction,5,,提取,0,已废弃，Danbooru现拆分为first-party_extraction与
 general,5,rating_general,全年龄,0,含义模糊的旧标签，可能指全年龄分级（rating:general）或其他含义，现已不建议使用
 gyozanmix,5,,GyozanMix,0,以风格化二次元画风为主的Stable Diffusion 1.x融合模型，非Danbooru标签
 hassaku_xl_(pony),5,,Hassaku XL,0,基于Pony Diffusion的二次元向SDXL微调模型，非Danbooru标签
-huge_filesize,5,,超大文件,0,已废弃，改用filesize搜索超大文件
+huge_filesize,5,,超大文件,0,已废弃，改用 filesize: 搜索超大文件
 illustrious_xl,5,illustrious-xl,Illustrious XL,0,以二次元插画为主的SDXL基座模型，非Danbooru标签
 japanese_(nationality),5,,日本国籍,0,设定为日本国籍的角色
 japanese_commentary,5,,日文注释,0,已废弃，改用作者注释（commentary）或请求注释翻译（commentary_request）
