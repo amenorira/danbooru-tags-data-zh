@@ -27,12 +27,12 @@ dress,0,洋装,连衣裙,1928824,上衣与裙摆连成一体的连衣裙
 gloves,0,glove|手袋,手套,1918466,覆盖手部且各手指有独立指套或开口的手套，也包括露指手套
 hair_between_eyes,0,bangs_between_eyes,眼间垂发,1761763,从额头中部垂下、至少长至双眼之间的一缕刘海
 red_eyes,0,red_eye|赤目|赤眼|赤瞳,红瞳,1759324,眼睛呈红色的角色
-animal_ears,0,獣娘|獣耳,兽耳,1736371,角色头部的兽耳
+animal_ears,0,獣娘|獣耳,兽耳,1736371,角色头顶长出的动物耳朵（常与人类外貌结合，细分类别可加 cat_ears、fox_ears 等具体标签）
 bow,0,bows,蝴蝶结,1709002,打成两个环的蝴蝶结
 hat,0,,帽子,1681919,戴在头上的帽子类服饰
 navel,0,belly_button|bellybutton,肚脐,1588190,露出肚脐，常与腹部或露腰搭配
 jewelry,0,宝饰品|珠宝|珠宝首饰,首饰,1580720,戒指、项链、耳环等装饰性首饰
-thighhighs,0,stocking|stockings|长筒袜|过膝袜,大腿袜,1519596,从脚部覆盖至大腿的长袜，通常由弹性袜口或吊袜带固定
+thighhighs,0,stocking|stockings|长筒袜|大腿袜,过膝袜,1519596,从脚部覆盖至大腿的长袜，通常由弹性袜口或吊袜带固定
 jacket,0,上着,夹克,1472897,带袖子、长度到腰或臀部的夹克外套
 ribbon,0,ribbons|丝带,缎带,1448028,用于系扎的细长缎带
 2girls,0,2girl,两个女孩,1420529,图中有两位女性角色
@@ -99,7 +99,7 @@ pants,0,slacks|trousers|长裤,裤子,697165,通常从腰部往下覆盖双腿�
 hairband,0,hair_band|头箍,发箍,696475,戴在头顶固定头发的发箍
 boots,0,boot,靴子,695733,覆盖脚和脚踝的结实鞋靴
 bikini,0,比基尼泳装,比基尼,692621,明显露出腰腹的两件式泳装，下装可为泳裤、短裤或短裙
-multiple_boys,0,,多名男性,687758,画面中出现多名男性角色
+multiple_boys,0,,多名男性,687758,画面中出现两名及以上男性角色
 nude,0,naked,裸体,685559,胸部和裆部没有衣物，其他部位可穿着
 greyscale,0,black_and_white|grayscale|灰度图|白黑|黑白,灰度,684010,以黑白灰为主的灰度画面，可带少量点缀色
 horns,0,兽角,角,681005,头上坚硬的角状突起
@@ -154,7 +154,7 @@ streaked_hair,0,highlights|挑染,挑染发,428490,大部分为一色、只有�
 blunt_bangs,0,平刘海|一字刘海,齐刘海,425159,剪成一条横线的齐刘海
 pink_eyes,0,桃眼|粉眼,粉瞳,424944,眼睛为粉色的角色
 tongue_out,0,吐舌,吐舌头,415257,把舌头伸出口外的动作
-holding_weapon,0,拿武器|持械,手持武器,413846,手持各类武器，种类繁多
+holding_weapon,0,拿武器|持械,手持武器,413846,手中握持刀剑、枪械、法杖等武器（具体武器可另加对应标签）
 stomach,0,下腹,腹部,413724,肚脐周围至腹股沟上方的腹部正面
 sailor_collar,0,水手服领|水兵领,水手领,408280,带条纹的水手服式衣领
 elbow_gloves,0,long_gloves|opera_gloves|护肘手套|肘手套|长手套|长手袋|长筒手套,过肘手套,404605,延伸过肘的长手套
@@ -449,7 +449,7 @@ witch_hat,0,brimmed_wizard_hat|witches_hat|巫师帽（女巫）|魔女帽子,�
 cellphone,0,cell_phone|mobile_phone|携帯電話,手机,134106,可随身携带的小型移动电话
 abs,0,six_pack|腹直筋|腹筋,腹肌,133741,发达的腹肌，即六块腹肌
 dark-skinned_male,0,褐色男性|黑人|黑褐色男性,深肤色男性,133080,肤色从棕到黑的男性角色
-horse_tail,0,,马的尾巴,132933,角色身上长出的马尾巴
+horse_tail,0,马的尾巴,马尾巴,132933,角色身上长出的马尾巴
 black_background,0,,黑色背景,132932,纯黑或大面积黑色的背景
 plaid_skirt,0,tartan_skirt|格子裙,格纹裙,132626,格纹图案的裙子，常见于校服造型
 groping,0,fondle|fondling|grope|爱抚,抚摸（猥亵）,131495,以性意味触摸他人，通常触摸胸部或臀部
@@ -536,7 +536,7 @@ light_smile,0,faint_smile|slight_smile|soft_smile,浅笑,107951,类似蒙娜丽�
 clothes_pull,0,拉下衣服|衣服下拉,拉下衣服,107718,把衣服下拉露出胸部或裆部
 scrunchie,0,scrunchy,发圈,107583,布面包裹的弹性发圈，也可戴在手腕
 trembling,0,shiver|shivering|tremble,颤抖,107390,因寒冷、恐惧或兴奋而发抖
-ear_piercing,0,pierced_ear|pierced_ears|耳洞,耳骨穿孔,107295,打在耳朵（含耳垂、耳骨等部位）上的穿孔
+ear_piercing,0,pierced_ear|pierced_ears|耳洞,耳朵穿孔,107295,打在耳朵（含耳垂、耳骨等部位）上的穿孔
 fire,0,flame|flames,火焰,107042,燃料燃烧发出光和热的火焰
 obi,0,和服腰带|束带,腰带（和服带）,106773,和服上系在腰间的宽幅长腰带
 6+girls,0,6+girl|6girl|6girls|7girls|8girls|9girls,6名以上女性,106653,图中有六位以上女性角色
@@ -544,7 +544,7 @@ military,0,军人,军事,106601,军人、军服及战斗等军事相关场景
 scar_on_face,0,facial_scar,脸部伤疤,106382,位于面部任意位置的伤疤
 denim,0,,牛仔布,106365,斜纹织法的结实棉布牛仔布
 spiked_hair,0,spiky_hair,刺猬头,106275,头发呈尖刺状竖起的发型
-mob_cap,0,pillow_hat|pillowhat|睡帽,团子帽,106260,18至19世纪已婚女性在室内所戴的圆形带褶边软帽
+mob_cap,0,pillow_hat|pillowhat|睡帽,莫布帽,106260,18至19世纪已婚女性在室内所戴的圆形带褶边软帽
 sex_from_behind,0,from_behind_position|penetration_from_behind|taken_from_behind|后入|后背位|背面侧位,后入式,106010,从后方进入的性交体位
 crossed_bangs,0,,交叉刘海,105979,额前刘海交叉叠成十字的造型
 suit,0,dress_suit|three-piece_suit,西装,105736,由同料外套、衬衫和裤裙组成的西式正装
@@ -710,7 +710,7 @@ sleeves_past_fingers,0,moe_sleeves,袖子长过指尖,77537,长到盖住整只�
 qipao,0,长衫|china_dress,旗袍,77464,立领修身、两侧开衩的中国旗袍
 strapless_dress,0,shoulderless_dress|抹胸裙,无肩带连衣裙,76976,没有肩带、靠布料紧度固定的连衣裙
 mole_under_mouth,0,唇下痣,嘴下痣,76914,嘴巴下方的痣
-trap,0,秀吉|伪郎,伪娘,76559,外观看起来像女性的男性角色；仅有女性化特征但明显可辨为男性不足
+trap,0,秀吉|伪郎,伪娘,76559,外观呈女性化的男性角色；仅有部分女性特征但仍明显可辨为男性者不适用
 butterfly,0,butterflies,蝴蝶,76327,鳞翅目的日间飞行昆虫
 red_neckerchief,0,红领巾,红色领巾,76314,系在颈部的红色领巾
 couch,0,settee|sofa,沙发,76057,可供数人坐的软垫长沙发
@@ -899,9 +899,9 @@ green_dress,0,,绿色连衣裙,58885,以绿色为主的连衣裙
 science_fiction,0,futuristic|sci-fi|sci_fi|scifi|近未来,科幻,58656,以未来科技为背景的虚构作品类型
 half_updo,0,half_down_half_up,半扎发,58627,上半头发扎起下半自然披散
 paizuri,0,tit_fuck|titfuck|titjob|乳交|大量挟射|挟射,乳交,58583,用乳房夹住阴茎摩擦的性行为
-jingle_bell,0,cat_bell|jingle_bells|jinglebell|jinglebells|响铃铛|猫铃铛,铃铛,58500,内有小珠的球形铃铛，常挂圣诞装饰或宠物项圈
+jingle_bell,0,cat_bell|jingle_bells|jinglebell|jinglebells|响铃铛|猫铃铛|铃铛,响铃,58500,内有小珠的球形铃铛，常挂圣诞装饰或宠物项圈
 low-tied_long_hair,0,,低扎长发,58445,在发中或发尾低位束起的长发
-knee_up,0,单膝抬高|坐立腿,单膝抬起,58211,单膝抬起的动作
+knee_up,0,单膝抬高|坐立腿,单膝抬起,58211,站立或坐姿时一条腿屈膝向上抬起
 smoke,0,,烟雾,58148,燃烧或化学反应产生的悬浮颗粒与气体
 sleeves_rolled_up,0,folded_sleeves|rolled_sleeves|sleeves_folded_up|sleeves_rolled,卷起袖子,58143,把一只或两只袖子卷起来，如为降温或防脏
 covering_privates,0,covering|遮挡隐私部位|遮羞|隐私遮挡,遮挡私处,58108,因害羞或挑逗遮住私处
@@ -979,7 +979,7 @@ notice_lines,0,realization_lines|注意到,察觉线,52511,角色头部周围表
 skin_tight,0,skintight|skintightsuit,贴身衣物,52488,紧贴身体、不留空隙的衣物
 hand_on_another's_head,0,,手放在他人头上,52383,一只手放在他人头顶
 hand_in_pocket,0,单手插兜,手插口袋,52364,单手插进一个口袋
-pauldrons,0,pauldron|spaulders|肩甲,肩甲,52120,覆盖肩部、通常金属制的护甲
+pauldrons,0,pauldron|spaulders|肩甲,金属肩甲,52120,覆盖肩部、通常金属制的护甲
 handjob,0,hand_job|tekoki,手交,52051,用手按摩阴茎、触手或尾巴的性行为，通常持续至射精
 headset,0,耳麦,耳麦,51963,带麦克风的头戴式耳机
 holding_umbrella,0,holding_parasol,持伞,51942,手中撑着或拿着伞
@@ -989,7 +989,7 @@ strap_slip,0,,肩带滑落,51882,上衣一侧或两侧肩带从肩膀滑落
 blunt_ends,0,,平直发尾,51743,发梢剪成一条直线的发型
 pouch,0,pouches|小包|小盒,小袋（腰包）,51404,皮革或布料制的小袋、腰包等容器
 after_sex,0,aftersex|事后,性爱后,51260,性交刚结束后的场景
-arm_behind_head,0,hand_behind_head|单臂放在脑后,单手或单臂放在自己脑后,51232,一只手或一条手臂放在自己脑后
+arm_behind_head,0,hand_behind_head|单臂放在脑后|单手或单臂放在自己脑后,单臂置于脑后,51232,一只手或一条手臂放在自己脑后
 tray,0,platter|serving_tray,托盘,51172,用于端送食物或物品的浅盘
 heavy_breathing,0,panting|呼吸沉重,粗重呼吸,51143,剧烈活动或兴奋时粗重的喘息
 hair_behind_ear,0,,头发别耳后,51067,把头发别到耳朵后面
@@ -1122,7 +1122,7 @@ blue_one-piece_swimsuit,0,,蓝色连体泳装,44345,蓝色的连体泳衣
 halloween,0,万圣夜,万圣节,44205,万圣节主题的图像
 paper,0,纸张,纸,44190,用于书写印刷绘画或包装的薄片材料
 red_cape,0,红披风,红色斗篷,44174,红色的斗篷，常为超级英雄所穿
-hands_on_own_hips,0,akimbo|hands_on_hips|hands_on_waist,双手叉腰,44089,双手叉腰的姿势
+hands_on_own_hips,0,akimbo|hands_on_hips|hands_on_waist,双手叉腰,44089,角色双手撑在自己腰侧或胯部
 raised_eyebrows,0,,挑眉,43988,双眉整体抬高、多表示惊讶的表情
 teacup,0,tea_cup|teacups,茶杯,43927,传统上用来盛茶和热饮的短身带柄陶瓷杯
 parent_and_child,0,,亲子,43721,父母与自己的亲生孩子
@@ -1143,7 +1143,7 @@ school_bag,0,schoolbag|学生鞄,书包,43045,日本学生用的书包，分公�
 bags_under_eyes,0,dark_circles|eye_bags|eye_circles|eyebags|眼袋,眼袋／黑眼圈,42956,眼下发黑或浮肿的黑眼圈
 hand_on_another's_shoulder,0,grabbing_another's_shoulder,手放在他人肩上,42955,一只手放在他人肩上
 dog,0,doggy|dogs,狗,42856,犬科哺乳动物，野生或家养
-dress_lift,0,掀裙|掀起裙子,掀起连衣裙,42794,掀起连衣裙露出下身
+dress_lift,0,掀裙|掀连衣裙,掀起连衣裙,42794,掀起连衣裙露出下身
 monster,0,monsters|怪人,怪物,42723,非人类的怪物，常体型巨大或面目凶恶
 double_v,0,double_peace|双剪刀手,双V手势,42595,双手同时比出V手势
 stubble,0,无精髭,胡茬,42549,短而刚长出的胡茬
@@ -1446,7 +1446,7 @@ floral_background,0,flower_background,花卉背景（花背景）,31211,以花�
 gag,0,口塞|猿辔,口枷,31203,塞住或罩住嘴、限制发声的器具
 new_year,0,happynewyear|new_years|newyear|大晦日|年贺绘|新年|正月|贺正,新年（元旦）,31188,与公历新年第一天相关的图像，常见和服、杂煮与羽子板
 clitoris,0,clit|阴核,阴蒂,31102,女性主要的性敏感器官阴蒂
-midriff_peek,0,belly_peek|stomach_peek|腹部露出,露出腰腹,31087,衣物下摆或衣缝间微微露出的腹部
+midriff_peek,0,belly_peek|stomach_peek|腹部露出|露出腰腹,微露腰腹,31087,衣物下摆或衣缝间微微露出的腹部
 size_difference,0,体型差|体格差,体型差（尺寸差）,31056,强调两人或多人之间悬殊体型差的画面
 hair_bell,0,bell_hair_ornament|hair_bells|hairbell|hairbells,发铃,30980,系在头发上的铃铛
 spoken_question_mark,0,,问号气泡,30973,气泡中表示困惑的问号
@@ -1551,7 +1551,7 @@ mask_on_head,0,,头上的面具,28085,戴在头上、未遮住脸的面具
 claw_pose,0,握爪姿势,猫爪姿势,28067,模仿动物爪子的手势
 id_card,0,员工证|学生证|工卡|工牌|社员证|职员证|身份证,身份证（证件）,28036,学生证、驾照等身份证明卡片
 white_streaks,0,,白色挑染,28023,头发中夹杂的白色挑染发丝
-checkered_clothes,0,checkered_clothing|方格衣服,棋盘格衣物,27954,两色方格斜向交替的格纹衣物
+checkered_clothes,0,checkered_clothing|方格衣服,棋盘格衣物,27954,两色方格纵横交替的棋盘格纹衣物
 cow_print,0,cowprint|奶牛印花,奶牛纹（乳牛花纹）,27928,黑白相间、仿乳牛花纹的图案
 blue_vest,0,,蓝色马甲,27912,套在衬衫外的蓝色马甲
 dakimakura_(medium),0,dakimakura|抱枕|等身抱枕,抱枕（等身抱枕）,27902,以等身抱枕图案形式投稿的插画
@@ -1569,7 +1569,7 @@ pink_bowtie,0,,粉色领结,27615,系在领口的粉色领结
 white_ascot,0,,白色宽领巾,27568,系在颈部的白色宽领巾，常见于礼服
 black_tank_top,0,,黑色背心,27536,无袖的黑色背心上衣
 white_eyes,0,白眼,白色眼睛,27469,眼睛为白色的角色，注意与全白无瞳眼区分
-headpiece,0,,头饰（头冠）,27453,环绕头部佩戴的装饰性头冠
+headpiece,0,,头冠饰品,27453,环绕头部佩戴的装饰性头冠
 raised_inner_eyebrows,0,八字眉,扬起内侧眉毛,27400,只有眉内端上扬呈八字形的眉毛
 abyssal_ship,0,shinkaisei-kan|深海栖舰,深海栖舰（舰娘）,27398,舰队Collection中面色苍白、黑色装甲的深海栖舰
 microskirt,0,micro_skirt|微型裙,超短裙,27392,短到勉强遮住胯部、可能露出臀部的超短裙
@@ -1645,7 +1645,7 @@ glass,0,,玻璃,25469,以硅砂熔制、可做窗与器皿的材料
 looking_afar,0,,远望,25455,视线投向远处、不聚焦近处物体的注视
 blue_thighhighs,0,,蓝色过膝袜,25398,过膝的蓝色长筒袜
 arrow_(projectile),0,arrows,箭（投射物）,25334,弓或弩射出的箭矢
-fishnet_thighhighs,0,渔网袜,渔网大腿袜,25320,长及大腿的渔网袜
+fishnet_thighhighs,0,渔网袜|渔网大腿袜,渔网过膝袜,25320,长及大腿的渔网袜
 orgasm,0,强制绝顶|绝顶|连续绝顶|高潮,高潮,25307,性刺激引起的性高潮反应
 eyeball,0,eyeballs|目玉,眼球,25281,脱离眼眶、漂浮或异常出现的眼球
 black_border,0,,黑色边框,25233,四周带黑色边框的图像
@@ -1831,7 +1831,7 @@ multiple_rings,0,rings,多戒指,21637,角色佩戴多枚戒指
 taut_clothes,0,taut_clothing|紧身衣（褶皱）,绷紧的衣物,21637,布料绷紧并出现张力褶皱的衣物，常见于两乳之间
 gohei,0,币束|御币,御币（神道祭祀用具）,21631,神道教仪式中缀有纸垂的木杖御币
 ninja,0,kunoichi,忍者,21627,从事隐秘活动、谍报及非常规战斗的日本忍者
-triangular_headpiece,0,三角头巾|额乌帽子,三角头饰,21626,日本民俗中鬼怪所戴的三角头巾
+triangular_headpiece,0,三角头巾|额乌帽子,三角头饰,21626,日本传统民俗中幽灵/亡魂常戴在额前的白色三角头巾（天冠）
 ship_turret,0,,舰炮塔,21596,军舰上可旋转的装甲炮塔
 unworn_eyewear,0,eyewear_removed|glasses_off|glasses_removed|sunglasses_removed,未戴的眼镜,21596,没被佩戴的眼镜或墨镜，架在头上不算
 rabbit_hair_ornament,0,bunny_hair_ornament,兔子发饰,21587,兔脸或小兔子造型的发饰
@@ -2103,7 +2103,7 @@ braided_bangs,0,,编辫刘海,17776,编成辫子的刘海
 holding_can,0,,手持罐子,17764,手里拿着金属罐，如易拉罐
 holding_spoon,0,,手持勺子,17760,手里握着汤匙或勺子
 green_shorts,0,,绿色短裤,17755,各种款式的绿色短裤
-red_collar,0,,红色领圈,17730,单独佩戴的红色领圈，不含衬衫自带的领子
+red_collar,0,红色领圈,红色颈圈,17730,单独佩戴的红色颈圈，不含衬衫自带的领子
 nosebleed,0,blood_from_nose|bloody_nose|nose_bleed|流鼻血,鼻血,17718,鼻子流血，可因兴奋或受伤
 sad,0,sadness,悲伤,17718,表现悲伤或不快的情绪
 pinstripe_pattern,0,pinstripe|pinstripes,细条纹图案,17706,细线与粗线交替的细条纹图案，条纹粗细不等
@@ -2176,7 +2176,7 @@ brown_fur,0,,棕色皮毛,16792,棕色的体毛或兽毛
 drop_shadow,0,,阴影（投影）,16792,与角色形状相同、错位放置的阴影
 nun_headdress,0,,修女头饰,16792,修女头饰，由头巾、围领巾（wimple）与面纱等组成
 birthday,0,生贺,生日,16791,庆祝某人生日的场合
-huge_penis,0,爆根|超根,巨大阴茎,16738,超过小臂长度但短于躯干的巨大阴茎
+huge_penis,0,爆根,巨大阴茎,16738,超过小臂长度但短于躯干的巨大阴茎
 sphere_hair_ornament,0,,球形发饰,16738,明显较大的球形发饰，或包含多个球体的奇特发饰
 grey_hat,0,,灰色帽子,16720,颜色为灰色的帽子
 alternate_hair_length_(longer),0,,头发长度变化（更长）,16715,头发被画得比平时更长
@@ -2447,7 +2447,7 @@ voice_actor_connection,0,seiyuu_connection|seiyuu_joke|声优梗,声优联动,14
 cross_earrings,0,,十字架耳环,14035,十字形状的耳环
 pee,0,piss|urine,尿液（小便）,14029,排尿时排出的黄色液体尿液
 frilled_thighhighs,0,,荷叶边过膝袜,14010,顶端带荷叶边的过膝袜
-frilled_collar,0,,荷叶边独立领圈,13971,独立佩戴的荷叶边衣领
+frilled_collar,0,荷叶边独立领圈,荷叶边独立颈圈,13971,独立佩戴的荷叶边衣领
 hatching_(texture),0,排线,斜线排线纹理,13966,用密集平行线或交叉线表现阴影
 scissors,0,scissor,剪刀,13957,用于裁剪纸张、布料等的手持双刃工具
 mismatched_gloves,0,,不匹配的手套,13953,左右手套颜色或图案不同，长度不同另计
@@ -2597,7 +2597,7 @@ prosthesis,0,prosthetic_limb|义手|义肢|义足,假肢,12780,替代缺失肢�
 shelf,0,shelves,架子,12765,固定在墙上或家具中用于放置物品的平板
 dripping,0,,液体滴落,12751,含义模糊的液体滴落标签
 hand_on_own_stomach,0,hand_on_belly|hand_on_own_belly|hand_on_stomach,把手放在自己的肚子上,12738,一只手放在自己肚子上
-arm_ribbon,0,,手臂丝带,12719,缠在上臂的丝带
+arm_ribbon,0,手臂丝带,手臂缎带,12719,缠在上臂的缎带
 nightgown,0,night_dress|night_gown|nightdress|nightie|nighty|睡袍|睡裙,睡裙,12714,女性穿的宽松睡裙，长度从臀部到拖地
 whistle,0,哨子,哨子,12714,可吹响发声的小型哨子
 aerial_fireworks,0,花火大会,空中烟火,12702,夜空中绽放的烟花
@@ -2606,7 +2606,7 @@ flag_print,0,国旗柄,旗帜印花,12697,印有国旗图案的衣物或物品
 grey_hoodie,0,gray_hoodie,灰色连帽衫,12680,颜色为灰色的连帽衫
 sweater_dress,0,sweaterdress,毛衣连衣裙,12675,加长后像短连衣裙一样穿着的毛衣
 long_eyelashes,0,,长长的睫毛,12665,明显加长的睫毛
-heart_print,0,,心形图案,12660,衣物或物件上印有爱心图案
+heart_print,0,心形图案,心形印花,12660,衣物或物件上印有爱心图案
 motorcycle,0,motorbike|摩托|机车|档车|重机,摩托车,12652,两轮跨骑式摩托车
 black_corset,0,,黑色紧身胸衣,12644,黑色的紧身胸衣
 bandaged_hand,0,bandaged_hands,绷带的手,12627,至少一只手缠着绷带
@@ -2818,7 +2818,7 @@ kariginu,0,水干|浄衣|长绢,狩衣,11205,袖子不与衣身缝合的日本�
 backboob,0,back_boob|后乳|里乳,从背后可看到的胸部,11200,从背后可见的乳房后侧
 multi-tied_hair,0,bubble_braid|串珠辫|香肠辫,头发绑着多条系带,11193,头发在多个位置分段扎起
 school_chair,0,,课椅,11187,教室中学生使用的椅子，常见金属框木座
-purple_hairband,0,,紫色发带,11159,紫色发带，用来束住或装饰头发
+purple_hairband,0,紫色发带,紫色发箍,11159,紫色发箍，用来束住或装饰头发
 barbell_piercing,0,,杠铃穿环,11157,两端带圆珠的直杆形穿刺饰品
 green_sweater,0,,绿色的毛衣,11154,颜色为绿色的针织毛衣
 contrast_collar,0,,撞色领,11153,颜色与衣身不同的异色领子
@@ -2943,7 +2943,7 @@ costume_switch,0,costume_swap|exchanging_clothes|outfit_switch|互换服装|制�
 castle,0,,城堡,10405,有厚墙和塔楼的设防大型建筑
 holding_scythe,0,,手持镰刀,10393,手持长柄镰刀
 ranguage,0,flench|gelman|nihawngo|ratin,文字语言使用错误,10393,画面文字中的拼写或语法错误，也包括儿童使用母语时的错误
-waistcoat,0,waist_coat,马甲,10379,正面带纽扣、常与衬衫领带搭配穿着的马甲
+waistcoat,0,waist_coat|马甲,西装马甲,10379,正面带纽扣、常与衬衫领带搭配穿着的马甲
 red_buruma,0,,红色布鲁马,10378,红色的布鲁马（日式运动短裤），与红色灯笼裤不同
 white_horns,0,,白角,10371,生长在头部的白色角
 ooarai_school_uniform,0,,大洗学园校服,10365,《少女与战车》大洗女子学园的校服
@@ -3030,7 +3030,7 @@ oppai_loli,0,,巨乳萝莉,9888,身材仍是幼女比例却拥有成人尺寸胸
 collared_coat,0,,翻领外套,9886,带翻领的外套
 musical_note_hair_ornament,0,,音符发饰,9885,音符、谱号等音乐符号形状的发饰
 demon,0,demons|devil|小悪魔|悪魔|魔族|魔王|魔神,恶魔,9875,长角、獠牙、蝙蝠翼等特征的非人恶魔
-heart_choker,0,,心形颈链,9871,至少带一个心形装饰的颈链
+heart_choker,0,心形颈链,心形项圈,9871,至少带一个心形装饰的项圈
 plaid_dress,0,条格连衣裙,格纹连衣裙,9870,以不同颜色纱线交织成格纹的连衣裙
 girl_sandwich,0,两面包夹芝士|左拥右抱,被两个女孩夹在中间,9868,一个人被两个女孩夹在中间
 improvised_gag,0,非常规口塞,就地取材口枷,9859,用布、衣物或胶带等临时制成的口枷
@@ -3171,7 +3171,7 @@ sphere_earrings,0,,球形耳环,9214,呈圆球形的耳环饰品
 heart_background,0,,含心形的背景,9213,背景中出现一个或多个爱心
 statue,0,塑像|雕塑,雕像,9203,写实的人、动物或神祇立体雕塑
 engrish_text,0,,错误英语,9202,非英语母语者使用英语时出现语法错误的文字
-machinery,0,,机械装置,9181,泛指各类机械装置的模糊标签
+machinery,0,,机械装置,9181,泛指各类机械设备的宽泛标签，建议改用更具体的机械部件或设备标签
 print_pantyhose,0,,印花连裤袜,9177,印有心形等图案的连裤袜
 red_trim,0,,红色饰边,9168,衣物至少一条边缘带红色镶边
 winter_coat,0,winter_jacket,冬季外套,9133,冬季穿着的厚重外套
@@ -3329,7 +3329,7 @@ shooting_star,0,shooting_stars,流星,8444,流星进入大气层燃烧划出的�
 green_scarf,0,,绿色围巾,8442,颜色为绿色的围巾
 in-franchise_crossover,0,series_connection,同系列联动,8441,同一作品系列内不同作品之间的非官方联动
 purple_cape,0,,紫色斗篷,8439,紫色斗篷，披在肩背的无袖外披
-purple_choker,0,,紫色颈链,8433,紫色颈链，紧贴脖子佩戴的饰带
+purple_choker,0,紫色颈链,紫色项圈,8433,紫色项圈，紧贴脖子佩戴的饰带
 clover,0,,三叶草,8431,三叶草属植物，通常有三片小叶
 x-shaped_pupils,0,,X形瞳孔,8424,瞳孔呈X形的眼睛
 bursting_breasts,0,,包不住的巨乳,8413,乳房从过紧衣物中撑出或眼看要撑出
@@ -3348,7 +3348,7 @@ colored_pubic_hair,0,,异色阴毛,8357,白、绿、粉等异色阴毛
 cross_scar,0,x_scar|十字伤,交叉疤痕,8357,十字或X形状的疤痕
 office_chair,0,computer_chair,办公椅,8355,带轮可旋转、有扶手和靠背的办公椅
 frilled_socks,0,,荷叶边袜子,8351,顶端带荷叶边的袜子
-orange_ribbon,0,,橙色丝带,8347,用于装饰或绑扎的橙色丝带
+orange_ribbon,0,橙色丝带,橙色缎带,8347,用于装饰或绑扎的橙色缎带
 karakasa_obake,0,karakasa|karakasa-obake|kasa-obake|kasa_obake,唐伞妖怪,8344,一眼一足的伞形妖怪唐伞
 hugging_another's_arm,0,arm_hug|hugging_arm|腕を組む|搂住胳膊,环抱他人手臂,8343,用双臂环抱他人手臂的亲密动作，区别于仅单臂互挽
 brown_scarf,0,,棕色围巾,8342,棕色围巾，绕在脖子上保暖
@@ -3378,7 +3378,7 @@ robot_girl,0,,机器人女孩,8259,外形明显是机械的女性机器人
 spoken_squiggle,0,,对话气泡中的波浪线,8258,对话气泡里的波浪线，常表示不满、尴尬或困惑
 after_fellatio,0,after_blowjob,口交后,8257,口交刚结束后的场景
 butterfly_wings,0,蝶羽根,蝴蝶翅膀,8253,蝴蝶形状的翅膀，多为半透明薄翅
-naked_ribbon,0,nude_ribbon,裸体且缠着丝带,8237,只用丝带缠绕身体当衣服穿
+naked_ribbon,0,nude_ribbon|裸体且缠着丝带,裸体且缠着缎带,8237,只用缎带缠绕身体当衣服穿
 orange-tinted_eyewear,0,,橙色镜片的眼镜,8234,镜片带橙色色调的眼镜
 pirate_hat,0,海贼帽|海贼帽子,海盗帽,8231,海盗常戴、正面带骷髅标志的双角或三角帽
 strapless_bikini,0,,无肩带比基尼,8216,没有肩带或颈带的比基尼上衣
@@ -3401,7 +3401,7 @@ tower,0,,塔,8151,高而窄、可独立或附属于其他建筑的塔状建筑
 hydrangea,0,hortensia_(flower)|hydrangeas|绣球花,紫阳花,8142,紫阳花，开成大花球的绣球属植物
 death,0,dead,死亡,8139,人或生物死亡、濒死或暗示死亡的场景
 closed_umbrella,0,folded_umbrella,收着的伞,8134,没有撑开的伞或阳伞
-pendant_choker,0,,吊坠颈链,8130,挂着吊坠、紧贴颈部的颈链
+pendant_choker,0,吊坠颈链,吊坠项圈,8130,挂着吊坠、紧贴颈部的项圈
 huge_nipples,0,large_nipples,大乳头,8115,粗度约为拇指两倍的巨大乳头
 green_hairband,0,,绿色发箍,8105,呈绿色的发带，非头带
 green_thighhighs,0,,绿色过膝袜,8105,颜色为绿色的过膝袜
@@ -3412,7 +3412,7 @@ torn_skirt,0,ripped_skirt,撕裂的裙子,8091,明显被撕破的裙子
 large_tail,0,big_tail,大尾巴,8088,至少与本体一样大的尾巴
 poking,0,poke,戳,8083,用手指或钝物戳脸颊、胸部等柔软部位
 anus_peek,0,partially_visible_anus,隐约露肛,8082,隐约可见肛门的画面
-lower_body,0,legs_only|下半身,下半身特写,8080,画面集中在腰部以下的下半身
+lower_body,0,legs_only|下半身特写,下半身,8080,画面集中在腰部以下的下半身
 kyuubi,0,jiuweihu|kumiho|nine-tailed_fox,九尾,8079,拥有九条尾巴的狐狸或狐娘
 taur,0,,半人马型,8072,人形躯干连接在完整的非人身体原本头部位置的角色，如半人马
 bandaged_head,0,,绑着绷带的头,8069,头部全部或部分缠着绷带
@@ -3424,7 +3424,7 @@ frilled_one-piece_swimsuit,0,,荷叶边连体泳衣,8046,带荷叶边的连体�
 opaque_glasses,0,glasses_shine|反光眼镜|白片眼镜,没透出眼睛的眼镜,8044,遮住眼睛的眼镜，通常因镜片反光；不包括天然不透明的镜片
 feather_hair,0,head_feathers,羽毛头发,8043,头部直接长出的羽毛，多见于鸟系角色
 gold_chain,0,,金链子,8043,黄金制成的链条
-wrist_ribbon,0,,手腕丝带,8042,系在手腕上的丝带
+wrist_ribbon,0,手腕丝带,手腕缎带,8042,系在手腕上的缎带
 shotgun,0,散弾铳,霰弹枪,8041,发射弹丸或独头弹的滑膛枪，近距离威力大
 body_blush,0,,身体泛红,8038,脸部以外身体部位的红晕
 shikishi,0,色纸绘,色纸,8035,用于书画、签名的方形硬纸板
@@ -3437,7 +3437,7 @@ breast_envy,0,尺寸嫉妒（胸部）,胸部嫉妒,8006,对他人更大胸部�
 orange_hat,0,,橙色帽子,8004,颜色为橙色的帽子
 red_rope,0,,红色绳子,8003,呈红色的绳子，可作束缚或装饰
 armpit_peek,0,,隐约露腋,7999,因衣物缝隙或角度隐约露出腋下
-business_suit,0,背広,西装,7999,商务人员常穿的上下同色西服套装
+business_suit,0,背広|西装,商务西装,7999,商务人员常穿的上下同色西服套装
 greco-roman_clothes,0,,希腊罗马服装,7993,古希腊罗马风格的服装
 jirai_kei,0,jiraikei,地雷系,7983,日本地雷系时尚风格
 purple_shorts,0,,紫色短裤,7981,紫色短裤，裤腿在膝盖以上的裤子
@@ -3475,7 +3475,7 @@ suction_cups,0,吸盘,吸盘,7848,章鱼等头足类触手上的吸盘
 folded_fan,0,closed_fan|折叠的扇子,闭合折扇,7841,收拢起来的折扇
 color_guide,0,color_palette|color_swatch|palette_(guide),色标卡,7836,画面中出现的配色表或色卡
 stand_(jojo),0,stand|幽波纹|替身,替身（JOJO）,7831,《JOJO的奇妙冒险》中精神具现化的替身
-miniboy,0,mini_boy|小人,小人儿,7829,相比周围环境异常微小的男性角色
+miniboy,0,mini_boy|小人|小人儿,迷你少年,7829,相比周围环境异常微小的男性角色
 blue_lips,0,blue_lipstick|口蓝|蓝嘴唇|蓝色口红|蓝色嘴唇,蓝色的嘴唇,7825,嘴唇被画成蓝色
 diffraction_spikes,0,光条,衍射十字星,7825,光源向外放射出的多条细长光芒
 cat_paws,0,cat_gloves|猫爪手套,猫爪手,7813,角色长着猫爪手，或戴着猫爪手套
@@ -3728,7 +3728,7 @@ sheep,0,,绵羊,6934,毛厚、雄羊长弯角的绵羊
 rapier,0,刺剑,西洋剑,6933,细长的刺击用西洋剑
 burn_scar,0,火伤|火伤痕,烧伤疤痕,6932,严重烧伤愈合后留下的不规则疤痕
 white-framed_eyewear,0,white-framed_glasses,白框眼镜,6930,白色镜框的眼镜
-pink_socks,0,pink_kneehighs,粉红色的袜子,6925,粉色的袜子或及膝袜
+pink_socks,0,pink_kneehighs|粉红色的袜子,粉色袜子,6925,粉色的袜子或及膝袜
 nontraditional_playboy_bunny,0,非传统兔女郎,非传统兔女郎,6920,不采用传统兔耳连体衣的兔女郎装扮
 brand_name_imitation,0,brand_name_parody,名牌恶搞,6919,为避免侵权而改动的品牌商标
 green_boots,0,,绿色靴子,6915,呈绿色外观的靴子
@@ -3776,7 +3776,7 @@ latin_cross,0,christian_cross,拉丁式十字架,6772,向下的一臂长于其�
 hand_over_own_mouth,0,捂嘴,捂嘴,6768,用手捂住自己的嘴
 impossible_bodysuit,0,,人体彩绘般的紧身衣,6768,像人体彩绘一样紧贴胸部与身体的紧身衣
 holding_guitar,0,,手持吉他,6766,手里拿着六弦吉他
-brown_ribbon,0,,褐色丝带,6765,棕色丝带，可系成蝴蝶结
+brown_ribbon,0,褐色丝带,褐色缎带,6765,棕色缎带，可系成蝴蝶结
 ancient_egyptian,0,,古埃及,6761,表现古埃及文化元素的画面
 flower_pot,0,flowerpot|plant_pot|pot_(plant)|植木钵|盆栽,花盆,6758,栽培展示花卉用的花盆
 swimming,0,水泳|竞泳,游泳,6757,用四肢在水中前进
@@ -3923,10 +3923,10 @@ crescent_pin,0,crescent_moon_pin,新月别针,6367,新月形状的别针或胸�
 happy_halloween,0,,万圣节快乐,6363,图中写有万圣节快乐的祝福语
 pink_scrunchie,0,,粉色大肠发圈,6358,粉色的大肠发圈
 strangling,0,choking_another|strangle|掐脖子|勒脖子,掐颈／勒颈,6357,掐住或勒住他人脖子使呼吸受阻
-tusks,0,tusk,獠牙,6354,突出的长牙或獠牙，通常可见于口外
+tusks,0,tusk|獠牙,长牙,6354,突出的长牙或獠牙，通常可见于口外
 pill,0,pills|丸薬|锭剤,药丸,6351,压制成便于吞服的固体药剂
 plaid_necktie,0,,格子领带,6350,带格纹图案的领带
-aqua_ribbon,0,,水蓝色丝带,6347,水色（蓝绿色）的丝带
+aqua_ribbon,0,水蓝色丝带,水蓝色缎带,6347,水色（蓝绿色）的缎带
 banana,0,bananas,香蕉,6345,细长弯曲、黄皮的香蕉
 tiger_boy,0,,虎男,6335,具有虎耳或虎尾等虎特征的男孩
 white_nails,0,white_fingernails,白色指甲,6334,白色的手指甲或脚趾甲
@@ -4040,7 +4040,7 @@ magazine_cover,0,,杂志封面,6077,杂志封面或仿制的杂志封面
 shoulder_boards,0,,硬式肩章,6077,军警制服肩上的长条硬式肩章，用于标示军衔
 lace_panties,0,,蕾丝内裤,6076,完全由蕾丝制成的内裤
 car_interior,0,inside_car|车内|车里,汽车内部,6075,汽车内部的场景
-virgin_killer_sweater,0,童贞杀手毛衣,处男杀手毛衣,6075,高领露背、颈后有抽绳的童贞杀手毛衣
+virgin_killer_sweater,0,处男杀手毛衣,童贞杀手毛衣,6075,高领露背、颈后有抽绳的童贞杀手毛衣
 in_box,0,,在盒子里的,6074,人或物待在箱子里
 tucking_hair,0,hair_tucking,拢发,6073,把头发从脸前拢开的动作
 emoji,0,绘文字,表情符号,6069,嵌在文字中的小型彩色表情图标
@@ -4304,7 +4304,7 @@ belly_chain,0,waist_chain,脐链,5359,挂在腰间的链条腰饰
 pantylines,0,,内裤轮廓,5357,内裤轮廓透过紧身衣物显现
 toothbrush,0,,牙刷,5357,刷牙用的带刷毛小棒
 beach_towel,0,,沙滩巾,5356,带去海边用的大号彩色毛巾
-sake_bottle,0,一升瓶,清酒瓶,5352,瓶颈较长的玻璃清酒瓶（区别于4999 tokkuri 陶制德利酒瓶）
+sake_bottle,0,一升瓶,清酒瓶,5352,瓶颈较长的玻璃清酒瓶（区别于 tokkuri 陶制德利酒瓶）
 purple_belt,0,,紫色腰带,5351,紫色腰带，系在腰间固定或装饰
 rug,0,地毯（小）,小地毯,5351,可移动的小块地毯，与满铺地毯不同
 desert,0,砂漠,沙漠,5350,沙土覆盖、植被稀少的沙漠
@@ -4467,7 +4467,7 @@ mechabare,0,mechanical_organs,露出内部机械结构,4976,人形角色显露�
 fur_coat,0,,毛皮大衣,4975,整体由毛皮制成的大衣
 laevatein_(touhou),0,,莱瓦汀（东方Project）,4975,芙兰朵露符卡中出现的北欧神话火焰剑
 lip_piercing,0,,唇钉,4972,穿过嘴唇的穿刺
-over-rim_eyewear,0,over-rim_glasses|over_rim_glasses,半框眼镜,4971,上边框宽、下半无框的眼镜
+over-rim_eyewear,0,over-rim_glasses|over_rim_glasses,上框眼镜,4971,上边框宽、下半无框的眼镜
 rabbit_print,0,bunny_print,兔子印花,4969,印有兔子全身或脸部图案的衣物物品
 light_bulb,0,lightbulb|电球,灯泡,4967,通电发光的灯泡
 eyebrow_cut,0,,断眉,4964,在一侧或两侧眉毛剃出一道或多道细竖缝的造型
@@ -4533,7 +4533,7 @@ ribbed_dress,0,毛衣裙|毛衣连衣裙|罗纹连衣裙,罗纹连衣裙,4822,�
 breastless_clothes,0,breastless_clothing|露胸服装,露胸的衣服,4821,故意露出胸部的服装
 cousins,0,,表亲,4821,有共同祖先的堂表亲角色
 goatee_stubble,0,,山羊胡茬,4818,修剪山羊胡后留下的下巴短须
-shiny,0,shining|光沢,光泽,4817,已废弃，改用更具体的标签
+shiny,0,光沢,光泽,4817,已废弃，改用更具体的标签
 grabbed_by_tentacles,0,,被触手抓住,4816,被触手缠住或抓住的角色
 tribadism,0,scissoring|磨鲍,磨豆腐,4816,两名女性互相摩擦外阴的性行为
 naked_bandages,0,裸包帯|naked_bandage|nude_bandage,裸体绷带,4815,全身仅缠绕绷带而不穿其他衣物的装束
@@ -4629,7 +4629,7 @@ star_necklace,0,,星形项链,4620,带有星形挂饰的项链
 japari_symbol,0,japari_symbol_print,加帕里符号,4619,《兽娘动物园》加帕里公园的标志符号
 pulling_another's_clothes,0,,拉扯他人衣服,4619,向下拉他人衣物，通常为露出私处
 vending_machine,0,售货机|自动贩卖机|自贩机|贩卖机,自动售货机,4619,投币后自动出货的售货机
-what,0,wtf,作者犯病,4619,离奇、超现实或令人震惊到让人喊出「什么」的图
+what,0,wtf,难以理解,4619,离奇、超现实或令人震惊到让人喊出「什么」的图
 sleeping_on_person,0,sleeping_on_another|睡在别人身上,睡在他人身上,4615,靠着或倚在他人身上睡觉
 gold_armlet,0,,金臂环,4614,黄金制成的臂环
 thick_lips,0,puffy_lips,厚嘴唇,4613,比普通嘴唇更大更突出的嘴唇
@@ -4684,7 +4684,7 @@ head_only,0,,仅头,4550,只画出头部没有脖子和身体
 white_snake,0,,白蛇,4546,体色为白色的蛇，常被视为神圣动物
 hands_in_opposite_sleeves,0,hands_in_sleeves,双手交叉伸进袖子里,4544,双手交叉插进对侧的宽袖
 paddle,0,,扁平拍具,4544,宽扁的拍具，包括乒乓球拍等运动拍具及打屁股用的木拍（与船桨区分）
-spiked_choker,0,,尖刺颈链,4543,镶有尖刺的贴颈颈链
+spiked_choker,0,尖刺颈链,尖刺项圈,4543,镶有尖刺的贴颈项圈
 sweatpants,0,sweat_pants,卫裤,4541,宽松柔软、通常带抽绳的休闲长裤
 calendar_(object),0,,日历（物品）,4540,画面中出现实体日历
 drone,0,,无人机,4539,无需人直接驾驶的载具，可在空中、地面、水面或水下运行
@@ -4788,7 +4788,7 @@ ribbed_socks,0,罗纹袜,罗纹袜子,4357,有罗纹竖条纹理的袜子
 padlock,0,南京锭,挂锁,4355,带锁环、可拆卸挂在物体上的挂锁
 crossdressing_(ftm),0,,女扮男装,4353,女孩穿男性服装的女扮男装
 art_tools_in_frame,0,,画面内绘画工具,4352,画面中可见创作该作品所用工具的实拍图
-carrying_over_shoulder,0,,扛在肩上,4352,把人或物扛在一侧肩上
+carrying_over_shoulder,0,扛在肩上,肩扛,4352,把人或物扛在一侧肩上
 tail_wrap,0,hugging_with_tail,尾巴缠绕,4351,用尾巴缠住他人或物体
 2020,0,year_2020|令和2年,2020年,4346,图中写有2020年或指涉该年
 cyberpunk,0,,赛博朋克,4346,强调高科技低生活、充满电线与霓虹的赛博朋克风格
@@ -4815,7 +4815,7 @@ pink_wings,0,,粉色翅膀,4330,出现在背后的粉色翅膀，多为装饰或
 whisk,0,eggbeater|打蛋器|搅拌器,打蛋器,4330,由金属丝圈制成的打蛋器
 fake_antlers,0,,假鹿角,4329,发箍等处的假鹿角
 overcast,0,昙天,阴天,4329,天空被云层完全遮住的阴天
-poke_ball_print,0,,精灵球图案,4328,印有精灵球图案的衣物或物品
+poke_ball_print,0,精灵球图案,精灵球印花,4328,印有精灵球图案的衣物或物品
 goblin,0,小鬼,哥布林,4326,绿皮肤、尖耳尖鼻的小型类人怪物
 industrial_piercing,0,,工业穿刺,4321,贯穿耳上部两处穿孔的横杆耳饰
 footjob_with_legwear,0,footjob_with_socks_on|footjob_with_thighhighs_on,穿袜足交,4316,穿着袜子等腿衣进行的足交
@@ -5025,7 +5025,7 @@ braided_sidelocks,0,,编发鬓发,3978,两侧鬓发都编成辫子
 zero_suit,0,,零式战衣（银河战士）,3978,《银河战士》中萨姆斯穿在动力服下的蓝色紧身衣
 trick_or_treat_(phrase),0,トリックオアトリート|トリック・オア・トリート|万圣节台词,不给糖就捣蛋（台词）,3978,画面中出现「Trick or Treat」或同类万圣节索糖台词文字
 scar_on_leg,0,,腿上的疤痕,3972,位于腿上的伤疤
-two-tone_hairband,0,,双色发带,3971,恰好由两种颜色构成的发带
+two-tone_hairband,0,双色发带,双色发箍,3971,恰好由两种颜色构成的发箍
 black_tube_top,0,,黑色抹胸上衣,3970,无肩带包住胸部的黑色上衣
 lapel_pin,0,胸针,翻领徽章,3970,别在翻领上的小徽章
 curry,0,,咖喱,3969,源自印度、后传遍各地的咖喱
@@ -5059,7 +5059,7 @@ dreaming,0,dream|梦境,做梦,3920,睡梦中的角色所见的梦境画面
 tree_shade,0,木阴,树荫,3919,树木投下的阴影，常带斑驳光影
 eyewear_on_headwear,0,,头饰上的眼镜,3918,眼镜架在帽子等头饰上
 black_garter_belt,0,,黑色吊袜腰带,3914,系在腰间、用吊带固定袜子的黑色腰带
-kuromorimine_military_uniform,0,黑森峰制服,黑森峰女子学园军服,3913,《少女与战车》黑森峰女子学园的军服
+kuromorimine_military_uniform,0,黑森峰制服|黑森峰女子学园军服,黑森峰女子学园军装,3913,《少女与战车》黑森峰女子学园的军装
 red_helmet,0,,红色头盔,3912,保护头部的红色头盔
 spring_(season),0,春天,春季,3912,场景明显发生在春天的图
 vertical-striped_pantyhose,0,,垂直条纹的连裤袜,3911,带竖条纹的连裤袜
@@ -5128,7 +5128,7 @@ polo_shirt,0,翻领衬衫,马球衫,3847,带门襟和翻领的套头衫，通常
 through_clothes,0,,隔着衣服,3847,隔着衣物进行的性行为
 latex_gloves,0,,乳胶手套,3846,用乳胶制成的手套
 pet_play,0,petboy|宠物扮演游戏,宠物play,3845,一方扮演宠物的性癖玩法
-two-tone_ribbon,0,,双色丝带,3845,恰好由两种颜色构成的丝带
+two-tone_ribbon,0,双色丝带,双色缎带,3845,恰好由两种颜色构成的缎带
 energy_ball,0,光球,能量球,3844,由能量凝聚成的球体
 liquid,0,,液体,3841,无法明确辨认且不带性暗示的液体
 holding_tablet_pc,0,,手持平板电脑,3839,手中拿着平板电脑
@@ -5210,7 +5210,7 @@ pinstripe_jacket,0,,细条纹夹克,3754,细条纹图案的夹克
 green_fur,0,,绿色皮毛,3752,覆盖身体的绿色体毛
 whale,0,,鲸鱼,3752,大型海洋哺乳动物鲸，有水平尾鳍和头顶喷气孔
 naked_coat,0,naked_fur_coat|nude_coat,裸体且披着大衣,3751,大衣下不穿其他衣服，常见于露出狂
-sleeve_ribbon,0,,袖子丝带,3751,系在袖子上的丝带
+sleeve_ribbon,0,袖子丝带,袖子缎带,3751,系在袖子上的缎带
 suit_pants,0,dress_pants,西裤,3749,常与西装外套配套穿着的正装长裤
 onahole,0,人工阴道|artificial_vagina,飞机杯,3748,用于自慰的筒状成人玩具飞机杯
 baseball_(sport),0,棒球|野球|baseball,棒球（运动）,3747,两队各九人、以击球跑垒得分的棒球运动
@@ -5379,7 +5379,7 @@ blue_pajamas,0,,蓝色睡衣,3533,上下两件的蓝色睡衣套装
 armored_gloves,0,,装甲手套,3532,已废弃标签，改用护手、铆钉手套等具体标签
 sports_bikini,0,,运动比基尼,3532,上身类似运动内衣的比基尼
 ryona,0,女性受虐,猎奇虐待,3531,描绘女性遭受极度痛苦伤害的猎奇性虐待癖好
-grey_ribbon,0,,灰色丝带,3530,颜色为灰色的缎带
+grey_ribbon,0,灰色丝带,灰色缎带,3530,颜色为灰色的缎带
 blunt_tresses,0,,平剪发束,3528,剪齐的成束发绺，常以缎带系起
 spooning,0,侧位|侧躺体位|背面侧位,汤匙式侧卧相拥,3528,两人同向侧卧、一人贴另一人后背的姿势
 implied_futanari,0,,暗示扶她,3526,画面暗示角色是扶她但不确定
@@ -5421,7 +5421,7 @@ hollow_eyes,0,,空洞的眼睛,3490,眼睛呈漆黑空洞状
 pov_across_table,0,,隔桌视角,3490,观看者与角色隔着桌子对坐的视角
 unworn_boots,0,boots_removed,未穿的靴子,3489,画面里有但没人穿的靴子
 star_sticker,0,,星形贴纸,3488,裁剪成星形的贴纸
-orange_choker,0,,橙色颈链,3485,橙色的颈链，紧贴颈部佩戴
+orange_choker,0,橙色颈链,橙色项圈,3485,橙色的项圈，紧贴颈部佩戴
 black_hands,0,,黑色的手,3482,颜色与肤色不同、呈黑色的手
 column_lineup,0,多列排布,分栏角色排列,3482,多个角色肖像排列成行或列，常以分隔线或分栏区分
 prosthetic_leg,0,artificial_leg|义足,假腿,3482,替代缺失腿部的人造假腿
@@ -5569,7 +5569,7 @@ collared_vest,0,,翻领背心,3308,领口有翻领的马甲
 convenient_arm,0,,以手臂遮挡关键部位,3308,以手臂、手或手指遮挡关键部位
 treasure_chest,0,,宝箱,3306,装金币宝石的箱子，有时是宝箱怪
 long_beard,0,,长胡须,3303,长过肩膀的浓密胡须
-striped_hairband,0,,条纹发带,3302,带多条条纹的发带，只有两色时改用双色发带
+striped_hairband,0,条纹发带,条纹发箍,3302,带多条条纹的发箍，只有两色时改用双色发箍
 bath_yukata,0,温泉浴衣,温泉浴衣,3301,洗澡时穿的浴衣
 chocolate_bar,0,,巧克力板,3301,可掰成小块的大块巧克力板
 holding_drink_carton,0,,手持饮料纸盒,3301,手里拿着饮料纸盒
@@ -5849,7 +5849,7 @@ drum_set,0,drum_kit,架子鼓,2988,一人演奏的组合架子鼓
 ferris_wheel,0,観覧车,摩天轮,2988,游乐场中垂直旋转的观览车
 centaur,0,centaurfemale|半人马,人马,2986,上半身为人、下半身为马的半人马
 diving_suit,0,潜水服,潜水装,2986,在水下保护全身的潜水服
-yuigaoka_school_uniform,0,,结丘女子高中校服（LoveLive!）,2986,《LoveLive!Superstar!!》结丘女子高中的校服
+yuigaoka_school_uniform,0,,结丘女子高中校服（Love Live!）,2986,《Love Live! Superstar!!》结丘女子高中的校服
 novel_cover,0,,小说封面,2985,小说的封面页，不含内部插图
 pink_sky,0,,粉红色的天空,2985,画面中呈现粉色的天空
 setsubun,0,节分,节分习俗,2984,日本立春前一天的节分，有撒豆驱鬼习俗
@@ -5980,7 +5980,7 @@ screw,0,螺丝|螺子,螺丝钉,2855,用手或螺丝刀旋入固定的螺纹紧�
 food-themed_earrings,0,,以食品为主题的耳环,2854,食物造型的耳环
 black_eyeshadow,0,,黑色眼影,2853,涂在眼睑上的黑色眼影
 extra_mouth,0,multiple_mouths|复口,有多张嘴巴,2853,角色身上有一个以上的嘴
-holding_creature,0,,手持生物,2852,手持生物
+holding_creature,0,,手持生物,2852,手中抱持或托起动物、魔物等非人类生物
 crescent_facial_mark,0,,新月形面部纹,2851,新月形状的面部纹样或刺青
 green_sweater_vest,0,,绿色毛衣背心,2851,绿色的毛衣背心
 costume,0,换装,服装,2850,已废弃，改用动物装、圣诞装等具体服装标签
@@ -6080,7 +6080,7 @@ you're_doing_it_wrong,0,做错了,使用方法错误,2768,把简单动作做得�
 hand_focus,0,hands_focus|手部特写,手部特写,2765,以角色手部为主角的图
 spiked_tail,0,,带刺的尾巴,2765,长有尖刺的尾巴
 thread,0,threads,缝纫线,2765,用于缝纫、刺绣或编织的细长纤维线
-harvin,0,哈宾族|哈维恩族,矮人族,2764,碧蓝幻想中矮小尖耳的种族
+harvin,0,哈宾族|哈维恩族,哈文族,2764,碧蓝幻想中矮小尖耳的种族
 mechanical_pencil,0,自动铅笔,自动铅笔,2764,按动顶部即可推出笔芯的铅笔
 trash_bag,0,garbage_bag|garbage_bags|rubbish_bag|rubbish_bags|trash_bags|waste_bag|waste_bags,垃圾袋,2763,用来装垃圾的袋子
 shards,0,欠片|破片,碎片,2762,破碎后边缘锋利的玻璃、水晶等小片
@@ -6183,7 +6183,7 @@ holding_ofuda,0,,手持御札,2663,手指夹着御札，常见于阴阳师或巫
 two-tone_coat,0,双色外套,两色外套,2663,恰好由两种颜色构成的外套
 accidental_exposure,0,意外走光,意外暴露,2662,角色无意间暴露身体的意外走光
 cleaning,0,扫除|清扫,打扫,2660,正在打扫或清洁某物
-hatsune_miku_(cosplay),0,,初音未来（角色扮演）,2660,扮演Vocaloid歌手初音未来的cosplay
+hatsune_miku_(cosplay),0,,初音未来（角色扮演）,2660,VOCALOID歌手初音未来的角色扮演
 soup,0,,汤,2660,以肉、蔬菜等煮成的温热液状食物
 hand_net,0,,手抄网,2658,带手柄和网兜的抄网，柄长因用途而异
 untied,0,,解开的衣物,2658,泛指系带被解开的含糊标签，宜用更具体标签
@@ -6259,7 +6259,7 @@ eagle,0,,雕,2590,视野锐利、翼展宽广的大型猛禽
 goat_boy,0,,山羊男孩,2590,具有山羊特征的男孩
 black_sky,0,,黑色的天空,2589,几乎看不到星星的漆黑天空
 polka_dot_bra,0,polka-dot_bra|波点胸罩,圆斑胸罩,2589,带圆点图案的胸罩
-naranja_academy_school_uniform,0,naranja_academy_uniform,橘子学园校服,2588,宝可梦朱中橘子学园的校服
+naranja_academy_school_uniform,0,naranja_academy_uniform|橘子学园校服,橘子学院校服,2588,宝可梦朱中橘子学院的校服
 arms_between_legs,0,手在两腿间,双腿之间的手臂,2587,手臂置于双腿之间或夹在腿中的姿势
 extra,0,,未分类角色,2587,需要进一步识别并建立具体角色标签的角色
 utensil_in_mouth,0,fork_in_mouth|spoon_in_mouth,嘴里的餐具,2584,嘴里含着叉子或勺子
@@ -6577,7 +6577,7 @@ two-sided_headwear,0,,双面头饰,2334,内外面颜色或花纹不同的头饰
 bamboo_steamer,0,蒸篭,蒸笼,2333,蒸点心用的竹蒸笼
 mouth_pull,0,,拉开嘴巴,2333,用手拉开自己或他人的嘴巴
 white_arm_warmers,0,,白色袖套,2333,白色的手臂保暖套
-overcoat,0,greatcoat,大衣,2332,穿在夹克外御寒的长款厚重外套
+overcoat,0,greatcoat|大衣,长款大衣,2332,穿在夹克外御寒的长款厚重外套
 jellyfish_cut,0,,水母头,2331,上圆下长、形似水母的发型
 lower_eyelashes_only,0,,明显的下睫毛,2330,下睫毛特别明显或夸张的眼部表现
 race_vehicle,0,,竞速载具,2330,为竞速设计的载具，含车、摩托、艇、机
@@ -6729,7 +6729,7 @@ levitation,0,空中浮扬|空中浮游,悬浮,2233,用超自然力量使物体�
 hourglass,0,砂时计,沙漏,2232,用沙流计时、两球玻璃相连的沙漏
 torn_panties,0,ripped_panties,破损的内裤,2232,明显被撕破的内裤，可穿着或已脱下
 chaldea_logo,0,,迦勒底徽标,2231,迦勒底安保机构的标志
-long_ribbon,0,,长丝带,2230,特别长而直的丝带
+long_ribbon,0,长丝带,长缎带,2230,特别长而直的缎带
 sleeveless_bodysuit,0,无袖连体衣,无袖紧身衣裤,2230,没有袖子的紧身连体衣
 playstation_controller,0,,PlayStation控制器,2229,自1994年起用于PlayStation系列的手柄
 slashing,0,slash,挥砍,2229,挥动带刃武器砍击，常留下斩击轨迹
@@ -6906,7 +6906,7 @@ tentacles_under_clothes,0,,触手伸进衣服里,2121,触手伸入角色衣物�
 void_face,0,,空白脸,2121,面部几乎无细节、近似空白的角色
 undead,0,不死族,亡灵,2120,已死却如活物行动的存在，如幽灵、僵尸、吸血鬼
 like_and_retweet,0,,点赞和转发,2119,推特点赞与转发的功能图标
-studded_choker,0,,铆钉颈链,2119,镶有金属铆钉的颈部项圈
+studded_choker,0,铆钉颈链,铆钉项圈,2119,镶有金属铆钉的颈部项圈
 pink_outline,0,,粉红色轮廓,2118,角色或物体外的粉色轮廓线
 mole_on_shoulder,0,,肩上痣,2117,肩膀皮肤上长的痣
 climbing,0,,攀爬,2116,手脚并用向上攀爬
@@ -6937,7 +6937,7 @@ bartender,0,调酒师,酒保,2101,在酒吧调制并供应酒类的酒保
 brown_collar,0,,棕色颈圈,2101,独立佩戴的棕色颈圈，不指衣服自带衣领或分离式衬衫领
 bishamonten's_pagoda,0,jeweled_pagoda,毗沙门天宝塔,2099,《东方Project》中寅丸星持有的宝塔
 blood_on_leg,0,bloody_leg,腿上的血,2099,腿部表面沾有血迹
-gigantic_penis,0,超根,巨大的阴茎,2099,与躯干相当、极其夸张的巨大阴茎
+gigantic_penis,0,超根,超巨大阴茎,2099,与躯干相当、极其夸张的巨大阴茎
 orange_cape,0,,橙色披风,2099,橙色的披风，披在肩背的短外衣
 saddle,0,,马鞍,2099,放在马背或车辆上供人骑坐的座
 weibo_username,0,,微博用户名,2099,画师加在图上、作为水印的微博用户名
@@ -6993,7 +6993,7 @@ white_pajamas,0,,白色睡衣,2070,睡觉时穿的白色上下身分体套装
 \n/,0,rock_on_(gesture)|sign_of_the_horns,\n/,2069,食指与小指伸出、拇指压住中间的摇滚手势
 green_border,0,,绿色边框,2069,图片四周的绿色边框
 juxtaposition,0,,并置,2069,同一角色在照片或录像中与另一情境并置对比
-vocaloid_append,0,append,Vocaloid Append服装,2069,Vocaloid角色的Append版替换服装
+vocaloid_append,0,append,VOCALOID Append服装,2069,VOCALOID角色的Append版替换服装
 messy,0,,凌乱（消歧义）,2066,指向凌乱头发、房间、进食等标签的消歧义标签
 bandolier,0,弹带|弾帯,子弹带,2064,斜挂肩胸、用于插子弹的弹带
 red_butterfly,0,,红色蝴蝶,2064,翅膀为红色的蝴蝶
@@ -7030,7 +7030,7 @@ eldritch_abomination,0,,不可名状的怪物,2051,违反常理、令人发狂�
 bicorne,0,bicorne_hat|二角帽子|双角帽,双角帽,2050,帽檐向上翻成两个角的双角帽
 red_suit,0,,红色西装,2050,上衣与裤子配套的红色西服
 screwdriver,0,screw_driver,螺丝刀,2047,用于旋紧或松开螺丝的手工具
-tapir_tail,0,,貘尾,2047,貘一样的尾巴，常见于多利米·斯威特
+tapir_tail,0,,貘尾,2047,貘一样的尾巴，常见于哆来咪·苏伊特
 donation_box,0,saisen-bako|赛銭|赛銭箱,赛钱箱,2046,神社等处收集香火钱的箱子
 aurora,0,aurora_borealis|northern_lights|北极光|南极光,极光,2045,高纬度夜空出现的极光
 barbed_wire,0,razor_wire|有刺铁线,铁丝网,2045,钢制、沿丝间隔带尖刺的铁丝网
@@ -7039,7 +7039,7 @@ under_tree,0,,树下,2045,位于树下的角色，站立坐卧均可
 chest_guard,0,,护胸,2044,只护住上胸的护甲
 cross-laced_slit,0,,交叉系带开衩,2044,一端开口的开衩处交叉系带
 untying,0,,解开系带,2044,正在解开缎带或系带扣件的动作
-vibrator_in_thighhighs,0,大腿袜里的震动器,大腿袜里的振动器或遥控器,2044,塞在过膝袜里防止滑落的振动器或遥控器
+vibrator_in_thighhighs,0,大腿袜里的震动器|大腿袜里的振动器或遥控器,过膝袜里的振动器或遥控器,2044,塞在过膝袜里防止滑落的振动器或遥控器
 yellow_pantyhose,0,,黄色连裤袜,2042,包裹双腿与脚部、连至腰部的黄色薄袜
 drawn_whiskers,0,,画出的动物胡须,2041,在脸上画出的动物胡须
 hologram,0,全息投影|立体映像,全息影像,2040,悬浮在空中呈现的立体影像
@@ -7374,7 +7374,7 @@ single_knee_pad,0,,单侧护膝,1864,只戴在一侧膝盖上的护膝
 soccer,0,football|足球|蹴球,足球运动,1864,两队各十一人、以射门得分的足球运动
 war,0,戦争,战争,1862,国家或武装集团之间大规模的武装冲突
 latex_legwear,0,,乳胶腿袜,1861,用乳胶制成的过膝袜、连裤袜或紧身裤
-mash_kyrielight_(dangerous_beast)_(cosplay),0,,玛修·基列莱特（危险野兽）（角色扮演）,1861,扮演《FGO》玛修危险野兽造型的角色扮演
+mash_kyrielight_(dangerous_beast)_(cosplay),0,,玛修·基列莱特（危险野兽）（角色扮演）,1861,《FGO》玛修危险野兽造型的角色扮演
 martial_arts_belt,0,,武术腰带,1860,道服上系的武术腰带
 zero_gravity,0,反重力|微小重力|无重力|无重量状态,零重力,1859,人物或物体处于失重漂浮的状态
 doily,0,,蕾丝垫,1858,圆形的蕾丝装饰垫
@@ -7424,7 +7424,7 @@ pinstripe_suit,0,,细条纹西服,1834,带细条纹图案的西服套装
 pushing,0,push,推搡,1834,用力推动重物或推开他人
 puff_and_slash_sleeves,0,,开缝泡泡袖,1833,开缝露出内层衣料的泡泡袖
 spaghetti,0,,意大利面,1833,细长圆柱形的意大利面条
-two-finger_salute,0,,两指敬礼,1833,拇指与食指中指并拢举到头侧的敬礼手势
+two-finger_salute,0,,两指敬礼,1833,食指与中指并拢举到额侧的敬礼手势
 gingham_clothes,0,,格纹服装,1832,有纵横条纹交织形成深浅方格的维希格衣物，与普通格子纹或棋盘格区分
 urban,0,,城市的,1832,强调大城市人工景观的都市场景
 holding_toothbrush,0,,拿着牙刷,1831,手里握着牙刷，可正在刷牙
@@ -7462,7 +7462,7 @@ oda_uri,0,织田木瓜|织田瓜,织田木瓜（织田氏家纹）,1814,织田�
 sauna,0,,桑拿,1814,提供干热或湿热蒸汽浴的小房间
 food_on_breasts,0,,乳房上的食物,1813,放在乳房上的食物
 back-seamed_legwear,0,,后缝线腿袜,1811,腿后带一条竖直缝线的袜类
-blake_bloom_(wuthering_waves),0,黑花,布莱克花（鸣潮）,1811,《鸣潮》中黑海岸成员佩戴的黑色花朵
+blake_bloom_(wuthering_waves),0,黑花,黑花（鸣潮）,1811,《鸣潮》中黑海岸成员佩戴的黑色花朵
 leaf_hat_ornament,0,hat_leaf,叶帽装饰,1811,叶子形状的帽子装饰
 double_vertical_stripe,0,,双竖条纹,1810,衣服上两条平行的竖条纹
 licking_foot,0,舔舐脚部,舔脚,1809,舔对方脚部的动作，常见于恋足题材
@@ -7484,7 +7484,7 @@ hogwarts_school_uniform,0,霍格沃兹校服,霍格沃茨校服,1804,霍格沃�
 shirt_overhang,0,乳帘,衬衫悬垂,1804,衬衫宽松地垂在胸前与腹部
 super_saiyan_4,0,,超级赛亚人4,1804,《龙珠GT》中控制黄金巨猿后获得、覆红毛的形态
 hand_over_eye,0,,手遮眼睛,1803,手放在自己眼睛上方
-alice_(alice_in_wonderland)_(cosplay),0,,爱丽丝（爱丽丝梦游仙境）（角色扮演）,1802,扮演爱丽丝梦游仙境爱丽丝的角色扮演
+alice_(alice_in_wonderland)_(cosplay),0,,爱丽丝（爱丽丝梦游仙境）（角色扮演）,1802,爱丽丝梦游仙境爱丽丝的角色扮演
 peony_(flower),0,牡丹,牡丹（花）,1802,花大而艳丽的芍药科观赏植物牡丹
 single_bare_leg,0,,单腿裸露,1802,一条腿无任何袜子或衣物遮盖，另一条腿被遮盖
 two-sided_cloak,0,,双面斗篷,1802,内外面颜色或花纹不同的披风
@@ -8004,7 +8004,7 @@ underwear_writing,0,,内衣上的文字,1547,内裤或运动内衣松紧带上�
 airship,0,airships|flying_ship|空中戦舰|空中舰|飞空船|飞空艇,奇幻飞空艇,1546,奇幻或科幻作品中形似船只的飞行器
 floating_neckwear,0,floating_bowtie|floating_neck_ribbon|floating_necktie,悬浮的颈部饰品,1546,飘起或悬空的围巾等颈部饰品
 fur_choker,0,,毛皮项圈,1546,整体由毛皮制成的项圈
-keizoku_military_uniform,0,,继续高中军服,1546,《少女与战车》继续高中的战车道军服
+keizoku_military_uniform,0,继续高中军服,继续高中军装,1546,《少女与战车》继续高中的战车道军装
 pilot,0,,驾驶员,1546,操纵飞机、航天器或机甲的人
 vanishing_point,0,消失点,消失点,1546,线条朝一个或多个消失点汇聚的透视
 whiskey,0,whisky,威士忌酒,1546,以发酵谷物蒸馏并在木桶中陈酿的威士忌
@@ -8087,7 +8087,7 @@ knives_between_fingers,0,,手指之间的刀,1514,在手指间夹着多把刀
 very_long_tongue,0,,舌头很长,1514,长度不短于脸部高度的舌头
 kikumon,0,,菊纹,1513,日本皇室使用的十六瓣菊纹
 menu_board,0,,菜单板,1512,立在店门口的菜单招牌，手写时常与黑板重合
-plaid_ribbon,0,,格纹丝带,1512,带格纹图案的丝带
+plaid_ribbon,0,格纹丝带,格纹缎带,1512,带格纹图案的缎带
 blade,0,,刀刃,1511,已废弃，请改用更具体的武器标签
 creature_on_head,0,,头顶上的生物,1511,生物趴在角色头顶
 lifeguard,0,,救生员,1511,在泳池或海滩负责安全的人员
@@ -8344,7 +8344,7 @@ shrugging,0,耸肩,耸耸肩,1410,抬起肩膀表示不知情或无所谓
 rising_sun_flag,0,rising_sun,旭日旗,1409,日本旭日旗，包括旧日军使用的旗帜及现今海上自卫队舰旗
 yellow_visor_cap,0,,黄色遮阳帽,1409,带帽檐和额前遮板的黄色遮阳帽
 moth_girl,0,蛾娘,飞蛾女孩,1408,具有飞蛾特征的兽娘，常被灯光吸引
-polka_dot_ribbon,0,,圆点丝带,1408,带圆点图案的丝带
+polka_dot_ribbon,0,圆点丝带,圆点缎带,1408,带圆点图案的缎带
 dressing_another,0,,帮他人穿衣,1406,帮他人穿衣整理衣物
 murder,0,杀人|杀人鬼|谋杀犯,谋杀,1406,出于恶意非法杀害他人的行为
 ahoge_wag,0,,呆毛摆动,1405,呆毛像狗尾一样摆动
@@ -8391,7 +8391,7 @@ gothic_punk,0,,哥特朋克,1393,源自朋克与哥特、与视觉系相关的�
 soft_serve,0,软冰淇淋,软冰淇淋,1393,机器挤出、呈螺旋状的软冰淇淋
 back_ribbon,0,,背后缎带,1392,系在背后的长飘带
 dilation_tape,0,,扩张胶带,1392,用于拉开阴唇的胶带
-joestar_birthmark,0,星形胎记,乔斯达胎记,1392,JOJO中乔斯达家族颈部的星形胎记
+joestar_birthmark,0,星形胎记,乔斯达胎记,1392,《JOJO的奇妙冒险》中乔斯达家族成员左肩后部的星形胎记
 orange_apron,0,,橙色围裙,1392,橙色的围裙，多用于厨房或家务
 black_hole,0,,黑洞,1391,连光也无法逃逸的黑洞
 webbed_hands,0,,蹼手,1391,指间由皮肤相连成蹼的手，多见于人鱼等水生角色
@@ -8781,7 +8781,7 @@ block_heels,0,,粗跟鞋,1257,鞋跟粗厚不收缩的粗跟鞋
 dark_room,0,,暗室,1257,没有光或光线极暗的房间
 riding_animal,0,,骑动物,1257,骑在除马以外的动物背上
 tea_set,0,,茶具,1257,包含茶壶、茶杯、茶碟和托盘的成套茶具
-luna_nova_school_uniform,0,,露娜诺瓦魔法学校校服,1256,小魔女学园露娜诺瓦魔法学校的校服
+luna_nova_school_uniform,0,,露娜诺瓦魔法学校校服,1256,《小魔女学园》露娜诺瓦魔法学校的校服
 penis_to_breast,0,penis_to_nipple|贴在胸部的阴茎,阴茎蹭着乳房,1256,阴茎戳着或蹭着乳头、乳房
 smartphone_case,0,,手机壳,1256,套在智能手机外面的保护壳
 widow's_peak,0,富士额|美人尖,美人尖,1256,额头正中发际线呈V形下凹的美人尖
@@ -8801,7 +8801,7 @@ holding_chainsaw,0,,握住电锯,1252,手里握着电锯
 joy-con,0,,Joy-Con,1251,任天堂Switch的可拆分无线手柄
 striped_hat,0,,条纹帽,1251,带条纹图案的帽子
 tokisadame_school_uniform,0,,时定高校校服,1251,《日常》时定高中的学生校服
-2b_(nier:automata)_(cosplay),0,,2B（尼尔：机械纪元）（角色扮演）,1250,扮演尼尔：机械纪元中2B的角色扮演
+2b_(nier:automata)_(cosplay),0,,2B（尼尔：机械纪元）（角色扮演）,1250,尼尔：机械纪元中2B的角色扮演
 cock_ring,0,penis_ring|阴茎环,锁阳环,1250,套在阴茎根部维持勃起的环
 micro_bra,0,微型胸罩,微胸罩,1250,极小、只遮住乳头的胸罩
 black_headdress,0,,黑色头饰,1249,覆盖头顶的黑色复杂头饰
@@ -9110,7 +9110,7 @@ floating_skull,0,flying_skull,漂浮的头骨,1165,悬空漂浮、可能还活�
 front-hook_bra,0,,前钩胸罩,1165,在双乳间用挂钩扣合的前开胸罩
 furisode_sleeves,0,,振袖袖子,1165,附于非振袖衣物上的垂长振袖式袖子
 towel_around_waist,0,,腰部毛巾,1165,毛巾缠绕在腰间
-anzio_military_uniform,0,,安齐奥军服,1164,少女与战车安齐奥高中的军服
+anzio_military_uniform,0,安齐奥军服,安齐奥军装,1164,少女与战车安齐奥高中的军装
 game_development_department_(blue_archive),0,,游戏开发部（蔚蓝档案）,1164,游戏开发部全体成员同等突出时使用；后加入的 Kei 为例外
 high-visibility_clothing,0,,高可视警示服,1164,带反光条的高可视安全服装
 on_stairs,0,在台阶上,在楼梯上,1164,角色位于楼梯上
@@ -9185,7 +9185,7 @@ grabbing_another's_ear,0,ear_grab|ear_pull,抓住他人耳朵,1145,抓住或拉�
 purple_headband,0,,紫色头带,1145,紫色头带，横过额头束住头发
 stuffed_sheep,0,,绵羊玩偶,1145,绵羊形状的毛绒玩具
 whip_marks,0,whipmarks|鞭迹,鞭痕,1145,被鞭打后留在皮肤上的鞭痕
-azumanga_daioh's_school_uniform,0,,《阿滋漫画大王》校服,1144,《阿滋漫画大王》中无名高中的校服
+azumanga_daioh's_school_uniform,0,,《阿兹漫画大王》校服,1144,《阿兹漫画大王》中无名高中的校服
 brown-tinted_eyewear,0,,棕色镜片眼镜,1144,棕色有色镜片眼镜
 paint_on_body,0,,身上沾有颜料,1144,身上溅到或抹上颜料
 floating_sword,0,floating_swords|flying_sword,悬浮剑,1143,无外力支撑自行漂浮的剑
@@ -9193,7 +9193,7 @@ hanami,0,cherry_blossom_viewing|flower_viewing|ohanami|梅见|花见|赏樱,花�
 holding_paddle,0,,握住短桨,1143,手握船用的短桨
 holding_pastry_bag,0,,手持裱花袋,1143,手里拿着裱花袋
 in_water,0,,在水里,1143,含义宽泛的在水标签，应用更具体的子标签
-anakt_garden_uniform,0,Alien Stage制服|异形舞台制服,阿纳克特花园制服,1143,《Alien Stage》中阿纳克特花园设施内角色所穿的白色制服与项圈
+anakt_garden_uniform,0,Alien Stage制服|异形舞台制服,阿纳克特花园制服,1143,《异形舞台》中阿纳克特花园设施内角色所穿的白色制服与项圈
 black_vs_white,0,白与黑|黑与白,黑白对立,1142,黑与白对立的构图，常象征善恶
 mtu_virus,0,,Mtu风格裙底,1142,模仿画师Mtu双层裙底构图风格的作品
 spoken_zzz,0,,气泡里的zzz,1142,气泡里表示睡觉的「zzz」
@@ -9339,7 +9339,7 @@ baseball_jersey,0,,棒球球衣,1106,棒球选手比赛时穿的球衣
 gigantamax,0,,超极巨化,1106,《宝可梦》剑盾中的超极巨化机制
 grabbing_another's_face,0,face_grab,抓住他人的脸,1106,用手抓住他人的脸
 iridescent,0,玉虫色|镭射,虹彩,1106,随观察角度变化颜色的表面
-puritan_collar,0,,清教徒领,1106,垂挂在锁骨上方、不覆盖肩部的大领
+puritan_collar,0,,清教徒领,1106,宽大平展、方角裁剪并覆盖锁骨与肩部的大翻领
 sailor_lapels,0,セーラーラペル,水手领翻领,1105,将外套前襟翻领与背部大方水手领融为一体的衣领设计
 fading,0,消逝,逐渐消失,1105,角色身体逐渐透明淡出消失
 fern,0,羊歯,蕨类,1105,无花无种、靠孢子繁殖的蕨类植物
@@ -9348,7 +9348,7 @@ transparent_border,0,,透明边框,1105,带透明或半透明边框的图像
 vertical-striped_vest,0,,垂直条纹背心,1105,带竖条纹的马甲
 wok,0,中华锅|炒锅,炒锅,1105,圆底的中式炒锅，用于翻炒等烹饪
 bralines,0,胸罩轮廓,衣物显露胸罩轮廓,1104,衣服上勒出的胸罩轮廓
-dream_soul,0,,梦想的灵魂,1104,常与多瑞米相伴的粉色黏块
+dream_soul,0,,梦想的灵魂,1104,常与哆来咪·苏伊特相伴的粉色黏块
 imperial_japanese_army,0,大日本帝国陆军|帝国陆军|日本军|日本陆军,大日本帝国陆军,1104,1871至1945年大日本帝国的陆军
 menacing_(jojo),0,gogogogo,ゴゴゴ（JOJO的奇妙冒险）,1104,《JOJO的奇妙冒险》中表示危险或威压的ゴゴゴ拟声效果
 robot_boy,0,,机器人男孩,1104,外形明显是机械的男性人形机器人
@@ -9377,7 +9377,7 @@ sukusuku_hakutaku,0,,Sukusuku白泽,1098,upg创作的东方Project慧音可爱�
 tengu_mask,0,天狗面,天狗面具,1097,长鼻或鸟喙、表情严厉的天狗面具，常涂成红色
 armored_skirt,0,,装甲裙,1096,带装甲片或全金属的裙子
 blue_bandeau,0,,蓝色抹胸,1096,遮住胸部的蓝色条状无肩带内衣
-checkered_ribbon,0,,方格丝带,1096,带方格图案的丝带
+checkered_ribbon,0,方格丝带,方格缎带,1096,带方格图案的缎带
 wireless_earphones,0,,无线耳机,1096,通过蓝牙等无线连接的耳机
 cleaning_rag,0,dustcloth|rag,抹布,1095,用于擦拭清洁的抹布
 masu,0,,方木杯,1095,日本方木盒，原用于量米，现多用来喝清酒
@@ -9537,7 +9537,7 @@ lace-trimmed_collar,0,,蕾丝饰边领,1054,带蕾丝边的衣领
 other_with_female,0,,其他角色与女性,1054,女性与性别气质中性角色之间的浪漫或性描写
 print_sarong,0,,印花纱笼,1054,印有图案的纱笼
 ruining_the_glorious_moment,0,,破坏他人的高光时刻,1054,破坏他人最精彩时刻的行为
-tacet_discord_(wuthering_waves),0,,无音残象（鸣潮）,1054,鸣潮中由混沌频率能量构成的非人敌人
+tacet_discord_(wuthering_waves),0,,残象（鸣潮）,1054,鸣潮中由混沌频率能量构成的非人敌人
 cyrillic,0,,西里尔字母,1053,西里尔字母，供多种斯拉夫语、突厥语和伊朗语族语言使用
 rainbow_background,0,彩虹色背景,彩虹背景,1053,以彩虹渐变作背景的图
 smegma,0,,包皮垢,1053,包皮下积存的白色污垢
@@ -9555,7 +9555,7 @@ seisho_music_academy_school_uniform,0,seishou_music_academy_uniform,圣翔音乐
 bruised_eye,0,black_eye_(injury),眼眶淤青,1050,眼周淤血发青，常肿到睁不开眼
 folded_clothes,0,,折叠的衣服,1050,叠放整齐的衣物
 kousaka_kirino's_school_uniform,0,,高坂桐乃的校服（我的妹妹哪有这么可爱）,1050,高坂桐乃所穿中学的水手服
-amestris_military_uniform,0,,亚美斯特里斯军服,1049,钢之炼金术师亚美斯特里斯国的军服
+amestris_military_uniform,0,亚美斯特里斯军服,亚美斯特里斯军装,1049,钢之炼金术师亚美斯特里斯国的军装
 asahi_breweries,0,asahi_(beer),朝日啤酒,1049,日本四大啤酒品牌之一的朝日啤酒
 banana_peel,0,,香蕉皮,1049,香蕉的黄色外皮，常见踩到滑倒的梗
 pink_pubic_hair,0,,粉红色的阴毛,1049,阴部生长的粉色阴毛
@@ -9621,7 +9621,7 @@ cuntboy,0,,具阴道的无阴茎男性,1036,具有阴道、没有阴茎与睾丸
 diving,0,,潜水,1036,潜入水中或在水下游动
 hyena_girl,0,,鬣狗女孩,1036,带鬣狗耳、尾巴和斑点等特征的女性角色
 mosin-nagant,0,,莫辛纳甘,1036,俄国莫辛-纳甘栓动步枪
-sounding,0,男性尿道插入,尿道插入,1036,将物体插入男性尿道的行为
+sounding,0,尿道插入,男性尿道插入,1036,将物体插入男性尿道的行为
 walker_(robot),0,imperialwalker,步行机（机器人）,1036,靠腿行走的双足或多足非人形机器或机甲
 weapon_tassel,0,pommel_tassel,武器流苏,1036,系在武器上的装饰性流苏，多见于剑柄
 yamabuki_high_school_uniform,0,yamabuki_school_uniform,山吹高中校服,1036,《向阳素描》山吹高中的校服
@@ -9821,7 +9821,7 @@ misaki_high_school_uniform,0,御崎高校,御崎高中校服,990,《灼眼的夏
 penis_on_stomach,0,腹部上的阴茎,阴茎在肚子上,990,阴茎搁在他人肚子上
 stahlhelm,0,,德式钢盔,990,一战二战德军使用的钢盔
 curved_horns,0,,弯角,989,像水牛角那样朝一个方向弯曲的角
-dusk_ball,0,dark_ball,黑暗球,989,宝可梦的黄昏球
+dusk_ball,0,dark_ball,黑暗球,989,宝可梦的黑暗球
 en_pointe,0,,足尖站立,989,芭蕾中用脚尖站立
 fairy_kei,0,fairykei|粉彩系,妖精系时尚,989,受梦幻可爱风影响的日系时尚，源自80年代儿童文化
 flintlock,0,,燧发枪,989,以燧石击打钢片点火的老式枪械机制
@@ -10225,7 +10225,7 @@ bird_hat_ornament,0,,鸟形帽饰,901,鸟形状的帽子装饰
 black_tunic,0,,黑色束腰外衣,901,黑色的束腰上衣
 butterfly_hat_ornament,0,,蝴蝶帽饰,901,蝴蝶形状的帽子装饰
 fanning_face,0,面部扇风,扇脸降温,901,给脸部扇风降温
-middle_w,0,,中间w,901,只伸出食指、中指和无名指形成的W形手势
+middle_w,0,中间w,W形手势,901,只伸出食指、中指和无名指形成的W形手势
 plant_focus,0,,植物聚焦,901,以植物为主要表现对象的作品
 signpost,0,道标,指路牌,901,标出方向与距离的立柱式指路牌，可有多个指示牌
 vodka,0,,伏特加,901,东欧起源的烈性蒸馏酒伏特加
@@ -10242,7 +10242,7 @@ dog_hair_ornament,0,,狗发饰,898,狗脸或小狗形状的发饰
 foodgasm,0,,美食高潮,898,吃到美味食物时陶醉的表情
 narrow_hips,0,,窄胯,898,与身体其余部分相比髋部极窄或完全平直
 partially_open_shirt,0,,半开的衬衫,898,纽扣没扣全、部分敞开的衬衫
-silver_hairband,0,,银发带,898,银制发箍，与额前头冠、王冠状头饰不同
+silver_hairband,0,银发带,银发箍,898,银制发箍，与额前头冠、王冠状头饰不同
 flat_chest_grab,0,flat_grab,抓平胸,897,抓住平胸角色的胸部
 golden_arms,0,,黄金手臂,897,黄金制成的手臂，如磷叶石的双臂
 heart_wand,0,,心形魔杖,897,顶端带心形的魔杖
@@ -10308,7 +10308,7 @@ ankleband,0,,脚踝环带,887,戴在脚踝上的环带或绑带
 chaotic_scene,0,,混乱场景,887,同时发生许多事件的热闹混乱场景
 grabbing_another's_hand,0,,抓住他人的手,887,用手握住另一个人的手
 hololive_summer_2023_swimsuit,0,hololivesummer2023,hololive2023夏日泳装,887,hololive Summer 2023活动的官方分层比基尼泳装
-long_eyebrows,0,,长眉毛,887,长过额头的眉毛
+long_eyebrows,0,,长眉毛,887,明显超出常规比例、向外延伸至太阳穴或脸侧的超长眉毛
 sobbing,0,号泣|哭嚎,嚎啕大哭,887,放声痛哭、比普通哭泣更激烈的样子
 training_corps_(emblem),0,,训练兵团徽章,887,《进击的巨人》训练兵团的双剑盾牌徽章
 boxing_ring,0,拳击台,拳击台,886,四角围绳的拳击台
@@ -10418,7 +10418,7 @@ gold_jewelry,0,,金色首饰,865,黄金制成的首饰
 hinamatsuri,0,,女儿节,865,3月3日摆放雏人偶的女儿节
 humanoid_and_humanization,0,furry_and_humanization,拟人角色与人化形象同框,865,兽形或机器人角色与其人化形象同框出现
 shorts_aside,0,,拨开短裤,865,把短裤拨到一旁露出下体的样子
-tsab_ground_military_uniform,0,,时空管理局军服,865,魔法少女奈叶中时空管理局地面部队制服
+tsab_ground_military_uniform,0,时空管理局军服,时空管理局军装,865,魔法少女奈叶中时空管理局地面部队制服
 zipper_skirt,0,,拉链裙,865,带有拉链、方便穿脱的裙子
 jackal_boy,0,,胡狼男孩,864,有胡狼耳朵或尾巴特征的男孩
 monocle_chain,0,,单片眼镜链,864,连接单片眼镜与衣物以防跌落的链子或细绳
@@ -10689,7 +10689,7 @@ singlet,0,,摔跤连体紧身衣,819,摔跤等运动穿的单件紧身无袖连�
 torn_bikini,0,ripped_bikini,撕裂比基尼,819,被撕破的比基尼
 whale_hat,0,,鲸鱼帽,819,鲸鱼造型的动物帽
 glass_writing,0,window_writing,玻璃上写字,818,用手指在起雾的玻璃或镜面上写字
-ice_skating,0,滑冰,溜冰,818,穿冰刀在冰面滑行，可娱乐也可作冰球等运动
+ice_skating,0,溜冰,滑冰,818,穿冰刀在冰面滑行，可娱乐也可作冰球等运动
 o-ring_panties,0,,O形圈内裤,818,用O形环连接、通常在两侧的内裤
 orchid,0,兰（植物）,兰花,818,兰科植物，种类极多、外形差异很大的花卉
 panties_over_garter_belt,0,,吊袜带上的内裤,818,把内裤穿在吊袜带外面
@@ -10700,7 +10700,7 @@ energy_weapon,0,,能量武器,817,定向发射能量毁伤目标的武器
 koinobori,0,carp_streamer|koi_streamer,鲤鱼旗,817,儿童节悬挂的鲤鱼旗
 nico_nico_nii,0,,妮可妮可妮,817,《Love Live!》矢泽妮可的招牌台词与手势
 puzzle,0,,拼图,817,拼图、魔方等各类益智解谜玩具
-scar_across_eyebrow,0,scar_through_eyebrow,眉毛上伤疤,817,位于眉毛处的横向伤疤
+scar_across_eyebrow,0,scar_through_eyebrow,眉毛上伤疤,817,纵向或斜向穿过眉毛的伤疤
 wide_face,0,wideface,宽脸,817,把角色脸部夸张拉宽的画法
 claw_foot_bathtub,0,,爪脚浴缸,816,底部有兽爪形脚的可移动浴缸
 queen_(playing_card),0,,皇后（扑克牌）,816,扑克牌中的Q皇后
@@ -10768,7 +10768,7 @@ ave_mujica_(bang_dream!),0,ave_mujica|avemujica,Ave Mujica（BanG Dream!）,806,
 grey_lips,0,grey_lipstick|灰嘴唇|灰色口红|灰色嘴唇,灰色的嘴唇,806,嘴唇呈灰色，多用于病态或非人角色
 pokefication,0,pokefied,宝可梦化,806,把角色变成宝可梦的创作，通常属于动物化或拟兽化
 rooster,0,雄鶏,公鸡,806,成年的雄性鸡，常象征报晓
-hashitsuki_nata,0,hashinata|nose_hatchet,柴刀,805,带柄的宽刃柴刀，常为病娇角色的武器
+hashitsuki_nata,0,hashinata|nose_hatchet|柴刀,带柄柴刀,805,带柄的宽刃柴刀，常为病娇角色的武器
 orange_eyeshadow,0,,橙色眼影,805,涂在眼睑的橙色眼影
 pansy,0,,三色堇,805,五片花瓣、色彩丰富的园艺花卉三色堇
 pilot_helmet,0,,飞行员头盔,805,飞行员或机组人员佩戴的现代飞行头盔
@@ -10904,7 +10904,7 @@ pointing_to_the_side,0,,指向侧面,781,通常用食指指向左侧或右侧
 digital_thermometer,0,,数字温度计,780,以数字显示读数的温度计
 electro_symbol_(genshin_impact),0,,雷元素符号（原神）,780,原神中代表雷元素的符号
 nigirizushi,0,,手握寿司,780,在醋饭上放一片生鱼的握寿司
-vomit,0,puke,呕吐,780,从口中强力呕出胃内容物
+vomit,0,puke|呕吐,呕吐物,780,从口中强力呕出胃内容物
 white_car,0,,白色汽车,780,车身漆成白色的汽车
 abyssal_ship_transformation,0,,深海栖舰化,779,舰队Collection舰娘被描绘成深海栖舰
 breast_cutouts,0,breast_cutout|奶窗,胸部镂空,779,为左右胸各开一个洞的镂空衣物
@@ -11348,7 +11348,7 @@ caramelldansen_(meme),0,caramel_dansen|caramelldansen|the_caramel_dance,焦糖�
 in_shopping_cart,0,,在购物车中,708,角色坐在购物车里
 jumpsuit_around_waist,0,,系腰连体服,708,连体服上半身脱下系在腰间
 looking_at_creature,0,,看着生物,708,看着动物或幻想生物
-loose_neck_ribbon,0,,松散颈部丝带,708,系着但松松垂在颈肩处的颈部丝带
+loose_neck_ribbon,0,松散颈部丝带,松散颈部缎带,708,系着但松松垂在颈肩处的颈部缎带
 marionette,0,提线木偶|牵线木偶,提线木偶,708,用提线操控关节活动的木偶
 ribbon-trimmed_bow,0,,缎带边蝴蝶结,708,边缘带缎带镶边的蝴蝶结
 waist_hug,0,,腰部拥抱,708,搂在对方腰部位置的拥抱
@@ -11393,7 +11393,7 @@ multicolored_sky,0,,彩色的天空,703,至少两种以上颜色的天空，常�
 pleading_eyes,0,puppy_dog_eyes,恳求的眼神,703,睁大圆亮眼睛望向对方、试图讨要什么的眼神
 pokemon_on_lap,0,,膝上的宝可梦,703,待在角色膝上的宝可梦
 sakura_empire_(emblem),0,重樱,重樱徽章,703,《碧蓝航线》重樱阵营的徽章，折扇上绘三巴纹与五朵樱花
-selection_university_military_uniform,0,,大学选拔队军服,703,《少女与战车》大学选拔队全明星队的军服
+selection_university_military_uniform,0,大学选拔队军服,大学选拔队军装,703,《少女与战车》大学选拔队全明星队的军装
 sitting_split,0,,坐劈叉,703,坐着或趴着做出一字马劈叉
 uno_(game),0,uno,UNO（游戏）,703,1971年问世的UNO纸牌游戏
 blue_car,0,,蓝色汽车,702,车身涂装为蓝色的汽车
@@ -11417,7 +11417,7 @@ pea_pod,0,,豌豆荚,700,包裹豌豆的豆荚
 black_blood,0,,黑血,699,颜色为黑色的血液
 cross_pendant,0,,十字吊坠,699,十字形状的吊坠
 furoshiki,0,,风吕敷,699,日本用来包裹搬运物品的布巾
-ghost_print,0,,幽灵图案,699,印有幽灵图案的衣物或物品
+ghost_print,0,幽灵图案,幽灵印花,699,印有幽灵图案的衣物或物品
 removing_bra,0,unfastening_bra,解开胸罩,699,正在解开或脱下胸罩
 sledgehammer,0,锤子（大锤）,大锤,699,需双手挥动、常用于拆墙的大锤
 spoken_flying_sweatdrops,0,,气泡里的飞汗,699,气泡里出现的飞溅汗滴
@@ -11619,7 +11619,7 @@ truss,0,,桁架,674,由三角单元组成的承重工程结构
 exhaust,0,排気,排气,673,机器或引擎排出的废气
 fake_photograph,0,faux_photograph,假照片,673,整张图被画成照片的样子
 gold_horns,0,,金角,673,呈金色的角或犄角
-lunchbox,0,lunch_box|弁当箱,便当盒,673,装午餐食物的小盒子，与日式便当不同
+lunchbox,0,lunch_box|午餐盒|饭盒,便当盒,673,装午餐食物的小盒子，与日式便当不同
 multiple_hat_bows,0,,多个帽子蝴蝶结,673,帽子上附有三个以上蝴蝶结
 ovaries,0,ovary|卵巣,卵巢,673,产生卵子、连接子宫的两侧女性生殖器官
 tear_arcana_rod,0,,泪之秘仪权杖（光之美少女）,673,《光之美少女》中Cure Arcana Shadow的紫色塔罗杖
@@ -11924,7 +11924,7 @@ breasts_on_tray,0,,托盘上的乳房,632,胸部搁在托盘上
 cold_pack,0,cold_compress|cooling_pad,冷敷袋,632,贴在额头退热降温的冷敷贴
 crescent_choker,0,,新月项圈,632,带新月形饰件的项圈
 cuffs-to-collar,0,,腕铐连接项圈,632,手铐与项圈相连以限制行动的束缚
-large_ribbon,0,,大丝带,632,尺寸明显较大的丝带，常系在头发或衣服上
+large_ribbon,0,大丝带,大缎带,632,尺寸明显较大的缎带，常系在头发或衣服上
 manhole_cover,0,井盖,井盖,632,盖住人孔开口的金属盖板，常有花纹
 osmanthus,0,桂花,桂花,632,原产东亚、花小而香的桂花
 sunflower_print,0,,向日葵印花,632,印有至少一朵向日葵的衣物或物件
@@ -11943,7 +11943,7 @@ cutlass,0,cutlass_(sword),海盗弯刀,630,短而宽的单刃弯刀，加勒比�
 feminization,0,,女性化,630,使角色呈现传统女性化特征或行为，也包括假小子被迫按传统女性方式行事
 himematsu_academy_school_uniform,0,,姬松学园校服,630,《魔女的夜宴》姬松学园的校服
 lipstick_mark_on_neck,0,,脖子上的口红印,630,脖子被亲吻后留下的口红唇印
-penis_ribbon,0,,阴茎丝带,630,阴茎上缠着丝带，常见于伪娘
+penis_ribbon,0,阴茎丝带,阴茎缎带,630,阴茎上缠着缎带，常见于伪娘
 t-pose,0,,T字站姿,630,双臂水平展开、双腿伸直并拢或与肩同宽的 3D 模型默认姿势
 wooden_bridge,0,,木桥,630,木质结构的桥，多见于乡村地区
 adjusting_bra,0,,调整胸罩,629,穿好后或为舒适而调整胸罩
@@ -12112,7 +12112,7 @@ overhead_line,0,架线,架空接触网,609,为电车供电的架空接触网电�
 purple_shawl,0,,紫色披肩,609,紫色披肩，搭在肩上的宽幅布料
 shirt_under_kimono,0,,和服内搭衬衫,609,和服下穿衬衫；不用于把和服当外套或披风穿着
 ability_card_(touhou),0,,能力卡（东方Project）,608,东方Project中角色使用的符卡或能力卡
-akemi_homura_(cosplay),0,,晓美焰（角色扮演）,608,扮演魔法少女小圆晓美焰的角色扮演
+akemi_homura_(cosplay),0,,晓美焰（角色扮演）,608,魔法少女小圆晓美焰的角色扮演
 blue_leg_warmers,0,,蓝色护腿,608,套在小腿上的蓝色暖腿套
 camouflage_skirt,0,,迷彩裙子,608,迷彩图案的裙子
 feather_necklace,0,,羽毛项链,608,用羽毛装饰的项链
@@ -12146,7 +12146,7 @@ holding_folder,0,,手持文件夹,605,手里拿着纸质文件夹
 nest,0,,巢,605,鸟巢等动物筑成的巢
 panty_&_stocking_with_garterbelt_(style),0,,吊带袜天使画风,605,模仿《吊带袜天使》画风的图
 tokyo_big_sight,0,东京国际展示场,东京国际展示场,605,东京台场的东京国际展示场，Comiket举办地
-mousepad_(medium),0,,鼠标垫,604,做成鼠标垫形状的图，护腕处常为角色身体部位
+mousepad_(medium),0,,鼠标垫（载体）,604,做成鼠标垫形状的图，护腕处常为角色身体部位
 404_(girls'_frontline),0,404_(girls_frontline)|404小队,404（少女前线）,604,《少女前线》初代四人全部出现，或续作全体成员出现时使用
 bandaid_on_stomach,0,,肚子上的创可贴,604,肚子上贴着创可贴
 branded,0,,被打上烙印,604,被打上烙印的人或动物
@@ -12314,7 +12314,7 @@ myrtenaster,0,,柳叶白菀（RWBY）,587,RWBY中Weiss Schnee使用的多重尘�
 barista,0,,咖啡师,586,在咖啡馆柜台后制作咖啡的人
 fork_hair_ornament,0,,叉发饰,586,叉子形状的发饰
 stakes_of_purgatory,0,,炼狱七桩,586,《海猫鸣泣之时》中化为人形的炼狱七桩
-tsab_air_military_uniform,0,,时空管理局空军军服,586,魔法少女奈叶中时空管理局空军制服
+tsab_air_military_uniform,0,时空管理局空军军服,时空管理局空军军装,586,魔法少女奈叶中时空管理局空军制服
 two-tone_cloak,0,,双色斗篷,586,由两种颜色构成的披风
 chin_piercing,0,,下巴穿孔,585,打在下巴上的穿孔
 mutation,0,,突变,585,解剖结构上特别值得注意的异常
@@ -12459,7 +12459,7 @@ applying_sunscreen,0,,涂防晒霜,569,给自己或他人涂防晒霜
 autoarousal,0,,自动分泌爱液,569,无外部刺激自行分泌爱液的体质
 belly-to-belly,0,stomach-to-stomach,腹部相贴,569,两人腹部贴在一起的姿势
 brown_tunic,0,,棕色束腰外衣,569,棕色的束腰上衣
-cleats,0,钉鞋,防滑钉鞋,569,鞋底增加抓地力的防滑钉
+cleats,0,钉鞋,防滑钉鞋,569,鞋底带有防滑钉以增加抓地力的运动鞋（也指鞋底防滑钉）
 half-harpy,0,,半哈比,569,类似哈比的鸟类魔物娘，通常背生翅膀并具鸟腿或鸟爪，也可无翅
 head_and_hip_pose,0,,手放头后叉腰姿势,569,一手放头后一手叉腰的模特姿势
 hestia_(danmachi)_(cosplay),0,,赫斯提亚（在地下城寻求邂逅是否搞错了什么）（角色扮演）,569,《在地下城寻求邂逅是否搞错了什么》赫斯提亚的角色扮演
@@ -12520,7 +12520,7 @@ red_serafuku_set,0,red_serafuku,红色水手服套装,561,上衣和裙子均为�
 apron_hold,0,,轻提围裙,561,像提裙礼一样轻提围裙，并未露出身体
 condom_thigh_strap,0,,安全套腿带,561,把用过的避孕套串在腿环上
 hardboiled_egg,0,hard-boiled_egg,水煮蛋,561,带壳煮到蛋白蛋黄凝固的蛋
-hongyuan_(identity)_(project_moon),0,,鸿园（边狱公司）,561,《边狱公司》中以鸿园人物为原型的镜像人格
+hongyuan_(identity)_(project_moon),0,,鸿园（人格）（边狱公司）,561,《边狱公司》中以鸿园人物为原型的镜像人格
 purple_hands,0,,紫色的手,561,与肤色不同呈紫色的手
 rin's_pendant_(fate),0,,凛的吊坠（Fate）,561,远坂凛持有的远坂家传家宝吊坠（Fate/stay night）
 sig_p220/p226,0,p220|p226|sig_sauer_p220|sig_sauer_p225|sig_sauer_p226,SIG P220/P226手枪,561,西格绍尔1975年研制的半自动手枪
@@ -12583,7 +12583,7 @@ coral_hair_ornament,0,,珊瑚发饰,554,珊瑚形状的发饰
 crosier,0,priest_staff_(western),牧杖,554,基督教高级神职人员的牧杖及类似的奇幻祭司法杖；一般魔杖和佛教锡杖除外
 green_hands,0,,绿色的手,554,与肤色不同、呈绿色的手
 holding_drinking_straw,0,,手持吸管,554,手里拿着饮料用的吸管
-jigsaw_puzzle,0,,拼图,554,由许多不规则小片拼合成完整画面的拼图
+jigsaw_puzzle,0,拼图,拼图游戏,554,由许多不规则小片拼合成完整画面的拼图
 o-ring_dress,0,,O形环连衣裙,554,带O形环装饰的连衣裙
 sashimi,0,刺身,生鱼片,554,切成薄片的生鱼等食材
 single_wide_sleeve,0,,单侧宽袖,554,不对称衣袖中只有一侧是宽袖
@@ -12827,7 +12827,7 @@ red_claws,0,,红色爪子,530,动物爪子或角色手部红色的尖爪
 symmetrical_hand_pose,0,,对称手势,530,两手对称摆放的手势姿势
 wing_print,0,,翅膀印花,530,印有至少一只翅膀图案的衣物或物品
 yaranaika,0,,要不要来一发,530,致敬《粪味噌的技术》中阿部露出的一幕、标志性反应表情或「要不要来一发」台词
-ageplay,0,age_play,年龄扮演,529,扮演不同年龄段的角色扮演play
+ageplay,0,age_play,年龄扮演,529,涉及不同年龄段设定的角色扮演玩法
 anatomy,0,解剖,解剖学,529,着重表现骨骼或内脏等结构的图
 cardboard,0,,纸板,529,各种厚度的硬纸板
 covered_underboob,0,,被遮住的下乳,529,外层衣下露出被内层衣物遮住的乳下缘
@@ -12835,7 +12835,7 @@ florence_nightingale_(fate)_(cosplay),0,,南丁格尔（Fate）（角色扮演�
 fur-trimmed_mittens,0,,毛皮镶边连指手套,529,袖口带毛皮镶边的连指手套
 gradient_shirt,0,,渐变衬衫,529,带明显渐变色的衬衫
 marching_band,0,仪乐队|行进乐队,行进乐队,529,边走边演奏的管乐队，多穿军装式制服
-mario_(cosplay),0,马里奥（角色扮演）,马力欧（角色扮演）,529,扮演《超级马力欧》马力欧的角色扮演
+mario_(cosplay),0,马里奥（角色扮演）,马力欧（角色扮演）,529,《超级马力欧》马力欧的角色扮演
 pink_pillow,0,,粉色枕头,529,睡觉用的粉色枕头
 stutter,0,,口吃,529,说话时不由自主重复、拖长或卡顿的口吃现象
 sweater_tug,0,,拽毛衣,529,拽住毛衣下摆向下拉，以调整或遮住裆部
@@ -12967,7 +12967,7 @@ putting_on_jewelry,0,,佩戴珠宝,515,正在佩戴珠宝饰品
 silver_bikini,0,,银色比基尼,515,银色的比基尼，带金属光泽的两件式泳装
 snowflake_earrings,0,snowflake_earring,雪花耳环,515,雪花形状的耳环
 stuffed_dinosaur,0,,毛绒恐龙,515,恐龙形状的毛绒玩具
-the_fun_gang,0,,欢乐帮（Deltarune）,515,《Deltarune》中预言要拯救世界的主角小队
+the_fun_gang,0,,欢乐帮（三角符文）,515,《三角符文》中预言要拯救世界的主角小队
 aqua_assault_visor,0,,水色突击面罩,514,水色（蓝绿色）的突击面罩，属头盔部件
 face_filter,0,,面部滤镜,514,仿自拍滤镜、画在脸上的胡须或耳朵等
 giant_snake,0,大蛇,巨蛇,514,远超现实体型的巨蛇
@@ -12990,7 +12990,7 @@ holding_rattle,0,,握住拨浪鼓,513,手里拿着拨浪鼓
 maid_cafe,0,,女仆咖啡馆,513,由女仆装店员服务的咖啡馆，常供应蛋包饭
 night_elf_(warcraft),0,night_elf|nightelf,暗夜精灵（魔兽世界）,513,《魔兽世界》中紫肤长眉、眼睛发光的暗夜精灵
 toque_blanche,0,,厨师白高帽,513,厨师戴的高而窄的白色百褶帽
-torn_ribbon,0,,撕裂的丝带,513,被撕开、边缘破损的丝带
+torn_ribbon,0,撕裂的丝带,撕裂的缎带,513,被撕开、边缘破损的缎带
 arena_(company),0,,Arena（品牌）,512,竞技泳装品牌Arena
 grey_mask,0,,灰色面具,512,颜色为灰色的面具
 guan_hat,0,,冠帽,512,汉服头饰中各种冠的统称
@@ -13000,7 +13000,7 @@ kouyouen_academy_school_uniform,0,kouyouen_academy_uniform,光阳园学园校服
 pink_mask,0,,粉红色面具,512,遮住面部的粉色面具
 single_handcuff,0,,单只手铐,512,只扣在一只手腕上的手铐
 tapir,0,,貘,512,外形似猪、吻部短可卷曲的大型草食哺乳动物
-u's_2nd_years,0,,μ's二年级组,512,《LoveLive!》μ's的二年级三人组
+u's_2nd_years,0,,μ's二年级组,512,《Love Live!》μ's的二年级三人组
 white_raincoat,0,,白色雨衣,512,防雨用的白色外套，多为连帽款式
 applying_manicure,0,manicure,做手部美甲,511,修剪、修形并涂指甲油的美甲行为
 black_bloomers,0,,黑色灯笼裤,511,黑色的宽松灯笼裤，常作运动短裤
@@ -13034,7 +13034,7 @@ amen_pose_(meme),0,,阿门姿势（梗）,509,弯腰双手在膝后合十的祈�
 artstation_username,0,,ArtStation用户名,509,画面中标注的ArtStation用户名
 canards,0,,鸭翼,509,位于主机翼前方的鸭翼
 chest_holster,0,,胸前枪套,509,佩戴在胸前的枪套
-chest_ribbon,0,,胸前丝带,509,系在胸前的丝带
+chest_ribbon,0,胸前丝带,胸前缎带,509,系在胸前的缎带
 holding_flamethrower,0,,手持喷火器,509,手里拿着火焰喷射器
 lipstick_mark_on_stomach,0,,腹部的口红印,509,腹部上的口红印
 on_flower,0,,在花上,509,站在、坐在巨大的花朵上或其中
@@ -13054,7 +13054,7 @@ leopard_print_panties,0,,豹纹内裤,508,印有豹纹图案的内裤
 money_gesture,0,,金钱手势,508,日本表示金钱的手势，拇指与食指围成硬币形
 ohananomitsu_high_school_uniform,0,,花蜜高中校服,508,《100个女朋友》中花蜜高中的校服
 patting,0,,拍拍,508,用手轻拍他人或物体的动作
-roegadyn,0,,鲁加族（最终幻想14）,508,最终幻想14中的鲁加迪恩族
+roegadyn,0,,鲁加族（最终幻想14）,508,最终幻想14中的鲁加族
 shiitake,0,,香菇,508,东亚原产的可食用香菇
 sitting_on_food,0,,坐在食物上,508,坐在巨大食物上，或小人坐在普通大小的食物上
 smoke_grenade,0,发烟弹,烟雾弹,508,用于发信号或遮挡视线、释放大量烟雾的罐式手雷
@@ -13303,7 +13303,7 @@ h&k_psg1,0,psg1,HK PSG1狙击枪,485,基于G3的高精度半自动狙击步枪
 lowleg_pantyhose,0,low-rise_pantyhose,低腰连裤袜,485,未完整包住臀部的低腰连裤袜
 pact_holder,0,,契约持有者,485,与恶魔等缔结契约并持有契约的人
 polar_opposites,0,,极性对立,485,相互对立的两组元素，如角色阵营、主题或颜色
-vocaloid_boxart_pose,0,,Vocaloid封绘姿势,485,模仿Vocaloid软件封面或其他歌声合成器官方插画的角色姿势
+vocaloid_boxart_pose,0,,VOCALOID封绘姿势,485,模仿VOCALOID软件封面或其他歌声合成器官方插画的角色姿势
 watermelon_hair_ornament,0,,西瓜发饰,485,西瓜或西瓜片形状的发饰
 christian_louboutin_(brand),0,christianlouboutin|louboutin|louboutin_(shoes)|漆皮红底高跟鞋,Christian Louboutin（品牌）,484,以红色鞋底为标志的奢侈高跟鞋品牌
 gardening,0,园芸,园艺,484,栽种并照料花草的园艺活动
@@ -13447,7 +13447,7 @@ nipple_bells,0,,乳头铃,474,通过乳钉等方式挂在乳头上的铃铛
 rhodes_island_uniform,0,罗德岛制服,罗德岛制服（明日方舟）,474,明日方舟罗德岛黑白蓝配色的制式制服
 scorpio_(symbol),0,,天蝎座（符号）,474,代表天蝎座的星座符号♏
 world_war_i,0,world_war_1|ww1|wwi|第一次世界大戦,第一次世界大战,474,1914至1918年主要发生在欧洲的第一次世界大战
-black_gauntlets,0,,黑色长手套,473,护住手掌与小臂的黑色长手套
+black_gauntlets,0,,黑色臂铠,473,保护手掌与小臂的黑色臂铠或金属护手
 boss_fight,0,,BOSS战,473,电子游戏首领战或对该场景的戏仿
 character_watermark,0,,角色水印,473,用无关角色作为画师水印
 cheytac_m200,0,cheytac_intervention|m200,CheyTac M200狙击枪,473,美国CheyTac M200远程狙击步枪
@@ -13468,7 +13468,7 @@ white_wolf,0,,白狼,473,毛色为白色的狼
 atom,0,元素,原子,472,以球体加环绕电子轨道表示原子的图形
 bikini_visible_through_clothes,0,,透过衣物可见比基尼,472,透过外层衣物可见比基尼
 block_(minecraft),0,,方块（我的世界）,472,《我的世界》中构成世界的方块
-cartridge,0,,弹药,472,含义模糊的cartridge标签；按内容改用弹药、胶卷盒或游戏卡带等具体标签
+cartridge,0,,cartridge（含义模糊）,472,含义模糊的cartridge标签；按内容改用弹药、胶卷盒或游戏卡带等具体标签
 complex_exterior,0,,复杂外景,472,细节密集、元素繁多的室外复杂外景
 dilapidated,0,,破旧,472,因风化或破坏而显得破旧的建筑
 frog_costume,0,frog_suit|frogsuit,青蛙服装,472,模仿青蛙的动物服装
@@ -13516,7 +13516,7 @@ minoseki_academy_school_uniform,0,minoseki_gakuin_uniform|美浓関学院,美浓
 porsche,0,,保时捷,468,德国高性能跑车制造商保时捷
 rabbit_earrings,0,bunny_earrings,兔子耳环,468,带兔子装饰的耳环
 vs_seeker,0,vs._seeker,对战搜索器（宝可梦）,468,《宝可梦》中可再次挑战已战胜训练家的道具
-white_rabbit_(alice_in_wonderland)_(cosplay),0,,白兔（爱丽丝梦游仙境）（角色扮演）,468,扮演《爱丽丝梦游仙境》白兔的cosplay
+white_rabbit_(alice_in_wonderland)_(cosplay),0,,白兔（爱丽丝梦游仙境）（角色扮演）,468,《爱丽丝梦游仙境》白兔的角色扮演
 dread_suit,0,密特罗德生存恐惧装甲|恐惧装甲（银河战士）,恐惧装甲（密特罗德）,468,《密特罗德：生存恐惧》中萨姆斯·阿兰所穿的新版能量装甲
 eye_beam,0,eyebeam,视线光束,467,从眼睛射出能量光束的攻击
 greek_text,0,greek,希腊文字,467,画面中含有希腊语文字
@@ -13553,7 +13553,7 @@ black_sun,0,,黑色的太阳,464,颜色为黑色的太阳
 giant_hand,0,,巨型手,464,画面中异常巨大的手
 stuffed_dolphin,0,,海豚玩偶,464,海豚形状的毛绒玩具
 tied_drawstring,0,,系起的抽绳,464,已经系好的抽绳，不要与颈部缎带混淆
-admiral_(kancolle)_(cosplay),0,,提督（舰队Collection）（角色扮演）,463,扮演舰队Collection提督的角色扮演
+admiral_(kancolle)_(cosplay),0,,提督（舰队Collection）（角色扮演）,463,舰队Collection提督的角色扮演
 aquarius_(symbol),0,aquarius,水瓶座（符号）,463,宝瓶座对应的占星符号
 arrest,0,,逮捕,463,被警察拘捕，通常戴着手铐
 aura_bullying_(meme),0,,欺负阿乌拉（梗）,463,《葬送的芙莉莲》中Aura被下令自刎的梗
@@ -13587,7 +13587,7 @@ trellis,0,,格架,462,供攀援植物缠绕生长的木格架
 tsukimi_dango,0,,月见团子,462,赏月时供奉的白色团子
 white_coif,0,,白色贴头帽,462,紧贴头部的白色布帽
 yellow_sarong,0,,黄色纱笼,462,裹在腰间的黄色筒状布裙
-big_bad_wolf_(cosplay),0,,大灰狼（角色扮演）,461,扮演童话大灰狼的角色扮演
+big_bad_wolf_(cosplay),0,,大灰狼（角色扮演）,461,童话大灰狼的角色扮演
 cross-laced_one-piece_swimsuit,0,,交叉系带连体泳衣,461,带交叉系带的连体泳衣
 doppelganger,0,,二重身,461,角色遇见与自己极为相似的二重身，可为相似者、冒名者或变形者；变形者须与原角色互动
 ermine,0,,白貂,461,冬季换上白色毛皮的貂类
@@ -13882,7 +13882,7 @@ hover_bike,0,,悬浮摩托,438,能悬浮飞行、形似摩托的科幻载具
 meatball,0,,肉丸,438,碎肉加调料捏成的肉丸
 oogai_daiichi_middle_school_uniform,0,大贝第一中学,大贝第一中学校服,438,《心跳！光之美少女》大贝第一中学的校服
 stomach_mouth,0,,腹部嘴,438,长在肚子上的可活动嘴，属于额外嘴的一种
-tifa_lockhart_(cosplay),0,,蒂法·洛克哈特（角色扮演）,438,扮演《最终幻想VII》蒂法·洛克哈特的角色扮演
+tifa_lockhart_(cosplay),0,,蒂法·洛克哈特（角色扮演）,438,《最终幻想VII》蒂法·洛克哈特的角色扮演
 uohhhhhhhhh!_(meme),0,,uohhhhhhhhh！（梗）,438,表示兴奋喊叫的网络梗，多用于对小女孩的痴迷
 vespa,0,,Vespa摩托（维斯帕）,438,意大利著名踏板摩托车品牌Vespa
 basketball_court,0,,篮球场,437,两端设有篮筐的矩形篮球场
@@ -13922,7 +13922,7 @@ gradient_bikini,0,,渐变比基尼,434,带渐变色的比基尼
 gumroad_logo,0,,Gumroad徽标,434,Gumroad网站的标识
 holding_energy_gun,0,holding_ray_gun,手持能量枪,434,手里拿着能量枪
 jack-o'-lantern_ornament,0,,南瓜灯饰品,434,南瓜灯造型的装饰品
-lace-trimmed_ribbon,0,,蕾丝边丝带,434,带蕾丝边的丝带
+lace-trimmed_ribbon,0,蕾丝边丝带,蕾丝边缎带,434,带蕾丝边的缎带
 maple_tree,0,,枫树,434,叶子在秋天变红变橙的枫树
 otter_girl,0,,水獭女孩,434,具有水獭特征的女孩
 print_male_underwear,0,,印花男性内衣,434,印有图案的男性内衣
@@ -13975,7 +13975,7 @@ chaldea_security_organization,0,,迦勒底（Fate）,430,迦勒底安全保障�
 dirty_talk,0,,下流话,430,为挑起性欲而说的下流话
 green_haori,0,,绿色羽织,430,呈绿色的日式羽织外套
 human_dog,0,,人犬,430,四肢被束缚或截断只能像狗一样爬行的束缚玩法
-index_(identity)_(project_moon),0,,食指（边狱公司）,430,《边狱公司》中以食指帮为背景的镜像人格
+index_(identity)_(project_moon),0,,食指（人格）（边狱公司）,430,《边狱公司》中以食指帮为背景的镜像人格
 medical_scrubs,0,surgical_gown|surgical_scrubs|刷手服|手术服,医用刷手服,430,医护人员穿的刷手服，常见蓝、绿、水色或粉色
 number_hair_ornament,0,,数字发饰,430,数字形状的发饰
 pajamas_pull,0,,拉扯睡衣,430,拉扯睡衣的动作
@@ -14019,7 +14019,7 @@ sweater_vest_lift,0,,掀起毛衣背心,427,掀起毛衣背心露出内衣或胸
 theater_seating,0,,剧场座椅,427,剧场内成排供观众就座的座椅
 torn_paper,0,,撕破的纸,427,被撕破的一张纸
 cat-shaped_pillow,0,cat_pillow,猫形抱枕,426,做成猫形状的抱枕
-choir_outfit_(utdr),0,,唱诗班长袍（Undertale/Deltarune）,426,《Undertale》《Deltarune》中印有三角符文的紫色唱诗班长袍
+choir_outfit_(utdr),0,,唱诗班长袍（Undertale/三角符文）,426,《Undertale》《三角符文》中印有三角符文的紫色唱诗班长袍
 gauze_over_eye,0,,眼上纱布,426,眼睛上覆盖着纱布
 humming,0,,哼唱,426,闭着嘴哼唱旋律的唱歌方式
 japan_maritime_self-defense_force,0,jmsdf|海上自卫队|海自,日本海上自卫队,426,日本自卫队的海上力量，前身为旧日本海军
@@ -14041,7 +14041,7 @@ paper_hat,0,,纸帽,425,折叠纸张做成的帽子
 yakiniku,0,,日式烤肉店,425,桌内嵌烤炉、顾客购买肉片后自行烤制的日式烤肉店
 memphis_design,0,孟菲斯风格,孟菲斯设计,425,兴起于 1980—1990 年代的平面与建筑设计流派，常见网格背景配鲜艳几何图形与波浪纹
 anti-eyebrow_piercing,0,,眉下穿孔,424,眉下或颧骨上方的穿孔
-backwards_virgin_killer_sweater,0,,向后处女杀手毛衣,424,把露背毛衣前后反过来穿的穿法
+backwards_virgin_killer_sweater,0,,向后童贞杀手毛衣,424,把露背毛衣前后反过来穿的穿法
 blacksmith,0,锻冶师|锻造师,铁匠,424,锻造金属工具与武器的铁匠
 capricorn_(symbol),0,,摩羯座（符号）,424,代表摩羯座的占星符号
 censored_food,0,,食物打码,424,因食物看起来过于恶劣或恶心而加以遮挡的搞笑表现
@@ -14525,7 +14525,7 @@ apple_rabbit,0,apple_bunny,苹果兔,392,一侧留皮削成兔耳状的苹果切
 bubble_wand,0,,泡泡棒,392,一端带圈、用来吹泡泡的棒
 clematis_(flower),0,,铁线莲（花）,392,毛茛科开花植物铁线莲
 double_helix,0,二重螺旋,双螺旋,392,两条相互缠绕的螺旋
-houshou_marine_(cosplay),0,,宝钟玛琳（角色扮演）,392,扮演宝钟玛琳的角色扮演
+houshou_marine_(cosplay),0,,宝钟玛琳（角色扮演）,392,宝钟玛琳的角色扮演
 looking_past_viewer,0,,视线越过观者,392,视线越过观看者看向更远处
 lotus_pod,0,莲蓬,莲蓬,392,莲花结籽的莲蓬，常引发密集恐惧
 molcar,0,,天竺鼠车车,392,《天竺鼠车车》中的天竺鼠与汽车混合体
@@ -14777,7 +14777,7 @@ nattou,0,natto|纳豆,纳豆,377,发酵大豆制成的日本食品，常作早�
 on_plate,0,,在盘子上,377,角色坐在或躺在盘子上，多用于小人
 palette_hair_ornament,0,,调色板发饰,377,调色板形状的发饰或发夹
 peplos,0,,希腊长袍,377,古希腊罗马时期穿的长袍，常为神话女神所穿
-silver_shoes,0,,银色鞋子,377,银色的鞋子，泛指各类银色鞋类
+silver_shoes,0,,银色鞋子,377,银色的各类鞋履（包含高跟鞋、皮鞋、靴子等）
 wet_male_underwear,0,,湿男性内衣,377,被水浸湿的男性内裤
 wilted_flower,0,,枯萎的花,377,因缺水而枯萎、茎秆无法挺立的花
 cheating_(competitive),0,作弊|出老千,作弊（竞争）,376,比赛中违反规则作弊
@@ -14893,7 +14893,7 @@ air_jordan_1,0,,Air Jordan 1球鞋,369,1984年首发的Air Jordan 1球鞋
 bodysuit_pull,0,,连体衣被拉脱,369,连体衣被部分拉脱但仍挂在身上
 brown_outline,0,,棕色轮廓,369,棕色描边，勾在人物或物体轮廓外
 cervix_punching,0,,顶撞子宫颈,369,阴茎顶端顶撞子宫颈而不穿透
-eevee_(cosplay),0,,伊布（角色扮演）,369,扮演宝可梦中伊布的cosplay
+eevee_(cosplay),0,,伊布（角色扮演）,369,《宝可梦》中伊布的角色扮演
 gradient_pants,0,,渐变裤,369,带渐变色的裤子
 hands_on_another's_knees,0,,双手放在他人膝盖上,369,双手放在他人双膝上
 heian,0,平安时代,平安时代,369,日本平安时代的服饰与审美
@@ -15235,7 +15235,7 @@ dinosaur_girl,0,,恐龙女孩,350,带恐龙特征的爬虫类少女
 drawing_on_sand,0,,在沙子上画画,350,沙子上已有的图画；正在作画时还可使用drawing_(action)
 holding_clover,0,,握住三叶草,350,手里拿着三叶草
 intentionally_missing_halo,0,no_halo_on_purpose,刻意省略光环,350,本来有光环的角色被有意省略不画
-lace_hairband,0,,蕾丝发带,350,用一条细蕾丝当作发箍
+lace_hairband,0,蕾丝发带,蕾丝发箍,350,用一条细蕾丝当作发箍
 link_(cosplay),0,,林克（角色扮演）,350,《塞尔达传说》林克的角色扮演
 middle_(identity)_(project_moon),0,,中指帮（人格）（边狱公司）,350,《边狱公司》中与中指帮相关的角色人格
 open_towel,0,,敞开的毛巾,350,围在身上并被掀开露出身体的毛巾
@@ -15430,13 +15430,13 @@ pov_dating,0,,POV约会,340,表现与角色正在约会的观看者视角
 sanada_clan_(emblem),0,六文銭|六连銭,真田氏家纹,340,真田家的六连钱家纹，图案为六枚钱币
 too_many_belts,0,,皮带太多,340,身上笨重地系着过多皮带
 paper_bag_mask,0,纸袋头套,纸袋面具,340,用挖出眼孔的纸袋套在头上充当的面具
-off_the_record_(alien_stage),0,Actor AU|演员AU（异形舞台）,幕后花絮（异形舞台）,340,《Alien Stage》官方平行世界设定，角色为现实中的系列真人演员
+off_the_record_(alien_stage),0,Actor AU|演员AU（异形舞台）,幕后花絮（异形舞台）,340,《异形舞台》官方平行世界设定，角色为现实中的系列真人演员
 frilled_necktie,0,,荷叶边领带,339,带荷叶边的领带
 fruit_earrings,0,,水果耳环,339,水果造型的耳环
 gold_headband,0,,金头带,339,呈金色、束于额头的头带
 inverted_eyelashes,0,,内翻睫毛,339,睫毛朝眼球方向内翻
 logo_print,0,,标志印花,339,印有商标标志的服饰
-mash_kyrielight_(cosplay),0,,玛修·基列莱特（角色扮演）,339,扮演《Fate/Grand Order》玛修·基列莱特的角色扮演
+mash_kyrielight_(cosplay),0,,玛修·基列莱特（角色扮演）,339,《Fate/Grand Order》玛修·基列莱特的角色扮演
 medicine_bottle,0,薬瓶,药瓶,339,装药的容器，瓶盖可拆，有管状或带滴管
 mixing_console,0,mixer_(console)|mixing_table,调音台,339,用于混合并调节麦克风、乐器等音频信号的设备
 mole_(animal),0,土竜,鼹鼠（动物）,339,适应地下生活的小型哺乳动物，前爪宽大善掘土
@@ -15683,7 +15683,7 @@ urethral_beads,0,尿道拉珠,尿道珠,327,为性刺激而插入尿道的串珠
 holoctober_2026,0,2026年十月hololive企划,Holoctober 2026,327,画师按 Airani Iofifteen 发布的 2026 年 10 月每日主题表创作的 hololive 同人图
 acog,0,,ACOG瞄具,326,Trijicon公司生产的ACOG先进战斗光学瞄准镜
 airplane_wing,0,,飞机翼,326,飞机两侧产生升力的机翼
-bb_(fate)_(cosplay),0,,BB（Fate）（角色扮演）,326,扮演《Fate》系列角色BB的角色扮演
+bb_(fate)_(cosplay),0,,BB（Fate）（角色扮演）,326,《Fate》系列角色BB的角色扮演
 bloody_handprints,0,,血手印,326,手沾血后按在平面上留下的掌印
 catcher_(baseball),0,,捕手（棒球）,326,棒球中蹲在本垒后方接球的捕手
 checkered_wall,0,,方格墙,326,贴着方格图案的墙面
@@ -15738,7 +15738,7 @@ gith_(d&d),0,githyanki|githzerai,吉斯人（龙与地下城）,324,《龙与地
 gradient_boots,0,,渐变靴子,324,带渐变色的靴子
 jessie_(pokemon)_(cosplay),0,,武藏（宝可梦）（角色扮演）,324,武藏（宝可梦）的角色扮演
 keizoku_(emblem),0,,继续高中校徽（少女与战车）,324,《少女与战车》继续高中的校徽
-mosquito,0,,蚊子,324,吸血雌蚊叮咬会传播疾病的蚊子
+mosquito,0,,蚊子,324,蚊子，雌蚊会吸血并可能传播疾病
 night_vision_effect,0,nightvision,夜视效果,324,通过夜视装置拍摄或看到的绿色画面效果
 pink_visor_cap,0,,粉色空顶帽,324,粉色空顶帽，额头有帽檐而头顶敞开
 saliva_on_breasts,0,,胸上的唾液,324,乳房上沾有唾液，多因吸吮或舔舐造成
@@ -15767,7 +15767,7 @@ no_animal_ears,0,,没有动物耳朵,323,本该有兽耳的角色没有画兽耳
 pikachu_ears,0,,皮卡丘耳朵,323,类似皮卡丘耳朵的假耳或动物兜帽耳
 scarf_pull,0,,拉围巾,323,角色拉扯自己戴着的围巾
 swirling,0,,旋转,323,物体旋转打卷的状态
-u's_1st_years,0,,μ's一年级组,323,《LoveLive!》μ's的一年级三人组
+u's_1st_years,0,,μ's一年级组,323,《Love Live!》μ's的一年级三人组
 arena,0,土俵|闘技场,竞技场,322,四周设观众席、供比赛与表演的场地
 bandaid_on_foot,0,,脚上的创可贴,322,脚上贴着创可贴
 bear_position,0,,熊式姿势,322,四肢着地但双膝离地的熊式姿势
@@ -15804,7 +15804,7 @@ camel,0,,骆驼,321,背有驼峰的偶蹄目哺乳动物
 catfish,0,,鲶鱼,321,嘴边有须的鲶鱼
 claw_hair_clip,0,,鲨鱼夹,321,爪形抓发夹，用来夹住头发
 goron,0,,鼓隆,321,《塞尔达传说》中以岩石为食的岩石人
-hornet_(hollow_knight)_(cosplay),0,,大黄蜂（空洞骑士）（角色扮演）,321,扮演《空洞骑士》大黄蜂的角色扮演
+hornet_(hollow_knight)_(cosplay),0,,大黄蜂（空洞骑士）（角色扮演）,321,《空洞骑士》大黄蜂的角色扮演
 invisible_wall,0,,看不见的墙,321,角色触碰的墙未被画出来
 linea_nigra,0,,妊娠中线,321,孕期腹部出现的深色竖线
 mad_hatter_(alice_in_wonderland)_(cosplay),0,,疯帽子（爱丽丝梦游仙境）（角色扮演）,321,爱丽丝梦游仙境疯帽子的角色扮演
@@ -16065,7 +16065,7 @@ skiing,0,双板滑雪（运动）|滑雪（运动）,滑雪,307,踩两块滑雪�
 spring_rider,0,,弹簧摇马,307,装在弹簧上可摇晃的动物造型摇马
 trembling_legs,0,,颤抖的腿,307,腿部不自主地持续抖动，用波纹线表现
 aries_(constellation),0,,白羊座（星座）,306,北天黄道星座白羊座
-blacked_(phrase),0,blacked,blacked（台词）,306,画面出现 BLACKED 字样，包括衣物、身体或眼部黑条上的文字
+blacked_(phrase),0,blacked,blacked（字样）,306,画面出现 BLACKED 字样，包括衣物、身体或眼部黑条上的文字
 broken_moon,0,,破碎的月亮,306,裂成碎块的月亮
 capricorn_(constellation),0,,摩羯座（星座）,306,黄道星座摩羯座
 dawn_(pokemon)_(cosplay),0,,小光（宝可梦）（角色扮演）,306,扮演《宝可梦》的小光
@@ -16259,7 +16259,7 @@ transparent_fan,0,,透明扇子,298,透明的手持扇子
 u.a._cheerleader_uniform,0,,雄英高中啦啦队制服,298,《我的英雄学院》雄英高中的啦啦队制服
 viewer_holding_weapon,0,fps_view|pov_weapon,观者手持武器,298,以第一人称视角手持武器
 wooden_stool,0,,木制凳子,298,木制的三腿或四腿凳子
-yoko_littner_(cosplay),0,,优子·利特纳（角色扮演）,298,《天元突破》洋子·利特纳的角色扮演
+yoko_littner_(cosplay),0,优子·利特纳（角色扮演）,洋子·利特纳（角色扮演）,298,《天元突破》洋子·利特纳的角色扮演
 balloon_animal,0,,气球动物,297,扎成动物或物品形状的气球
 biting_another's_hand,0,hand_bite,咬他人手,297,用牙齿咬住他人手部的动作
 bound_breasts,0,胸部捆绑,被绑的胸部,297,胸部被绳或触手等绑住
@@ -16423,7 +16423,7 @@ weimao,0,,帷帽,291,中国传统带垂纱的帷帽，日本市女笠的前身
 white_facial_hair,0,,白色面部毛发,291,颜色为白色的面部毛发，含胡须
 xbox_360,0,xbox360,Xbox 360,291,微软推出的第二代Xbox游戏机
 anteater_tail,0,tamandua_tail,食蚁兽尾,290,食蚁兽形状的尾巴
-bras_d'honneur,0,bicep_slap,荣誉之臂（手势）,290,屈肘握拳并用另一手拍打肘弯或上臂的挑衅手势，源自法语“荣誉之臂”
+bras_d'honneur,0,bicep_slap,荣誉之臂（手势）,290,屈肘握拳并用另一手拍打肘弯或上臂的挑衅手势，源自法语「荣誉之臂」
 brown_eyeshadow,0,,棕色眼影,290,棕色眼影，涂在眼皮上
 capsule_corp,0,,胶囊公司,290,《龙珠》中生产万能胶囊的公司
 cat_slippers,0,,猫拖鞋,290,猫脸造型的拖鞋
@@ -16557,7 +16557,7 @@ recharging,0,,充电,285,补充能量的状态，常用电池图标或充电线�
 shedding,0,molting|moulting,蜕皮换毛,285,生物脱去身体外层，如换毛、蜕皮
 sprain,0,,扭伤,285,关节扭伤，常见于脚踝
 stuffed_pig,0,,毛绒猪,285,猪形状的毛绒玩具
-tsuruga_school_uniform,0,,鹤贺学园校服,285,Tsuruga学园的校服
+tsuruga_school_uniform,0,,鹤贺学园校服,285,《天才麻将少女》中鹤贺学园的校服
 wall_shelf,0,,壁挂置物架,285,直接固定在墙上、无额外支撑的置物架
 x-ray_film,0,,X光胶片,285,真正的X光机拍出、用于观察骨骼的胶片影像
 yakumo_yukari_(cosplay),0,,八云紫（角色扮演）,285,《东方Project》角色八云紫的Cosplay
@@ -16796,7 +16796,7 @@ cum_bath,0,精子浴|精液浴|精液风吕,精液浴,274,多到可让人半身�
 fn_five-seven,0,five-seven_(gun),FN Five-seveN手枪,274,FN公司5.7毫米口径的无击锤半自动手枪
 hecatia_lapislazuli_(cosplay),0,,赫卡提亚·拉碧丝拉祖利（角色扮演）,274,东方Project赫卡提亚·拉碧丝拉祖利的角色扮演
 holding_snow_globe,0,,手持雪花球,274,手里拿着雪花球
-honnoji_academy_school_uniform,0,honnoji_academy_uniform,本能字学园校服,274,本能寺学园的学校制服
+honnoji_academy_school_uniform,0,honnoji_academy_uniform,本能字学园校服,274,本能字学园的学校制服
 inugami-ke_no_ichizoku_pose,0,犬神家,犬神家族姿势,274,双腿朝上，头部和身体倒插地面或水中的《犬神家族》姿势
 listening,0,,倾听,274,角色专注倾听的状态
 mandalorian,0,,曼达洛人,274,《星球大战》中以曼达洛为故乡的战士族群
@@ -16810,7 +16810,7 @@ thors_military_academy_class_vii_uniform,0,,托尔兹士官学院VII班制服,27
 wooden_pencil,0,,木头铅笔,274,传统木质笔杆的铅笔
 youtube_username,0,,YouTube用户名,274,画面中标出作者YouTube账号的文字
 apple_tree,0,,苹果树,273,会结苹果的果树
-cinq_association_east_uniform,0,,Cinq协会东部制服（边狱公司）,273,《边狱公司》五协会东方部的制服
+cinq_association_east_uniform,0,,五协会东部制服（边狱公司）,273,《边狱公司》五协会东方部的制服
 heat_hawk,0,,热能斧,273,高达系列中扎古使用的红热战斧
 hot_limit,0,hotlimit,HOT LIMIT,273,T.M.Revolution 1998年发行的单曲及其摇汽水舞梗
 lpvo,0,,低倍可变倍镜,273,低倍率可变倍镜，镜筒末端细长的瞄准镜
@@ -16875,7 +16875,7 @@ holding_gun_barrel,0,,握住枪管,270,手握住枪管而非握把
 holotempus,0,,holoTEMPUS,270,明确提及团名，或至少四名成员或吉祥物成组，也适用于毕业后余下六名成员齐聚
 huffing,0,,不满地喷气,270,不满地用力呼气或喘粗气
 in_bubble,0,inside_bubble,在泡泡中,270,角色待在泡泡里
-kirishima_uniform,0,kirishima,叠穿比基尼运动服（海豚浪）,270,《汹涌海豚》（Dolphin Wave）中雾岛（KIRISHIMA）车队的叠穿比基尼运动制服
+kirishima_uniform,0,kirishima,叠穿比基尼运动服（汹涌海豚）,270,《汹涌海豚》中雾岛（KIRISHIMA）车队的叠穿比基尼运动制服
 kokiri,0,,科奇利族（塞尔达传说）,270,《塞尔达传说》中由德库树守护的科奇利族
 laundry_pole,0,物干竿,晾衣杆,270,用来晾晒衣物的杆子
 million_dreams_(idolmaster),0,,百万梦（偶像大师）,270,偶像大师百万现场中登场的LUXURY服装
@@ -16891,7 +16891,7 @@ wasp,0,hornet|胡蜂|雀蜂,黄蜂,270,身体无毛、长有螫针和发达大�
 american_football_(sport),0,橄榄球|美式足球,美式橄榄球（运动）,269,美式橄榄球运动；本站亦涵盖装备相似的其他 gridiron football
 argentinian_national_soccer_team_uniform,0,,阿根廷国家队队服,269,阿根廷国家足球队在世界杯使用的球衣
 biblically_accurate_angel,0,biblically_correct_angel,圣经原设天使,269,网络用语中多眼多翼的怪诞天使形象
-chinese_peony,0,,芍药,269,中国牡丹，常用于花卉或服饰纹样
+chinese_peony,0,,芍药,269,原产中国的草本花卉芍药，常用于花卉或服饰纹样
 construction,0,工事,建造,269,建造建筑或施工现场的画面
 creature_as_food,0,pokemon_as_food,作为食物的生物,269,宝可梦等非人生物被当作食物
 desert_camouflage,0,choco-chip_(camouflage)|desert_pattern|three-color_desert_(camo)|tri-color_desert|tropentarn,沙漠迷彩,269,以棕褐色为主的沙漠环境迷彩
@@ -16935,7 +16935,7 @@ red_bean_paste,0,anko_(food)|bean_paste|红豆馅|豆沙|馅子,红豆沙,268,�
 restroom_symbol,0,toilet_symbol,卫生间标志,268,标示厕所性别的卫生间标志
 serval,0,薮猫,薮猫,268,长腿大耳的非洲野生猫科动物薮猫
 strapless_bodysuit,0,,无肩带连体紧身衣,268,没有肩带的连体紧身衣
-unison_(nanoha),0,,尤尼森（魔法少女奈叶）,268,《魔法少女奈叶》中角色与魔导器合体的联合模式
+unison_(nanoha),0,,融合（魔法少女奈叶）,268,《魔法少女奈叶》中角色与魔导器合体的联合模式
 balancing_on_head,0,,头顶平衡,267,把物体顶在头上保持平衡
 balletcore,0,,芭蕾风,267,大量使用薄纱、缎带与柔和色调的芭蕾风穿搭
 blue_tiara,0,,蓝色头冠,267,佩戴在额前的蓝色头冠
@@ -17150,7 +17150,7 @@ sword_mastery_academy_school_uniform,0,sword_mastery_academy_uniform,剑术师�
 ultramarines,0,,极限战士,260,《战锤40K》星际战士中穿蓝色装甲的极限战士战团
 vertical-striped_one-piece_swimsuit,0,vertical-striped_swimsuit,竖条纹连体泳衣,260,带竖条纹的连体泳装
 weather_vane,0,风见鶏,风向标,260,标示风向的装置，常设于建筑顶端作装饰
-zwei_association_south_(identity)_(project_moon),0,,二协会南方人格（边狱公司）,260,边狱公司罪人加入二协会南方分部的镜像人格
+zwei_association_south_(identity)_(project_moon),0,,二协会南方（人格）（边狱公司）,260,边狱公司罪人加入二协会南方分部的镜像人格
 alstroemeria_(idolmaster),0,alstroemeria,六出花（偶像大师）,259,偶像大师闪耀色彩中三人的组合六出花
 anal_grip,0,,肛门紧夹,259,肛门紧夹被插入物、拔出时被带出
 bikini_bottom_lift,0,,掀起比基尼下装,259,掀起比基尼下装，或向身体外侧水平拉伸
@@ -17295,7 +17295,7 @@ sitting_on_wall,0,,坐在墙上,255,坐在墙头或矮墙上
 tail_around_arm,0,,尾巴绕手臂,255,尾巴缠在自己手臂上
 ten_of_hearts,0,,红桃十,255,红桃十点的扑克牌
 the_fool_(tarot),0,愚者（塔罗牌）,愚者（塔罗牌）,255,塔罗大阿卡纳中的愚者牌，常画成走到悬崖边的旅人
-thief,0,,贼,255,歧义标签，指偷窃者时请改用theft
+thief,0,,贼,255,歧义标签，指RPG盗贼职业或小偷；描绘偷窃行为时请改用theft
 too_many_scoops,0,,冰淇淋球太多,255,冰淇淋球超过四个、多到不现实的甜筒
 verbal_degradation,0,,言语羞辱,255,性行为中用言语侮辱或贬低伴侣
 chest_piercing,0,胸口穿孔|胸前钉,胸部穿刺,255,佩戴在胸部上方皮肤区域的身体穿刺饰物，区别于锁骨穿刺
@@ -17321,7 +17321,7 @@ nibbling,0,,轻咬,254,不含吞咽意图地小口咬或啃咬不能吃的东西
 novum_chaldea,0,,新迦勒底,254,新迦勒底至少三名成员出现时使用
 open_cockpit,0,,开放式驾驶舱,254,没有封闭舱盖的驾驶舱
 riding_boots,0,,马靴,254,骑马装束用的及膝长靴
-roubai_academy_school_uniform_(old),0,,鲁拜学院校服（旧）,254,《明日酱的水手服》中私立蜡梅学园（中学部）的旧款水手服校服
+roubai_academy_school_uniform_(old),0,,蜡梅学园校服（旧）,254,《明日酱的水手服》中私立蜡梅学园（中学部）的旧款水手服校服
 striped_capelet,0,,条纹小披肩,254,带条纹图案的短披肩
 tree_focus,0,,树木特写,254,以某棵特定树木为画面主景的作品
 white_spider_lily,0,,白彼岸花,254,花瓣细长反卷的白色彼岸花
@@ -17413,7 +17413,7 @@ catheter,0,pee_tube,导管,250,插入体内导尿或输液的医用导管
 chinese_spoon,0,散莲华|调羹,中国汤匙,250,短柄深勺的中式汤匙
 counting,0,,数数,250,正在数数或清点物品
 doqute_stuffed_doll,0,,DoQute等身玩偶,250,Taito推出的百厘米大型玩偶
-elmo_dormitory_outfit,0,,艾莫号宿舍装（少女前线2）,250,少女前线2中艾尔莫宿舍里的服装
+elmo_dormitory_outfit,0,,艾莫号宿舍装（少女前线2）,250,《少女前线2》中艾莫号宿舍里的服装
 gas_can,0,燃料容器,汽油罐,250,盛装汽油等液体燃料的容器
 gradient_feathers,0,,渐变羽毛,250,颜色呈渐变的羽毛
 hilt,0,,剑柄,250,刀剑上供手握持的部分
@@ -17574,7 +17574,7 @@ clitoris_tweak,0,clit_tweak|捏阴蒂,捏弄阴蒂,244,捏弄拧动阴蒂的刺�
 cz_75,0,cz-75|nz_75,CZ 75手枪,244,捷克CZUB公司1975年推出的CZ 75手枪
 delusion_(genshin_impact),0,邪眼,邪眼（原神）,244,《原神》中愚人众制造的类神之眼装置
 distracted_boyfriend_(meme),0,,分心男朋友（梗）,244,男友回头偷看别的女人的梗图
-dotera_(clothes),0,丹前|褞袍,dotera（衣服）,244,冬季穿的日式长棉袍
+dotera_(clothes),0,丹前|褞袍,丹前（衣服）,244,冬季穿的日式长棉袍
 frilled_dress_collar,0,,荷叶边连衣裙领,244,连衣裙上的荷叶边衣领
 hatsuyume,0,,初梦,244,新年做的第一个梦
 hot_drink,0,,热饮,244,冒着热气、盛在杯中的咖啡或茶等饮品
@@ -17608,7 +17608,7 @@ holding_toy_gun,0,,手持玩具枪,243,手中拿着玩具枪
 joint_(drug),0,,大麻烟卷,243,手卷的大麻烟卷
 kama_(weapon),0,,日式短镰（武器）,243,菲律宾和日本用作武器的小型镰刀
 katori_(kancolle)_(cosplay),0,,香取（舰队Collection）（角色扮演）,243,香取（舰队Collection）的角色扮演
-kotori_photobomb,0,,南小鸟乱入,243,《LoveLive!》南小鸟从画面角落冒出的梗
+kotori_photobomb,0,,南小鸟乱入,243,《Love Live!》南小鸟从画面角落冒出的梗
 kurumi-gaoka_high_school_uniform,0,,胡桃丘高中校服,243,胡桃丘高中的校服
 lantern_(e.g.o),0,,灯笼（E.G.O）,243,从肉灯笼或妖精灯笼中提取的E.G.O
 mourning,0,,哀悼,243,角色为某人离世而哀伤悼念
@@ -17663,7 +17663,7 @@ shaving_cream,0,,剃须膏,241,刮毛时用于润滑和软化毛发的膏体
 silver_nails,0,silver_fingernails,银指甲,241,银色指甲；站内建议改用 grey_nails 或 white_nails
 target_practice,0,射撃练习,打靶,241,对固定标靶练习开枪、射箭或投掷武器
 tickling_pussy,0,,挠阴部,241,用手指搔挠他人阴部逗痒
-tsab_naval_military_uniform,0,,TSAB海军军服,241,魔法少女奈叶中时空管理局海军制服
+tsab_naval_military_uniform,0,TSAB海军军服,TSAB海军军装,241,魔法少女奈叶中时空管理局海军制服
 tuba,0,,大号,241,体型最大、音域最低的铜管乐器
 uchuu_kei,0,uchuukei|宇宙系,宇宙系（时尚）,241,以太空与外星人为主题的复古未来风时尚
 ventilation_shaft,0,,通风管道,241,通风口后面的金属管道
@@ -17678,7 +17678,7 @@ fox_platoon_(blue_archive),0,,狐狸小队（蔚蓝档案）,240,《蔚蓝档案
 hat_writing,0,,帽上文字,240,帽子上印有文字
 heart_ring,0,,心形戒指,240,带心形装饰的戒指
 marine_day,0,,海洋日,240,日本七月第三个星期一的海洋日；画师需在图中或评论提及节日
-miyamori_school_uniform,0,,宫守女子高校校服,240,Miyamori学校的学生制服
+miyamori_school_uniform,0,,宫守女子高校校服,240,《天才麻将少女》中宫守女子高中的校服
 mouth_guard,0,,护齿器,240,保护牙齿的护齿器，也可用于睡眠防磨牙或牙科矫治
 narcissism,0,自己爱|自己陶酔|自我陶醉,自恋,240,角色迷恋自己的相貌或形象
 no_nut_november,0,,禁欲十一月,240,在十一月避免射精的网络挑战
@@ -17761,7 +17761,7 @@ radial_gradient_background,0,,径向渐变背景,238,呈圆形路径变化的渐
 self_milking,0,挤奶,自我挤奶,238,挤压或泵取自己乳房的乳汁
 stitched_fingers,0,,缝合的手指,238,手指上缝有缝合线
 tank_cupola,0,,坦克指挥塔,238,坦克或炮塔顶部带观察装置和舱盖的装甲凸起
-tingtang_gang_(identity)_(project_moon),0,,铁工会（人格）（边狱公司）,238,《边狱公司》中听堂帮相关的人格身份
+tingtang_gang_(identity)_(project_moon),0,,叮当帮（人格）（边狱公司）,238,《边狱公司》中叮当帮相关的人格身份
 toy_packaging,0,,玩具包装,238,商店中展示玩具出售用的包装
 umaibou,0,,美味棒,238,日本八百金（Yaokin）公司出售的圆柱形廉价玉米零食
 unworn_apron,0,apron_removed,未穿的围裙,238,出现在画面中但没被穿着的围裙
@@ -17823,7 +17823,7 @@ convenient_head,0,,以头部遮挡私处,235,用他人头部或动物角色的�
 cross-species_cosplay,0,,跨物种角色扮演,235,兽娘被画上其他物种的兽耳或尾巴
 cutlery,0,,餐具,235,刀叉勺等进食用的手持餐具
 domino_high_school_uniform,0,,童实野高中校服,235,游戏王中童实野高中的校服
-elizabeth_bathory_(fate)_(cosplay),0,,伊丽莎白·巴托里（Fate）（角色扮演）,235,扮演Fate中伊丽莎白·巴托里的cosplay
+elizabeth_bathory_(fate)_(cosplay),0,,伊丽莎白·巴托里（Fate）（角色扮演）,235,《Fate》系列中伊丽莎白·巴托里的角色扮演
 elucidator,0,,阐释者,235,刀剑神域中桐人主要使用的黑剑
 excessive_armpit_hair,0,,腋毛过浓,235,浓密过长、未修剪的腋毛
 fake_nose,0,,假鼻子,235,装扮用的假鼻子
@@ -17900,7 +17900,7 @@ racism,0,人种差别,种族主义,233,针对种族、民族或国籍的歧视�
 ryoubu_torii,0,,两部鸟居,233,主柱前后各带两根小柱的鸟居
 spoon_straw,0,,勺形吸管,233,一端做成小勺的吸管
 throwing_poke_ball,0,,投出精灵球,233,角色投出精灵球的画面
-u's_3rd_years,0,,μ's三年级组,233,《LoveLive!》μ's的三年级三人组
+u's_3rd_years,0,,μ's三年级组,233,《Love Live!》μ's的三年级三人组
 walfie_(style),0,,沃尔菲（风格）,233,模仿Walfie独特Q版画风的图，现多指其VTuber动画风格
 heart_pirates_jolly_roger_(one_piece),0,heart_pirates_jolly_roger|罗海贼团旗帜,心脏海贼团海贼旗（航海王）,233,《航海王》中特拉法尔加·罗率领的心脏海贼团笑脸骷髅旗帜
 oversized_coat,0,大码大衣,宽大外套,233,尺码明显偏大、衣摆与袖子宽大垂落的外套
@@ -18048,7 +18048,7 @@ midriff_tattoo,0,,腰腹刺青,227,位于腰腹两侧或背部的刺青
 open_cuffs,0,,解开的袖口,227,袖口扣子未系上的状态
 paw_tattoo,0,paw_print_tattoo,爪印纹身,227,爪印形状的纹身
 pumpkin_on_head,0,,头顶南瓜,227,头顶放着一个南瓜的角色
-shindouji_school_uniform,0,,新道寺女子高中校服,227,Shindouji女子高中的校服
+shindouji_school_uniform,0,,新道寺女子高中校服,227,《天才麻将少女》中新道寺女子高中的校服
 skirt_under_kimono,0,,和服下的裙子,227,穿在和服下面的裙子
 suction_tentacles,0,,吸吮触手,227,末端带开口可吸吮的触手
 teddy_bear_hair_ornament,0,,泰迪熊发饰,227,泰迪熊形状的发饰或发夹
@@ -18057,7 +18057,7 @@ veil_over_eyes,0,,面纱遮眼,227,面纱覆盖在双眼上的样子
 yellow_assault_visor,0,,黄色突击面罩,227,黄色的突击型护目面罩
 axe_kick,0,,下劈腿,226,直腿高抬再向下劈的踢法；仅画下劈时须同时呈现上升阶段
 bedwetting,0,,尿床,226,睡眠中不自主排尿的尿床现象
-black_rock_shooter_(character)_(cosplay),0,,黑岩射手（角色扮演）,226,扮演黑岩射手的角色扮演
+black_rock_shooter_(character)_(cosplay),0,,黑岩射手（角色扮演）,226,黑岩射手的角色扮演
 brown_bandeau,0,,棕色抹胸,226,棕色抹胸式内衣，横裹胸部的宽带
 carrier,0,,载体,226,用作载体的物体或人员
 channel_(caststation)_(style),0,,channel画风（CASTSTATION）,226,模仿CASTSTATION动画MV的粗线平涂画风
@@ -18074,7 +18074,7 @@ prisma_illya_(cosplay),0,,魔法少女伊莉雅（角色扮演）,226,Fate系列
 sand_dune,0,,沙丘,226,风吹沙堆积成的沙质丘地
 scar_on_hip,0,,髋部伤疤,226,位于髋部的伤疤
 spotted_tail,0,,斑点尾巴,226,带斑点花纹的尾巴
-tachihanabishi,0,,立花菱体位,226,日本江户“四十八手”传统性交体位之一“立花菱”
+tachihanabishi,0,,立花菱体位,226,日本江户「四十八手」传统性交体位之一「立花菱」
 torn_apron,0,,撕裂的围裙,226,被撕开、出现破口的围裙
 twilight_(e.g.o),0,,暮光（E.G.O）,226,《脑叶公司》等 Project Moon 作品中从异想体「终末鸟」提取的 E.G.O
 zoomer_slang,0,,Z世代俚语,226,使用Z世代网络俚语的图片
@@ -18257,7 +18257,7 @@ venus_(planet),0,金星,金星,220,太阳系第二颗行星，位于水星与地
 youkai_watch_(object),0,,妖怪手表（物品）,220,《妖怪手表》中的手表道具
 akiha_school_uniform,0,,秋叶女子高中校服（BanG Dream!）,219,BanG Dream!梦限大中秋叶女子高中的校服
 american_flag_pants,0,,美国国旗裤,219,印有美国国旗图案的长裤
-aquila_(symbol),0,,天鹰座（符号）,219,《战锤40K》人类帝国的双头鹰徽（Imperial Aquila）或罗马鹰徽标志
+aquila_(symbol),0,,鹰徽（符号）,219,《战锤40K》人类帝国的双头鹰徽（Imperial Aquila）或罗马鹰徽标志
 back_spikes,0,,背部尖刺,219,背部突出的尖刺
 bandaid_on_ass,0,,臀部创可贴,219,臀部贴着创可贴
 body_control,0,,身体控制,219,意识清醒但身体被他人操控的状态
@@ -18463,7 +18463,7 @@ double_middle_w,0,,双手中指W手势,213,双手比出中指W手势
 front_and_back,0,,正面与背面,213,同一角色正面与背面并排出现
 geometry,0,,几何学,213,研究角度、长度等图形性质的数学分支
 golden_generation_(umamusume),0,,黄金世代（赛马娘）,213,《赛马娘》中以1998年经典世代为原型的组合
-hong_meiling_(cosplay),0,,红美铃（角色扮演）,213,扮演《东方Project》红美铃的角色扮演
+hong_meiling_(cosplay),0,,红美铃（角色扮演）,213,《东方Project》红美铃的角色扮演
 justina_follower_(blue_archive)_(cosplay),0,,尤斯蒂娜信徒（蔚蓝档案）（角色扮演）,213,尤斯蒂娜信徒（蔚蓝档案）的角色扮演
 licking_leg,0,,舔腿,213,用舌头舔对方腿部的动作
 low-tied_medium_hair,0,,低扎中发,213,在发中或发尾低位束起的中长发
@@ -18737,7 +18737,7 @@ licking_tip,0,,舔顶端,205,口交时用舌头舔龟头
 nintendo_64_controller,0,,任天堂64手柄,205,N64的三叉造型手柄，中央带摇杆
 nipple_sleeves,0,nipple_sleeve,乳头套环,205,套在乳头上的环形首饰，不穿透皮肤
 photographer,0,,摄影师,205,以拍照为业或拍照的人
-pinky_(identity)_(project_moon),0,,小指（边狱公司）,205,《边狱公司》中与小指帮相关的身份
+pinky_(identity)_(project_moon),0,,小指（人格）（边狱公司）,205,《边狱公司》中与小指帮相关的身份
 purple_pansy,0,,紫色三色堇,205,紫色的三色堇花朵
 purple_turban,0,,紫色缠头巾,205,紫色缠头巾，缠绕在头上的布巾
 range_finder,0,,测距仪,205,测量目标距离的测距仪
@@ -19109,7 +19109,7 @@ yin_yang_earrings,0,,阴阳耳环,195,阴阳鱼形状的耳环
 lolita-ouji_pair,0,Lolita与Ouji配对穿搭,洛丽塔与王子装搭档,195,至少一名穿着洛丽塔服饰与至少一名穿着王子装（Ouji）的成对搭配造型
 reaching_into_cleavage,0,,手伸入乳沟,194,将手伸入自己或他人的乳沟内，仿佛在拿取物品
 7-string_guitar,0,,七弦吉他,194,有七根弦的吉他
-anya_(spy_x_family)_(cosplay),0,,阿尼亚·福杰（间谍过家家）（角色扮演）,194,扮演间谍过家家阿尼亚的角色扮演
+anya_(spy_x_family)_(cosplay),0,,阿尼亚·福杰（间谍过家家）（角色扮演）,194,间谍过家家阿尼亚的角色扮演
 bag_on_lap,0,,膝盖上的袋子,194,放在膝上的包或袋子
 bikini_ribbon,0,,比基尼缎带,194,带缎带装饰的比基尼
 black_nipples,0,,黑色乳头,194,颜色呈黑色的乳头
@@ -19185,7 +19185,7 @@ gradient_flower,0,,渐变花,192,颜色呈渐变的花
 holding_shawl,0,,拿着披肩,192,手里拿着披肩，女式外搭
 indonesian_clothes,0,indonesian_style,印尼服饰,192,印尼传统服饰，如可芭雅等
 innertube_with_ears,0,,带耳朵的泳圈,192,带动物耳朵造型的泳圈
-kalina_ann_(weapon),0,,卡利娜·安（武器）,192,《鬼泣》Lady 使用的卡莉娜·安火箭发射器
+kalina_ann_(weapon),0,,卡利娜·安（武器）,192,《鬼泣》Lady使用的卡利娜·安火箭发射器
 leather_dress,0,,皮连衣裙,192,皮革制成的连衣裙
 long_toes,0,,长脚趾,192,明显修长的脚趾
 lotus_pedestal,0,,莲花基座,192,佛菩萨或印度教神祇坐立的莲花台座
@@ -19235,7 +19235,7 @@ stitching,0,,缝合,191,用针线缝制的动作
 tiger_print_bikini,0,,虎纹比基尼,191,虎纹图案的比基尼
 unworn_male_underwear,0,male_underwear_removed,未穿的男性内衣,191,画面中出现但未被穿着的男性内裤
 v_buckle,0,,V扣,191,假面骑士龙骑中使用的V带扣腰带
-viltrumite_clothes,0,,维特鲁姆人服装,191,维特鲁姆人常穿的双色紧身战衣
+viltrumite_clothes,0,,维特鲁姆人服装,191,《无敌少侠》中维特鲁姆人常穿的双色紧身战衣
 wet_pants,0,,湿裤,191,被水浸湿的裤子
 wrist_wings,0,,手腕翅膀,191,装饰在手腕上的小翅膀
 awataguchi_family_(touken_ranbu),0,,粟田口家族（刀剑乱舞）,190,《刀剑乱舞》中粟田口派三振以上同框的组合
@@ -19279,7 +19279,7 @@ vending_cart,0,food_cart,售货推车,190,用于售卖食品或商品的手推�
 yakimochi,0,,烤麻糬,190,用传统做法做好后再放上烤架烤的麻糬
 leopard_print_dress,0,豹纹裙,豹纹连衣裙,190,印有豹纹图案的连衣裙
 hollow_purple_(jujutsu_kaisen),0,虚式茈|Hollow_Purple|gojou's_imaginary_technique|虚式“茈”,虚式「茈」（咒术回战）,190,《咒术回战》中五条悟结合术式顺转「苍」与反转「赫」使出的假想质量必杀技
-afterglow_(bang_dream!),0,afterglow,Afterglow（BanG Dream!）,189,BanG Dream!中的五人乐队Afterglow
+afterglow_(bang_dream!),0,,Afterglow（BanG Dream!）,189,BanG Dream!中的五人乐队Afterglow
 aiming_up,0,,向上瞄准,189,向上方瞄准的姿势
 armadillo_ears,0,,犰狳耳朵,189,犰狳耳朵造型的兽耳
 australian_flag,0,,澳大利亚国旗,189,含米字旗与南十字星图案的澳大利亚国旗
@@ -19334,7 +19334,7 @@ adjusting_sleeves,0,,调整袖子,188,整理、拉好衣服的袖子
 aqua_pajamas,0,,水色睡衣,188,水色（蓝绿色）的睡衣
 armored_corset,0,,装甲紧身胸衣,188,金属制的装甲紧身胸衣
 badger_ears,0,,獾耳,188,獾耳朵造型的兽耳
-cafe_maid_(love_live!),0,cafe_maid_(love_live),咖啡厅女仆（LoveLive!学园偶像祭）,188,《LoveLive!学园偶像祭》的咖啡厅女仆服装
+cafe_maid_(love_live!),0,cafe_maid_(love_live),咖啡厅女仆（Love Live! 学园偶像祭）,188,《Love Live! 学园偶像祭》的咖啡厅女仆服装
 collapsed,0,,倒地不起,188,倒地不起或瘫倒的状态
 contempt_awe_(e.g.o),0,,蔑视敬畏（E.G.O）,188,《边狱公司》中由「蔑视螺旋」异想体提取的E.G.O
 convenient_hand,0,,巧妙遮挡的手,188,用手挡住关键部位
@@ -19479,7 +19479,7 @@ punched,0,,被拳击击中的样子,185,被拳头击中后的样子
 rapping,0,,说唱,185,伴随节奏念唱押韵歌词的说唱
 rasengan,0,螺旋丸,螺旋丸,185,《火影忍者》中鸣人的招牌忍术螺旋丸
 red_leaf,0,,红叶,185,秋天等呈红色的叶片
-seia_(blue_archive)_(cosplay),0,,圣娅（蔚蓝档案）（角色扮演）,185,扮演《蔚蓝档案》圣娅的cosplay
+seia_(blue_archive)_(cosplay),0,,圣娅（蔚蓝档案）（角色扮演）,185,《蔚蓝档案》圣娅的角色扮演
 shikairo_days_dance_(meme),0,,鹿乃子舞蹈（梗）,185,配合《鹿色Days》循环动画的舞蹈梗
 side-tie_shorts,0,,侧系带短裤,185,两侧用系带固定的短裤
 sparkle_earrings,0,,闪光耳环,185,闪光形状的耳环
@@ -19491,9 +19491,9 @@ united_states_medal_of_honor,0,congressional_medal_of_honor,美国荣誉勋章,1
 vertical-striped_sports_bra,0,,竖条纹运动内衣,185,带竖条纹的运动内衣
 yebisu,0,,惠比寿,185,札幌啤酒生产的惠比寿啤酒
 empty_sleeve,0,断臂空袖,空袖筒,185,截肢断臂的角色仍按双臂健全的方式穿着带袖衣物，区别于把手臂抽出袖子的 arm_out_of_sleeve
-9s_(nier:automata)_(cosplay),0,,9S（尼尔：机械纪元）（角色扮演）,184,扮演尼尔：机械纪元中9S的角色扮演
+9s_(nier:automata)_(cosplay),0,,9S（尼尔：机械纪元）（角色扮演）,184,尼尔：机械纪元中9S的角色扮演
 alternate_tail,0,,尾巴变更,184,角色长出与原本不同的尾巴
-amatsukaze_(kancolle)_(cosplay),0,,天津风（舰队Collection）（角色扮演）,184,扮演舰队Collection天津风的角色扮演
+amatsukaze_(kancolle)_(cosplay),0,,天津风（舰队Collection）（角色扮演）,184,舰队Collection天津风的角色扮演
 battle_effectiveness_award,0,battle_efficiency_award,战斗效能奖,184,美国海军颁发给竞赛优胜舰艇的奖项
 bite_mark_on_hand,0,,手上咬痕,184,手上留下的咬痕
 black_garter,0,,黑色袜圈,184,套在大腿上的黑色袜带圈
@@ -19605,7 +19605,7 @@ pride_month,0,pridemonth,骄傲月,182,每年六月庆祝的LGBTQ+骄傲月
 radar_chart,0,,雷达图,182,用多边形显示多项能力数值的雷达图
 rhinoceros,0,,犀牛,182,有厚皮、鼻上生角的奇蹄目动物
 saigyouji_yuyuko_(cosplay),0,,西行寺幽幽子（角色扮演）,182,扮演东方Project中的西行寺幽幽子
-shirt_ribbon,0,,衬衫丝带,182,附在衬衫上的丝带
+shirt_ribbon,0,衬衫丝带,衬衫缎带,182,附在衬衫上的缎带
 sig_sauer_p320,0,p320,西格绍尔P320手枪,182,西格绍尔生产的模块化击针式半自动手枪
 spoken_flower,0,,气泡里的花,182,气泡里出现的花朵符号
 stomach_ache,0,,腹痛,182,腹部疼痛或咕咕作响
@@ -19623,7 +19623,7 @@ zipper_panties,0,,拉链内裤,182,带有拉链的内裤
 unzipping_another's_clothes,0,帮别人拉拉链,拉开他人衣服拉链,182,主动拉开另一名角色衣物拉链的动作，若拉链已处于敞开状态则使用 unzipped
 muscular_legs,0,大腿筋|蹴られたくない剛脚,肌肉腿,181,腿部肌肉线条结实发达的双腿
 adjusting_shorts,0,,调整短裤,181,整理身上穿的短裤使之更舒适
-agnes_tachyon_(umamusume)_(cosplay),0,,爱丽速子（赛马娘）（角色扮演）,181,扮演赛马娘爱丽速子的角色扮演
+agnes_tachyon_(umamusume)_(cosplay),0,,爱丽速子（赛马娘）（角色扮演）,181,赛马娘爱丽速子的角色扮演
 armored_animal,0,,装甲动物,181,身披盔甲的动物或怪物
 atsuko's_grin_(meme),0,atsuko_grin,亚津子咧嘴笑（梗）,181,《蔚蓝档案》官方四格中Atsuko咧嘴笑被改图的梗
 axolotl_ears,0,,美西螈耳,181,形似美西螈外鳃的兽耳
@@ -19714,9 +19714,9 @@ holding_tentacle,0,,手持触手,179,手里握着一条触手
 latex_bra,0,,乳胶胸罩,179,用乳胶制成的胸罩
 me!me!me!_dance_(meme),0,hip_sway_dance|zero_two_dance,ME!ME!ME! 舞蹈（梗）,179,《Me!Me!Me!》动画音乐视频中出现的特定舞蹈
 megurine_luka_(cosplay),0,,巡音流歌（角色扮演）,179,VOCALOID巡音流歌的角色扮演
-nagato_yuki_(cosplay),0,,长门有希（角色扮演）,179,扮演长门有希的角色扮演
+nagato_yuki_(cosplay),0,,长门有希（角色扮演）,179,长门有希的角色扮演
 planking,0,,平板支撑,179,以手肘和脚尖支撑、身体保持平直的等长核心训练
-print_collar,0,,印花领圈,179,印有图案的衣领
+print_collar,0,印花领圈,印花颈圈,179,印有图案的衣领
 print_tabard,0,,印花罩袍,179,印有图案的罩袍
 puffing_up,0,raised_hackles,鼓胀身体威吓,179,动物为威吓对手而鼓胀身体
 see-through_tank_top,0,,透视背心,179,透明或半透明材质的背心
@@ -19740,7 +19740,7 @@ extended_upskirt,0,,深度裙底走光,178,裙下露出骨盆以外，如上腹�
 eyewear_switch,0,glasses_switch,交换眼镜,178,两个角色互戴或试戴对方的眼镜
 fade_(haircut),0,,渐变剪发,178,从头顶向发际线逐渐变短的男士渐变发型
 fiat_500,0,,菲亚特500,178,菲亚特于1957年推出的双门小型车
-finger_ribbon,0,,手指丝带,178,系在手指上的缎带
+finger_ribbon,0,手指丝带,手指缎带,178,系在手指上的缎带
 gold_piercing,0,,金穿刺饰品,178,黄金制成的穿刺饰品
 hand_in_pantyhose,0,,手伸入连裤袜,178,手伸进连裤袜里
 hat_bobbles,0,,帽上饰珠,178,附在帽子上的饰件，常为成对、反光的球形饰件
@@ -19810,7 +19810,7 @@ cross_cutout,0,,十字形镂空,176,十字形状的衣物镂空
 eevee_tail,0,,伊布尾巴,176,角色长着《宝可梦》伊布的尾巴
 ginyu_force_pose,0,,基纽特战队姿势,176,《龙珠》基纽特战队的招牌团体姿势
 graph_paper,0,,方格纸,176,印有细密方格、用于画函数图的纸
-graphia_academy_school_uniform,0,graphia_academy_uniform|绘世学院校服,绘世学院校服,176,《崩坏：星穹铁道》格拉菲亚学园的校服
+graphia_academy_school_uniform,0,graphia_academy_uniform|绘世学院校服,绘世学院校服,176,《崩坏：星穹铁道》绘世学院的校服
 limp_wrist,0,,手腕软垂,176,手部完全放松下垂的手腕姿势
 liquid_weapon,0,,液体武器,176,液体凝聚成武器形状
 mayan_clothes,0,,玛雅服装,176,玛雅文化中的人们所穿的服饰
@@ -19821,7 +19821,7 @@ prelati's_spellbook,0,,螺湮城教本,176,《Fate/Zero》中Caster持有的魔�
 rabbit_pajamas,0,bunny_pajamas,兔子睡衣,176,兔子主题的睡衣
 ribbed_camisole,0,,罗纹吊带背心,176,有罗纹质感的吊带背心
 ship's_wheel_ornament,0,,船舵装饰,176,舵轮形状的装饰
-sonobeno_high_school_uniform,0,,苑生野高中校服,176,《你的回合》（キミガシネ）中苑生野高中的学生制服
+sonobeno_high_school_uniform,0,,园边之高中校服,176,《你去死吧》（キミガシネ）中园边之高中的学生制服
 statuette,0,,塑像,176,高约不超过60厘米、便于携带的小型雕塑
 stump_cover,0,,残肢套,176,覆盖截肢残端的布料或乳胶护套
 thigh_peek,0,,大腿微露,176,衣服或裙摆下隐约露出大腿
@@ -19857,7 +19857,7 @@ loincloth_lift,0,,掀起遮裆布,175,遮裆布被向上掀起
 mascara_wand,0,spoolie_brush,睫毛刷,175,睫毛膏瓶中用于涂抹的刷棒
 mikumikudance,0,miku_miku_dance,MikuMikuDance,175,用于引用或戏仿 MikuMikuDance 软件；软件制作的作品使用 mikumikudance_(medium)
 mutsuki_face_(blue_archive),0,,睦月脸（蔚蓝档案）,175,源自蔚蓝档案睦月3D模型得意表情的梗
-my_melody_(cosplay),0,,美乐蒂（角色扮演）,175,扮演美乐蒂的角色扮演
+my_melody_(cosplay),0,,美乐蒂（角色扮演）,175,美乐蒂的角色扮演
 nero_claudius_(bride)_(fate)_(cosplay),0,,尼禄·克劳狄乌斯（新娘）（Fate）（角色扮演）,175,Fate系列尼禄·克劳狄乌斯（新娘）的角色扮演
 pelvic_thrust,0,,顶胯,175,向前顶动骨盆的动作
 print_robe,0,,印花长袍,175,印有图案的长袍
@@ -20064,7 +20064,7 @@ elephant_girl,0,,大象女孩,170,带象耳或象尾等特征的女孩
 furina_(genshin_impact)_(cosplay),0,,芙宁娜（原神）（角色扮演）,170,《原神》芙宁娜的角色扮演
 hair_weapon,0,,头发武器,170,化作或连接武器形态的头发
 http_404,0,404_error|404_not_found,HTTP 404错误,170,表示所访问资源不存在的HTTP 404错误
-ikari_shinji_(cosplay),0,,碇真嗣（角色扮演）,170,扮演《新世纪福音战士》碇真嗣的角色扮演
+ikari_shinji_(cosplay),0,,碇真嗣（角色扮演）,170,《新世纪福音战士》碇真嗣的角色扮演
 kanji_focus,0,,汉字聚焦,170,以汉字作为画面设计元素或视觉焦点
 katori_squad's_uniform,0,,香取小队制服,170,境界触发者中香取小队的制服
 kei_car,0,,轻型车（K-Car）,170,日本轻型汽车规格的小型汽车
@@ -20119,7 +20119,7 @@ intertwined_fate_(genshin_impact),0,,纠缠之缘,169,《原神》限定祈愿�
 life_at_the_hakurei_shrine_(touhou),0,,博丽神社的日常（东方Project）,169,描绘博丽神社至少三名居民共同生活的画面
 lifted_by_cursor,0,,被光标提起,169,被电脑光标提起衣物或身体
 lock_necklace,0,,锁形项链,169,挂着锁形吊坠的项链
-makima_(chainsaw_man)_(cosplay),0,,玛奇玛（电锯人）（角色扮演）,169,扮演《电锯人》玛奇玛的角色扮演
+makima_(chainsaw_man)_(cosplay),0,,玛奇玛（电锯人）（角色扮演）,169,《电锯人》玛奇玛的角色扮演
 neck_brace,0,cervical_collar,颈托,169,支撑固定颈部的护具，伤后或术后使用
 nissin_cup_noodle_seafood,0,,日清杯面海鲜味,169,日清杯面的海鲜味版本，含北海道牛奶等变种
 osmanthus_blade,0,,金木犀之剑,169,《刀剑神域》Alicization篇中爱丽丝使用的金木犀之剑
@@ -20400,7 +20400,7 @@ volkswagen_type_2,0,,大众2型,163,大众1950年起生产的厢式车T1等车�
 wraparound_tape_gag,0,,环绕胶带口塞,163,缠绕整个头部的胶带口塞，可能压住或绕过头发
 downwards_mars_symbol,0,倒置男性符号,朝下火星符号,163,箭头朝下绘制的火星（♂）符号，外观容易与金星（♀）符号混淆
 adaptation_comparison,0,,改编版本对比,162,展示同一角色在不同改编作品中设计的对比
-aerith_gainsborough_(cosplay),0,,爱丽丝·盖恩斯巴勒（角色扮演）,162,扮演最终幻想VII爱丽丝的角色扮演
+aerith_gainsborough_(cosplay),0,,爱丽丝·盖恩斯巴勒（角色扮演）,162,最终幻想VII爱丽丝的角色扮演
 airsoft,0,,气枪对抗运动,162,使用气枪发射塑料弹的生存游戏
 beaver,0,河狸,海狸,162,北半球的大型半水生啮齿动物海狸
 blunderbuss,0,,喇叭口火枪,162,大口径、枪口外扩的喇叭口火枪
@@ -20512,7 +20512,7 @@ tearing_paper,0,,撕裂纸,161,撕扯纸张的动作
 the_sun_(tarot),0,太阳,太阳（塔罗牌）,161,塔罗牌大阿尔卡那第十九张，常画成人脸太阳
 thigh_cutting,0,,大腿割伤,161,大腿遭割伤、即将被割或刚被割伤的画面，可为自伤或割伤他人
 two-tone_sash,0,,双色绶带,161,恰好由两种基色构成的绶带
-umbrella_ribbon,0,,伞上丝带,161,装饰在伞上的丝带，常垂在伞缘或缠住伞柄
+umbrella_ribbon,0,伞上丝带,伞上缎带,161,装饰在伞上的缎带，常垂在伞缘或缠住伞柄
 un_uniform_(muv-luv),0,国連軍制服,联合国军服（Muv-Luv）,161,《Muv-Luv》中联合国部队军官与卫士的正式军装
 white_armpit_hair,0,,白色腋毛,161,腋下生长的白色腋毛
 yellow_light,0,,黄光,161,呈黄色的光线或灯光
@@ -20537,7 +20537,7 @@ high_schoolmate_(idolmaster),0,,高中同学装（偶像大师）,160,《偶像�
 hollow_(bleach),0,虚（境·界）|虚（死神）,虚（死神）,160,《死神》中堕落成怪物形态的亡魂虚
 kamchatka_lily,0,,堪察加百合,160,开钟形花的堪察加贝母
 kissing_leg,0,,亲吻腿,160,亲吻对方大腿或小腿的动作
-kokiri_sword,0,,科克里之剑（塞尔达传说）,160,《塞尔达传说》中幼年林克的科奇利剑
+kokiri_sword,0,,科奇利之剑（塞尔达传说）,160,《塞尔达传说》中幼年林克的科奇利剑
 licking_thigh,0,,舔大腿,160,用舌头舔舐对方大腿的动作
 mandalorian_helmet,0,,曼达洛头盔,160,《星球大战》曼达洛人标志性的T形面甲头盔
 mechanical_head,0,,机械头,160,头部为机械构造的角色
@@ -20572,7 +20572,7 @@ yukadon_on_viewer,0,,对观者地咚,160,角色对观看者做地咚、把观众
 amber_(gemstone),0,琥珀,琥珀（宝石）,159,树脂化石形成的琥珀宝石
 argyle_necktie,0,,菱格领带,159,带菱形格纹的领带，勿与格子领带混淆
 b-komachi_(new),0,,新B小町,159,《我推的孩子》新生 B 小町；三人同框或直接提及组合时使用
-bb_dubai_(fate)_(cosplay),0,,BB·迪拜（FGO）（角色扮演）,159,扮演FGO中BB迪拜的角色扮演
+bb_dubai_(fate)_(cosplay),0,,BB迪拜（Fate系列）（角色扮演）,159,《FGO》中BB迪拜的角色扮演
 blue_raincoat,0,,蓝色雨衣,159,防水材质的蓝色雨衣
 chi-hatan_(emblem),0,,知波单学园（校徽）,159,《少女与战车》知波单学园的校徽
 clippers,0,剪钳,剪子,159,修剪小枝、模型或线头的短刃剪
@@ -20673,7 +20673,7 @@ stuffed_turtle,0,,乌龟玩偶,158,乌龟形状的毛绒玩具
 time_patrol_(dragon_ball),0,,时空巡逻队（龙珠）,158,《龙珠》中维护时间秩序的时空巡逻队
 too_many_lipstick_marks,0,,口红印过多,158,被亲得满身口红印的角色
 type_97_chi-ha,0,97式中戦車|九七式中戦車,97式中战车,158,二战日军开发的97式中战车
-touhou_22nd_popularity_poll,0,toho_vote22,第22届东方人气投票,158,THWiki 于 2026 年 8 月举办的第 22 届《东方Project》人气投票相关创作
+touhou_22nd_popularity_poll,0,toho_vote22,第22届东方人气投票,158,2026年8月举办的第22届《东方Project》人气投票相关创作
 in_suitcase,0,藏在手提箱中,在行李箱里,158,角色全身或部分身体钻进或被装进行李箱中
 armadillo,0,,犰狳,157,身披骨质甲片的犰狳
 bandage_in_mouth,0,,嘴里绷带,157,嘴里或嘴周缠着绷带
@@ -20833,7 +20833,7 @@ foxtail,0,,狗尾草,154,狗尾草等穗状禾草
 ghost_in_the_shell_lineup,0,,攻壳机动队站位图,154,模仿《攻壳机动队》片头的人物站位图
 granulated_sugar,0,sugar_(food)|white_sugar,砂糖,154,颗粒状的白砂糖
 grills,0,,金属牙套,154,套在牙齿上的金属饰套
-haigure_pose,0,,haigure姿势,154,穿高开叉紧身衣，呈罗圈腿姿势，双臂指向裆部
+haigure_pose,0,,高衩姿势,154,穿高开叉紧身衣，呈罗圈腿姿势，双臂指向裆部
 hand_on_own_opposite_hip,0,,手放在对侧胯上,154,手放在自己对侧的胯部
 hand_tail,0,,手尾,154,末端是手的尾巴
 heart-shift_bracelets,0,,心换手环（SHY）,154,《SHY》中的心换手环
@@ -21031,7 +21031,7 @@ yubi_yubi_(inugami_korone),0,,手指手指（戌神沁音）,151,戌神沁音的
 american_flag_tattoo,0,,美国国旗纹身,150,美国国旗图案的纹身
 automaton_(object),0,自动人形,自动机（物体）,150,能按既定程序自动运作的自动机械
 beaded_penis,0,,串珠状阴茎,150,表面有串珠状突起的阴茎
-bibi_(love_live!),0,bibi,BiBi（LoveLive!）,150,《LoveLive!》中由三人组成的组合BiBi
+bibi_(love_live!),0,bibi,BiBi（Love Live!）,150,《Love Live!》中由三人组成的组合BiBi
 black_chaps,0,,黑色皮套裤,150,骑马时套在腿上的黑色皮套裤
 caved_(touhou),0,,被角顶穿（东方Project梗）,150,东方Project中用角顶穿或侵犯的梗
 crackling_energy,0,,噼啪电能,150,噼啪作响的放电能量
@@ -21168,7 +21168,7 @@ planted_axe,0,,插在物体上的斧头,148,斧刃劈入或插在地面、物体
 pocky_strawberry,0,,草莓百奇,148,粉色的草莓味百奇饼干棒
 red_cross_armband,0,,红十字臂章,148,带红十字标志的臂章
 remote_control_vehicle,0,,遥控车辆,148,用遥控器操纵的无人载具
-shi_association_south_(identity)_(project_moon),0,,死协会南部（边狱公司）,148,《边狱公司》死协会南部的人格
+shi_association_south_(identity)_(project_moon),0,,死协会南部（人格）（边狱公司）,148,《边狱公司》死协会南部的人格
 shirt_over_head,0,,衬衫在头上,148,衬衫套在头上的样子
 shopping_district,0,商店街,商圈,148,集中了众多商店的街区
 sparse_ass_hair,0,,稀疏臀毛,148,臀部稀疏的体毛
@@ -21255,7 +21255,7 @@ glowing_arrow,0,,发光的箭,146,散发着光芒的箭
 gripping_clothes,0,,攥紧衣服,146,已废弃，请改用 assisted_exposure、pinching_sleeves、clothes_lift、clothes_pull、clothes_tug 等具体标签
 guilty_gear_strive_x_tower_records,0,,罪恶装备STRIVE×Tower Records联动,146,罪恶装备STRIVE与Tower Records联动
 hand_in_another's_pocket,0,,手伸入他人口袋,146,手伸进他人的口袋里
-ibaraki_kasen_(cosplay),0,,茨木华扇（角色扮演）,146,扮演《东方Project》茨木华扇的角色扮演
+ibaraki_kasen_(cosplay),0,,茨木华扇（角色扮演）,146,《东方Project》茨木华扇的角色扮演
 ice_shaver,0,,刨冰机,146,刨制碎冰的刨冰机
 implied_footjob,0,,暗示足交,146,看不到阴茎但暗示正在足交
 lacrosse_stick,0,,长曲棍球杆,146,长曲棍球运动中带网兜的长柄球杆
@@ -21292,7 +21292,7 @@ wavy_background,0,,波浪背景,146,带波浪状纹样的画面背景
 wet_bra,0,,湿胸罩,146,被水浸湿的胸罩
 zanscare,0,,赞斯卡尔帝国,146,《机动战士V高达》中的母权制宇宙帝国反派势力
 kuja_pirates_jolly_roger_(one_piece),0,kuja_pirates_jolly_roger|女儿岛海贼旗,九蛇海贼团海贼旗（航海王）,146,《航海王》中波雅·汉库克率领的九蛇海贼团九蛇骷髅旗帜
-color-adjusted_cosplay,0,配合发色肤色改色cosplay,调色版角色扮演,146,将所扮演角色的服装配色调整为与穿着者自身发色或肤色相协调的 cosplay
+color-adjusted_cosplay,0,配合发色肤色改色cosplay,调色版角色扮演,146,将原型角色的服装配色调整为与穿着者自身发色或肤色相协调的角色扮演
 9a-91,0,,9A-91步枪,145,俄罗斯9A-91紧凑型突击步枪
 adapted_hairstyle,0,,改编发型,145,角色换短发、原发型由旁置物品呈现
 angel's_swimsuit_(idolmaster),0,,天使的泳衣（偶像大师）,145,偶像大师中的官方泳装天使的泳衣
@@ -21364,7 +21364,7 @@ game_show,0,,游戏节目,144,参赛者进行游戏竞赛的电视节目
 genderswap_aware,0,,察觉性转,144,角色察觉到有人的性别被转换
 good_morning_my_brother!_(meme),0,,早安我的兄弟！（梗）,144,动画中姐姐用英语叫醒弟弟的梗
 h&k_mark_23,0,,HK Mark 23手枪,144,美军特种部队采用的.45口径手枪
-himematsu_school_uniform,0,,姬松学园校服,144,姬松学园的校服
+himematsu_school_uniform,0,,姬松学园校服,144,《天才麻将少女》中姬松高中的校服
 holding_curling_iron,0,,手持卷发棒,144,手里拿着卷发棒
 holding_halo,0,,手持光环,144,用手拿着光环
 immersed,0,,浸没,144,建筑或载具等物体完全没入液体中
@@ -21466,7 +21466,7 @@ kawakami_academy_school_uniform,0,kawakami_academy_uniform,川神学园校服（
 kimoi_girls_(meme),0,easy_mode|kimoi_girls,恶心女孩（梗）,142,漫画中嘲笑处男的恶心女孩梗图
 lantern_earrings,0,,灯笼耳环,142,灯笼形状的耳环
 level_up,0,,升级,142,画面中出现升级提示文字
-marnie_(pokemon)_(cosplay),0,,玛俐（宝可梦）（角色扮演）,142,扮演《宝可梦》玛俐的角色扮演
+marnie_(pokemon)_(cosplay),0,,玛俐（宝可梦）（角色扮演）,142,《宝可梦》玛俐的角色扮演
 mucus,0,黏液,粘液,142,角色身上的黏液
 multicolored_choker,0,,多彩项圈,142,有两种以上颜色的项圈
 myouren_temple,0,命莲寺,命莲寺,142,东方Project中的佛教寺院命莲寺
@@ -21493,7 +21493,7 @@ turtleneck_capelet,0,,高领短斗篷,142,带高领的短斗篷
 two-tone_tube_top,0,,双色抹胸,142,由两种颜色构成的抹胸
 two_of_clubs,0,,梅花2,142,梅花2的扑克牌
 waist_tassel,0,,腰部流苏,142,挂在腰部的流苏装饰
-yokosuka_girls_marine_high_school_swimsuit,0,,横须贺女子海洋高中泳衣,142,横须贺女子海洋高中的泳装
+yokosuka_girls_marine_high_school_swimsuit,0,,横须贺女子海洋高中泳衣,142,《高校舰队》中横须贺女子海洋高中的泳装
 yule_log_(cake),0,buche_de_noel,圣诞柴薪蛋糕,142,圣诞节食用的树桩形巧克力蛋糕卷
 twitching_nipples,0,乳头抽动,颤动乳头,142,因刺激或兴奋而微微颤动抽动的乳头
 black_dickey,0,黑假领子,黑色假领,142,黑色的假领
@@ -21511,7 +21511,7 @@ crane_stance,0,crane_kick_stance,鹤立式,141,单腿站立、另一腿抬起的
 dazzle_paint,0,,眩晕迷彩,141,一战时期以高对比色块扰乱测距的舰船迷彩
 desert_tech_mdr,0,mdr,Desert Tech MDR步枪,141,美国Desert Tech公司设计的无托模块化步枪
 dog_ear_hairband,0,,狗耳发箍,141,狗耳造型的发箍
-dorothea_arnault_(cosplay),0,,多洛缇雅·阿尔诺尔特（角色扮演）,141,扮演火焰之纹章中多洛缇雅的cosplay
+dorothea_arnault_(cosplay),0,,多洛缇雅·雅尔诺尔德（角色扮演）,141,《火焰之纹章》中多洛缇雅的角色扮演
 egg_carton,0,egg_box,鸡蛋盒,141,装运鸡蛋的蛋盒
 filler_text,0,,装饰性文字,141,纯装饰性、内容无意义的文字
 frilled_shrug,0,,荷叶边小披肩,141,带荷叶边饰的短开衫
@@ -21676,7 +21676,7 @@ cover_them_up_slut_(meme),0,,「遮住它们，荡妇」（梗）,138,源自TikT
 crooked_teeth,0,,不齐的牙齿,138,排列不整齐的牙齿
 cuckoo_clock,0,鸠时计,咕咕钟,138,整点有布谷鸟报时的挂钟
 cum_in_eye,0,眼射,射入眼中,138,精液射入或流入眼睛中
-elizabeth_bathory_(brave)_(fate)_(cosplay),0,,伊丽莎白·巴托里（勇者）（Fate）（角色扮演）,138,扮演Fate勇者装伊丽莎白的cosplay
+elizabeth_bathory_(brave)_(fate)_(cosplay),0,,伊丽莎白·巴托里（勇者）（Fate）（角色扮演）,138,《Fate》系列勇者装伊丽莎白的角色扮演
 fungi,0,,真菌,138,不呈典型蘑菇形状的真菌类生物
 gag_chinstrap,0,gag_chin_strap,下颌带口枷,138,用下颌带固定的口枷
 gas_pump,0,,加油机,138,给车辆加注汽油的加油设备
@@ -21936,7 +21936,7 @@ furaffinity_username,0,,FurAffinity用户名,134,标注画师FurAffinity账号�
 green_arm,0,,绿色手臂,134,皮肤呈绿色的手臂
 hand_on_another's_nape,0,,手扶他人后颈,134,一只手扶在他人后颈上
 hand_saw,0,,手锯,134,锯片配木柄或塑料柄的西式手锯
-illyasviel_von_einzbern_(beast_style)_(cosplay),0,,伊莉雅丝菲尔·冯·爱因兹贝伦（兽化造型）（角色扮演）,134,扮演《Fate》伊莉雅丝菲尔兽化造型的角色扮演
+illyasviel_von_einzbern_(beast_style)_(cosplay),0,,伊莉雅丝菲尔·冯·爱因兹贝伦（兽化造型）（角色扮演）,134,《Fate》伊莉雅丝菲尔兽化造型的角色扮演
 in-ear_earphones,0,,入耳式耳机,134,塞入耳道、隔音较好的入耳式耳机
 juuban_elementary_school_uniform,0,,十番小学校服,134,《美少女战士》十番小学的校服
 liquid_gold,0,,液态金,134,呈液态流动的金色物质
@@ -22186,12 +22186,12 @@ hev_suit,0,hevsuit,HEV防护服,130,《半条命》中Gordon Freeman穿的HEV防
 huge_ears,0,,超大耳朵,130,尺寸远超正常比例的大耳朵
 in_trunk,0,,在后备箱里,130,角色待在汽车后备箱里
 ironmouse_outfit_art_contest,0,,Ironmouse服装设计比赛,130,为Ironmouse设计服装的绘画比赛
-jeanne_d'arc_alter_(fate)_(cosplay),0,,贞德〔Alter〕（Fate）（角色扮演）,130,扮演《Fate》系列贞德〔Alter〕的角色扮演
+jeanne_d'arc_alter_(fate)_(cosplay),0,,贞德〔Alter〕（Fate）（角色扮演）,130,《Fate》系列贞德〔Alter〕的角色扮演
 kaga_(kancolle)_(cosplay),0,,加贺（舰队Collection）（角色扮演）,130,加贺（舰队Collection）的角色扮演
 lambda_symbol,0,,λ符号,130,希腊字母λ的符号
 meme_combination,0,meme_fusion,梗组合,130,把多个互不相关的梗组合在同一张图里
 moon_ball,0,,月亮球,130,《宝可梦》中的月亮球，适合捕捉用月之石进化的宝可梦
-nevermore_academy_school_uniform,0,,奈弗莫尔学院校服（星期三）,130,《星期三》中奈弗莫学院的校服
+nevermore_academy_school_uniform,0,,奈弗莫尔学院校服（星期三）,130,《星期三》中奈弗莫尔学院的校服
 night_raven_college_ceremonial_robes,0,,夜鸦学院仪式袍,130,《扭曲仙境》夜鸦学院学生入学式等场合穿的仪式袍
 personality_excrement,0,,人格排泄,130,将人格或灵魂转移到物品中并排出体外的性癖
 presentation,0,,演示,130,向听众讲解研究成果或产品的发表会
@@ -22219,7 +22219,7 @@ volume_symbol,0,,音量符号,130,画面中表示音量大小的符号
 white_bathrobe,0,,白色浴袍,130,浴后穿着的白色宽松浴袍
 world_map,0,,世界地图,130,显示地球多个大洲的地图
 zashiki-warashi,0,,座敷童子,130,日本传说中住在屋子里的孩童模样家灵
-answerer_(weapon),0,アンスウェラー,应答者（火焰之纹章）,130,《火焰之纹章 万紫千红》中与拉米奴纹章相关的英雄遗产武器
+answerer_(weapon),0,アンスウェラー,应答者（火焰之纹章）,130,《火焰之纹章 万缕千丝》中与拉弥努纹章相关的英雄遗产武器
 nipple_stimulation_from_behind,0,背後から乳首責め|背后玩弄乳头,从背后刺激乳头,130,从角色背后伸手刺激玩弄乳头的动作
 taoism,0,Daoism|道家,道教,130,源自中国的传统宗教与哲学体系，主张顺应自然、无为而治与天人合一
 hair_length_exempted,0,,无需标注发长,129,发长难以界定或无需标注具体发长的角色与画面
@@ -22284,7 +22284,7 @@ sothis_(fire_emblem)_(cosplay),0,,苏谛斯（火焰之纹章）（角色扮演�
 star_harmony_academy_school_uniform,0,star_harmony_academy_uniform,星和声学园校服,129,星和声学园的校服
 stilts,0,竹马,高跷,129,供人踩高行走的高跷
 sucking_both_nipples,0,,吮吸两个乳头,129,同时吮吸同一个人的两个乳头
-the_children_(zettai_karen_children),0,,The Children（绝对可怜小孩）,129,《绝对可怜小孩》中明石薰、野上葵、三宫紫穗组成的超能力小队；三名队员都出现时使用
+the_children_(zettai_karen_children),0,,The Children（绝对可怜Children）,129,《绝对可怜Children》中明石薰、野上葵、三宫紫穗组成的超能力小队；三名队员都出现时使用
 through_mirror,0,,穿过镜子,129,穿过或钻出镜子的画面
 towel_slip,0,,毛巾滑落,129,缠在身上的毛巾滑落
 trad_goth,0,tradgoth,传统哥特,129,1980至90年代的传统哥特时尚，重黑妆与大型发型
@@ -22310,7 +22310,7 @@ colored_cum,0,,彩色精液,128,颜色非乳白的精液，如彩色或异色
 competitive_sex,0,,竞技式性爱,128,以耐力或射精次数等比拼的性行为
 deer_skull,0,,鹿头骨,128,鹿的头骨，呈骷髅状
 discord_username,0,discord_tag,Discord用户名,128,图中写出的Discord账号名
-dorothea_arnault_(plegian)_(cosplay),0,,多洛缇雅（珮莱吉亚装）（角色扮演）,128,扮演珮莱吉亚装多洛缇雅的cosplay
+dorothea_arnault_(plegian)_(cosplay),0,,多洛缇雅（珮莱吉亚装）（角色扮演）,128,珮莱吉亚装多洛缇雅的角色扮演
 egret_orchid,0,,白鹭兰,128,花形像展翅白鹭的鹭兰
 electric_eyes,0,,放电之眼,128,眼睛周围迸发电光
 fur-trimmed_hoodie,0,,毛边连帽衫,128,带毛皮镶边的连帽衫
@@ -22408,7 +22408,7 @@ tape_recorder,0,,磁带录音机,127,用来录制或播放盒式磁带的设备
 thailand,0,,泰国,127,与泰国相关的图片
 two-sided_bow,0,,双面蝴蝶结,127,正反两面颜色或花纹不同的蝴蝶结
 whitebeard_pirates_jolly_roger_(one_piece),0,whitebeard_pirates_jolly_roger|白胡子旗帜,白胡子海贼团海贼旗（航海王）,127,《航海王》中爱德华·纽盖特率领的白胡子海贼团旗帜，绘有留白色弯胡的紫色骷髅与十字骨
-femme_soule_(cosplay),0,,法姆·苏尔Cosplay,126,其他角色cosplay《Pukey Goddess Shot Trick》主角法姆·苏尔
+femme_soule_(cosplay),0,法姆·苏尔Cosplay,法姆·苏尔（角色扮演）,126,其他角色cosplay《Pukey Goddess Shot Trick》主角法姆·苏尔
 allergy,0,,过敏,126,免疫系统对无害物质过度反应引发的症状
 anomalocaris,0,,奇虾,126,寒武纪已灭绝的早期节肢动物，有巨眼与捕捉足
 bmw_3_series,0,,宝马3系,126,宝马自 1975 年起生产的 3 系汽车
@@ -22501,7 +22501,7 @@ hamayumi_(genshin_impact),0,,破魔弓（原神）,125,原神中的弓类武器�
 hand_wings,0,,手部翅膀,125,长在手上的翅膀
 heart_bubbles,0,,心形气泡,125,至少一个气泡呈心形
 hokage,0,,火影,125,《火影忍者》中木叶村的火影
-hu_tao_(genshin_impact)_(cosplay),0,,胡桃（原神）（角色扮演）,125,扮演《原神》胡桃的角色扮演
+hu_tao_(genshin_impact)_(cosplay),0,,胡桃（原神）（角色扮演）,125,《原神》胡桃的角色扮演
 japanese_flag_print,0,,日本国旗印花,125,印有日本国旗图案的衣物或物品
 kanji_tattoo,0,,汉字纹身,125,用汉字书写的文字纹身
 kintsugi,0,,金缮,125,以混有金、银或铂粉的漆修补破损陶器的工艺
@@ -22509,8 +22509,8 @@ ladybug/beauty_(love_live!),0,,Ladybug换装（莲之空）,125,《莲之空女�
 leech,0,leeches|蚂蟥,水蛭,125,吸食其他动物血液的环节寄生蠕虫
 lip_balm,0,唇膏,润唇膏,125,缓解嘴唇干裂的润唇膏
 liquid_wings,0,water_wings,液体翅膀,125,由水或其他液体构成的翅膀
-makinami_mari_illustrious_(cosplay),0,,真希波·玛丽·伊兰崔亚斯（角色扮演）,125,扮演《新世纪福音战士新剧场版》真希波的角色扮演
-mizi_(alien_stage)_(cosplay),0,,Mizi（Alien Stage）（角色扮演）,125,《Alien Stage》Mizi的角色扮演
+makinami_mari_illustrious_(cosplay),0,,真希波·玛丽·伊兰崔亚斯（角色扮演）,125,《新世纪福音战士新剧场版》真希波的角色扮演
+mizi_(alien_stage)_(cosplay),0,,Mizi（异形舞台）（角色扮演）,125,《异形舞台》Mizi的角色扮演
 momotalk_(blue_archive),0,momotalk|桃信,MomoTalk（蔚蓝档案）,125,《蔚蓝档案》中角色使用的聊天软件及其聊天记录画面
 nissan_skyline_r32,0,r32,日产Skyline R32,125,日产Skyline第八代车型R32，1989至1993年生产
 orange_slippers,0,,橙色拖鞋,125,室内穿的橙色无跟拖鞋
@@ -22663,7 +22663,7 @@ lcd,0,,液晶显示屏,123,用液晶显示简单信息的屏幕
 leaning_on_self,0,,靠在自己身上,123,身体的一部分压靠在自己身上
 lifting_object,0,,举起物体,123,举起无生命的物体
 lychee,0,,荔枝,123,原产中国南方、红皮白肉的荔枝
-meister_otome_uniform,0,,Meister Otome制服,123,《舞乙-HiME》中乙女所穿的制服
+meister_otome_uniform,0,,Meister Otome制服,123,《舞-乙HiME》中乙女所穿的制服
 nilou_(genshin_impact)_(cosplay),0,,妮露（原神）（角色扮演）,123,《原神》角色妮露的角色扮演
 no_freckles,0,,没有雀斑,123,本有雀斑的角色被画成没有雀斑
 orange_moon,0,,橙色月亮,123,夜空中呈现橙色的月亮
@@ -22689,7 +22689,7 @@ viltrumite_group_shot_(meme),0,,维特鲁姆人合影（梗图）,123,《无敌�
 woren,0,,沃伦,123,《龙战士》系列中具有猫科动物特征的兽人族群
 yukianesa,0,,由岐亚涅萨（苍翼默示录）,123,《苍翼默示录》如月琴恩的冰之太刀
 circuit_board_background,0,PCB电路背景,电路板背景,123,以真实或图案化的印刷电路板作为背景平面
-dryness_squad,0,捕食者四天王,捕食者四天王（蔚蓝档案）,122,粉丝将《蔚蓝档案》中花子、诺亚、亚伽里、野乃美四人合称的「榨干四天王」同人组合梗
+dryness_squad,0,捕食者四天王,榨干四天王（蔚蓝档案）,122,粉丝将《蔚蓝档案》中花子、诺亚、亚伽里、野乃美四人合称的「榨干四天王」同人组合梗
 2_fuel_4_ammo_11_steel,0,燃2弹4钢11,2燃料4弹药11钢,122,舰队Collection中那珂的绰号，源自解体所得资源
 4th_match_flame_(e.g.o),0,,第四根火柴（E.G.O）,122,边狱公司中从焦炭少女提取的E.G.O武器
 anglerfish_boy,0,,鮟鱇鱼男孩,122,具有鮟鱇鱼特征的男孩
@@ -22774,10 +22774,10 @@ cloche_hat,0,,钟形帽,121,20世纪20年代流行的钟形紧贴帽
 closed_curtains,0,,拉上的窗帘,121,被拉拢闭合的窗帘
 clothes_iron,0,,熨斗,121,用蒸汽加热熨平衣物的熨斗
 cookie_jar,0,,饼干罐,121,装曲奇的饼干罐
-crewmate_(among_us)_(cosplay),0,,船员（太空狼人杀）（角色扮演）,121,扮演《Among Us》船员的角色扮演
+crewmate_(among_us)_(cosplay),0,,船员（太空狼人杀）（角色扮演）,121,《Among Us》船员的角色扮演
 cross_in_eye,0,,眼中十字,121,眼中出现十字形、但不替换瞳孔
 cure_white_pose,0,,Cure White变身姿势,121,Cure White变身结束时侧身屈膝、单手举至头旁的姿势
-dio_brando_(cosplay),0,,DIO（角色扮演）,121,扮演JOJO中DIO的cosplay
+dio_brando_(cosplay),0,,DIO（角色扮演）,121,《JOJO的奇妙冒险》中DIO的角色扮演
 disembodied_arm,0,,分离的手臂,121,与身体分离、独自漂浮的手臂
 exasperation,0,,恼怒,121,无奈烦躁、无计可施的表情
 eye_piercing,0,,眼部穿孔,121,含糊的眼部穿孔标签；建议改用 eyelid_piercing、eyebrow_piercing 或 anti-eyebrow_piercing 等具体标签
@@ -22795,7 +22795,7 @@ insect_on_head,0,,头上的虫子,121,停在头上的虫子
 leon_s._kennedy_(cosplay),0,,里昂·S·肯尼迪（角色扮演）,121,《生化危机》里昂·S·肯尼迪的角色扮演
 minus_sign,0,,减号,121,表示减法的横线符号
 multicolored_belt,0,,多色腰带,121,有两种以上颜色的腰带
-mythra_(xenoblade)_(cosplay),0,,光（角色扮演）,121,扮演异度神剑2中光的角色扮演
+mythra_(xenoblade)_(cosplay),0,,光（角色扮演）,121,异度神剑2中光的角色扮演
 netherlands,0,,荷兰,121,位于西欧的国家荷兰
 paku_paku_desuwa,0,,巴库巴库是也（梗）,121,《赛马娘》目白麦昆贪吃的粉丝梗
 pale_eye,0,,苍白的眼睛,121,颜色很浅的眼睛
@@ -22884,7 +22884,7 @@ at_field,0,,AT力场（绝对恐怖领域）,119,《新世纪福音战士》中�
 autocunnilingus,0,auto_cunnilingus|licking_own_pussy,自舔阴,119,靠身体柔韧或超能力舔到自己阴部的行为
 belly_riding,0,,系于兽腹,119,被绑在四足动物腹部下方
 blood_on_snow,0,,雪上的血,119,雪地上留下的血迹
-bonple_military_uniform,0,,邦普尔高中军服,119,少女与战车中邦普尔高中的军服
+bonple_military_uniform,0,邦普尔高中军服,邦普尔高中军装,119,少女与战车中邦普尔高中的军装
 border_operator_uniform_(world_trigger),0,,Border操作员制服（境界触发者）,119,《境界触发者》中Border操作员所穿的制服
 bottle_opener,0,,开瓶器,119,用来撬开瓶盖的开瓶器
 bound_fingers,0,,被绑的手指,119,每根手指都被束缚
@@ -23085,7 +23085,7 @@ penis_tattoo,0,,阴茎纹身,117,画在阴茎上的纹身
 praise,0,,表扬,117,对他人成就或善举的称赞与感谢
 pumpkin-shaped_pants,0,,南瓜形裤子,117,形状或颜色像南瓜的裤子
 pumpkin_head,0,,南瓜头,117,头部为南瓜或顶着南瓜的角色
-roto_(dq3)_(cosplay),0,,罗特（勇者斗恶龙3）（角色扮演）,117,扮演勇者斗恶龙3主角罗特的角色扮演
+roto_(dq3)_(cosplay),0,,洛特（勇者斗恶龙3）（角色扮演）,117,《勇者斗恶龙3》主角洛特的角色扮演
 sengoku_driver,0,,战极驱动器,117,《假面骑士铠武》中变身使用的腰带
 shrinking,0,,收缩,117,角色或物体逐渐变小，常用对比表现
 six_of_spades,0,,黑桃六,117,印有六个黑桃花色的扑克牌
@@ -23111,7 +23111,7 @@ ankh_earrings,0,,安卡耳环,116,安卡形状的耳环
 aquila_(constellation),0,,天鹰座（星座）,116,天赤道上的天鹰座，最亮星为牛郎星
 bad_ass,0,,画坏的臀部,116,臀部画得变形或比例错误的图
 banana_print,0,,香蕉印花,116,印有香蕉图案的衣物或物品
-batman_(cosplay),0,,蝙蝠侠（角色扮演）,116,扮演蝙蝠侠的角色扮演
+batman_(cosplay),0,,蝙蝠侠（角色扮演）,116,蝙蝠侠的角色扮演
 bent_spoon,0,,弯头汤匙,116,被扭弯、常与念力相关的汤匙
 cat_hat_ornament,0,,猫形帽饰,116,装饰在帽子上的猫形饰物
 christmas_tree_print,0,,圣诞树印花,116,印有圣诞树图案的印花
@@ -23192,13 +23192,13 @@ castella_(food),0,,卡斯特拉（食物）,115,源自南蛮菓子的长崎蛋�
 character_transformation,0,,角色变身,115,角色变成另一角色；不包括拟人化、换身、附身或变成自己的另一版本
 cow_print_pasties,0,,奶牛纹乳贴,115,带奶牛斑纹的乳贴
 double-decker_bus,0,,双层巴士,115,有上下两层的巴士
-ellen_joe_(cosplay),0,,艾莲·乔（角色扮演）,115,扮演绝区零中艾莲·乔的cosplay
+ellen_joe_(cosplay),0,,艾莲·乔（角色扮演）,115,《绝区零》中艾莲·乔的角色扮演
 extension_cord,0,,延长线插座,115,一端为插头、另一端带插座的电源线
 extra_nipples,0,,额外的乳头,115,角色拥有超过两个的乳头
 fake_scan,0,,假扫描,115,画成扫描件样子的图
 floral_print_apron,0,,花卉印花围裙,115,带花卉印花的围裙
 frog_print_panties,0,frog_panties,青蛙印花内裤,115,带青蛙印花的内裤
-fur_thighhighs,0,,毛皮大腿袜,115,由毛皮或人造毛皮制成、长及大腿的袜子
+fur_thighhighs,0,毛皮大腿袜,毛皮过膝袜,115,由毛皮或人造毛皮制成、长及大腿的袜子
 girl_scout,0,,女童子军,115,参加女童子军的女孩
 glowing_nipples,0,,发光的乳头,115,乳头发出光芒，是美木杉爱九郎的招牌表现
 hiden_zero-one_driver,0,,飞电零一驱动器,115,《假面骑士Zero-One》的飞电Zero-One驱动器
@@ -23251,7 +23251,7 @@ toy_mouse,0,,玩具老鼠,115,老鼠造型的玩具
 unicorn_boy,0,,独角兽男孩,115,具有独角兽特征的男性角色；须有单角以外的相关特征或作者说明，否则只标 single_horn
 ursa_major_(constellation),0,,大熊座,115,北天星座，以北斗七星闻名
 yd_dancer_outfit,0,,yd舞娘服,115,同人志中玛修（FGO）所穿的非官方舞娘服装
-zwei_association_south_uniform,0,,Zwei协会南部制服（边狱公司）,115,边狱公司二协会南方分部的蓝色外套制服
+zwei_association_south_uniform,0,,二协会南部制服（边狱公司）,115,边狱公司二协会南方分部的蓝色外套制服
 smiley_face_hair_ornament,0,笑脸头饰|smiley_hair_ornament,笑脸发饰,115,带有笑脸图案设计的发饰
 magic_healing,0,回復魔法|治癒魔法|治疗术,魔法治疗,115,使用魔法进行疗伤或恢复体力的行为
 absurdly_long_fingernails,0,超长爪甲,极长指甲,115,长度远超现实可维持极限的极长手指甲，常见于恶魔或怪物角色
@@ -23327,11 +23327,11 @@ tail_mouth,0,,尾嘴,114,尾巴末端长有嘴巴
 take_the_best_shot!_(project_sekai),0,,最佳一击！（世界计划）,114,《世界计划》第120期活动
 taut_pants,0,,拉紧的裤子,114,紧到布料在臀部或裆部绷出褶皱的裤子
 the_process_of_affection_level_upgrades_(meme),0,,好感度变化系列（梗）,114,2013年由ueda发起、表现好感度逐级上升的模板meme
-training_wear_(fire_emblem_engage),0,,训练服（火焰之纹章 Engage）,114,《火焰之纹章Engage》训练小游戏中穿着的服装
+training_wear_(fire_emblem_engage),0,,训练服（火焰之纹章 Engage）,114,《火焰之纹章 Engage》训练小游戏中穿着的服装
 tying_headband,0,,绑头带,114,把头带系在头上的动作
 usb_tail,0,,USB尾巴,114,末端为USB插头的尾巴
 wanwan_wonderful_(idolmaster),0,,汪汪Wonderful（偶像大师）,114,偶像大师百万现场中粉红背带短裤配兜帽衫的官方服装
-white_mage_(final_fantasy)_(cosplay),0,,白魔道士（最终幻想）（角色扮演）,114,扮演《最终幻想》白魔道士的cosplay
+white_mage_(final_fantasy)_(cosplay),0,白魔道士（角色扮演）,白魔法师（最终幻想）（角色扮演）,114,《最终幻想》白魔法师的角色扮演
 yellow_claws,0,,黄色爪子,114,呈黄色的尖锐爪甲
 engineering_nonsense,0,技術の無駄遣い|魔改工程,反常识机械,114,出于搞笑目的而刻意违背现实物理与科幻常识的荒诞机械、载具或武器
 sentient_scarf,0,生物围巾,活体围巾,114,由蛇等活体动物或生物充当或构成的围巾
@@ -23363,7 +23363,7 @@ g'ie_(hundred_line),0,,G'ie（Hundred Line）,113,《Hundred Line》中名为G'i
 gravel,0,砂利|砂砾,碎石,113,铺路或做园艺覆盖用的碎石
 holding_canteen,0,,手持水壶,113,手里拿着行军用的水壶
 holoh3roes,0,holoh3ro,holoH3roes（hololive ID 三期生）,113,hololive ID 三期生组合；三位成员或其吉祥物齐聚，或图中提及组合名时使用
-hoshimachi_suisei_(cosplay),0,,星街彗星（角色扮演）,113,扮演星街彗星的角色扮演
+hoshimachi_suisei_(cosplay),0,,星街彗星（角色扮演）,113,星街彗星的角色扮演
 israel,0,,以色列,113,中东国家以色列
 lace-up_legwear,0,,系带腿衣,113,用系带作为固定方式的腿衣
 latex_thigh_boots,0,,乳胶大腿靴,113,用乳胶制成的大腿靴
@@ -23399,7 +23399,7 @@ clothed_female_underwear_female,0,衣着女与内衣女,穿衣女性与内衣女
 salamander_girl,0,,蝾螈娘,112,融合蝾螈特征的女性奇幻角色
 stud_piercings,0,,耳钉穿孔,112,紧贴耳廓等部位（耳垂除外）的柱式穿孔耳钉
 agemaki_knot,0,,扬卷结,112,日本传统的扬卷发结
-amamiya_ren_(cosplay),0,,雨宫莲（角色扮演）,112,扮演女神异闻录5雨宫莲的角色扮演
+amamiya_ren_(cosplay),0,,雨宫莲（角色扮演）,112,女神异闻录5雨宫莲的角色扮演
 apron_aside,0,,围裙拨到一侧,112,围裙被拨到身体一侧的穿法
 astolfo_(fate)_(cosplay),0,,阿斯托尔福（Fate）（角色扮演）,112,《Fate》系列阿斯托尔福的角色扮演
 barber,0,床屋,理发师,112,以理发为职业的人
@@ -23426,7 +23426,7 @@ front_bow,0,,正面蝴蝶结,112,装饰在身体正面的蝴蝶结
 german_flag_print,0,,德国国旗印花,112,印有德国国旗图案的衣物或物品
 greek_armor,0,,希腊盔甲,112,古希腊风格的盔甲
 haregi,0,,晴着,112,新年或节庆穿的和服盛装
-highlander_railway_academy_logo,0,,海兰德铁道学院校徽（蔚蓝档案）,112,《蔚蓝档案》高地铁道学院的校徽
+highlander_railway_academy_logo,0,,海兰德铁道学院校徽（蔚蓝档案）,112,《蔚蓝档案》海兰德铁道学院的校徽
 houjou_high_school_uniform,0,,峰城大附属高中校服（白色相簿2）,112,《白色相簿2》峰城大学附属高中的校服
 ipod_touch,0,,iPod touch,112,带触摸屏的iPod，外观近似iPhone
 jagged_sword,0,,锯齿剑,112,刀刃呈锯齿状的剑
@@ -23497,7 +23497,7 @@ kafuu_chino_(cosplay),0,,香风智乃（角色扮演）,111,香风智乃的角�
 land_striker,0,,陆上飞行脚,111,《强袭魔女》中用于地面滑行的飞行脚
 laserdisc_cover,0,,LaserDisc封面,111,镭射影碟的封面或封底图
 lifting_animal,0,,举起动物,111,把动物直接或间接抱举起来的动作
-love_live!_series_asia_tour_2024,0,,LoveLive!系列亚洲巡演2024,111,LoveLive!系列2024年亚洲巡演演出
+love_live!_series_asia_tour_2024,0,,Love Live!系列亚洲巡演2024,111,Love Live!系列2024年亚洲巡演演出
 mage_masher,0,,法师杀手,111,FF9中吉坦使用的法师杀手短剑
 moai_(koseki_bijou),0,,摩艾Biboo（hololiveEN）,111,hololive English古石比娇被封印其中的摩艾石像形态
 monolids,0,,单眼皮,111,上眼睑没有褶皱的眼睛，常见于东亚人
@@ -23606,7 +23606,7 @@ wooden_house,0,,木房子,110,木结构建造的房屋
 thick_calves,0,丰满小腿,粗壮小腿,110,比一般比例更为粗壮或丰腴的小腿
 hello_happy_world!_(bang_dream!),0,ハロー、ハッピーワールド!|ハロハピ|HHW,"Hello, Happy World!（BanG Dream!）",110,《BanG Dream!》中的五人女子乐队，成员为弦卷心、濑田薰、北泽育美、松原花音、奥泽美咲
 swallowed_by_tentacles,0,,被触手吞没,109,角色被触手或触手怪物吞入，或从外部视角可见被困在管状触手中
-abigail_williams_(fate)_(cosplay),0,,阿比盖尔·威廉姆斯（Fate）（角色扮演）,109,扮演FGO阿比盖尔·威廉姆斯的角色扮演
+abigail_williams_(fate)_(cosplay),0,,阿比盖尔·威廉姆斯（Fate）（角色扮演）,109,FGO阿比盖尔·威廉姆斯的角色扮演
 acid_trip,0,,致幻风格,109,色彩绚烂扭曲、如幻觉般的图像
 against_bed,0,,靠在床上,109,倚靠或伏在床边的姿势
 alstroemeria_(flower),0,,六出花（花）,109,原产南美的六出花
@@ -23633,7 +23633,7 @@ hair_length_switch,0,,发长互换,109,两个角色互换头发的长度
 hand_in_own_pantyhose,0,,手伸入自己连裤袜,109,手伸进自己的连裤袜里
 hex_grid,0,,六边形网格,109,六边形组成的网格图案
 holding_floatie,0,,手持浮圈,109,手里拿着游泳圈
-inaba_tewi_(cosplay),0,,因幡帝（角色扮演）,109,扮演《东方Project》因幡帝的角色扮演
+inaba_tewi_(cosplay),0,,因幡帝（角色扮演）,109,《东方Project》因幡帝的角色扮演
 ink_splatter,0,,墨水飞溅,109,墨水飞溅开的痕迹
 janitor,0,用务员|管理人,清洁管理员,109,负责清扫并兼管维护的楼宇管理员
 jet_boots,0,,喷气靴,109,装有推进器的靴子；机器人或改造人的腿脚上也可直接装备推进器
@@ -23723,7 +23723,7 @@ n_corp._e.g.o_(identity)_(project_moon),0,,N公司E.G.O（人格）（边狱公�
 naked_vest,0,,裸体背心,108,只穿一件背心，其余身体赤裸
 necktie_aside,0,,拨开领带,108,把领带从身前拨到一侧
 new_moon,0,朔月,新月,108,月球背对太阳的一面朝向地球时的月相
-niedersachsen_military_uniform,0,,下萨克森大学军服,108,《少女与战车》中下萨克森大学的军服
+niedersachsen_military_uniform,0,下萨克森大学军服,下萨克森大学军装,108,《少女与战车》中下萨克森大学的军装
 nightmare_blood_(idolmaster),0,,噩梦之血（偶像大师）,108,《偶像大师》中红黑基调的恶魔风暴露服装
 object_in_bra,0,,胸罩里的物品,108,塞在胸罩里的物品
 opera_glasses,0,,观剧镜,108,带手柄的迷你双筒观剧镜，也可作饰品
@@ -23760,7 +23760,7 @@ invisibility_cloak,0,透明マント|隐身衣,隐身斗篷,108,穿上后能令�
 pocky_box,0,Pocky盒子,百奇包装盒,108,江崎格力高旗下百奇（Pocky）饼干棒的纸盒包装
 hiking_backpack,0,徒步背包,登山背包,108,专为徒步登山设计的大容量背包，通常带腰带与外挂水壶、登山杖固定点
 elbow_nudge,0,手肘轻撞|elbowing_(nudge),手肘轻碰,108,用手肘轻轻碰触他人以示提醒或互动，区别于攻击性的 hitting_with_elbow
-akari_(pokemon)_(cosplay),0,,小照（宝可梦）（角色扮演）,107,扮演宝可梦传说阿尔宙斯小照的角色扮演
+akari_(pokemon)_(cosplay),0,,小照（宝可梦）（角色扮演）,107,宝可梦传说阿尔宙斯小照的角色扮演
 artificial_wings,0,,人造翅膀,107,人造的翅膀，道具见假翅膀、机械见机械翼
 ashford_academy_swimsuit,0,,阿什福德学院泳装,107,《叛逆的鲁路修》阿什福德学园的学校泳装
 audio-technica,0,,铁三角,107,日本音频设备品牌铁三角
@@ -23803,7 +23803,7 @@ holding_dart,0,,拿着飞镖,107,手里捏着一支飞镖
 improvised_sex_toy,0,,即兴性玩具,107,用日常物品临时充当的性玩具
 jidaigeki,0,,时代剧,107,具有可见日本中世纪风格的图像；不能仅凭幻想、妖怪或忍者元素打标
 kaleidomoon_scope,0,,万华镜月杖（美少女战士）,107,《美少女战士》超级水手月亮使用的道具
-lace_ribbon,0,,花边丝带,107,用蕾丝制成的丝带
+lace_ribbon,0,花边丝带,花边缎带,107,用蕾丝制成的缎带
 latex_corset,0,,乳胶紧身胸衣,107,用乳胶制成的紧身胸衣
 leaving,0,,离开,107,角色正离开画面的状态
 m3_submachine_gun,0,m3|m3_greasegun,M3冲锋枪,107,二战美军冲压工艺的M3冲锋枪
@@ -23897,7 +23897,7 @@ khopesh,0,,镰形弯刀,106,古埃及的镰刀形剑
 kitami_hokuryo_high_school_uniform,0,,北见北陵高中校服（北海道辣妹）,106,《北海道辣妹》北见北陵高中的校服
 kitsune_dance,0,,狐狸舞,106,日本火腿斗士队啦啦队的狐狸舞
 librarian,0,司書|図書館員,图书馆员,106,在图书馆工作的人员
-lilistia,0,,莉莉丝提亚（煌翼战记ExS-TiA）,106,《煌翼战记ExS-TiA》中登场的堕落形态淫魔莉莉丝提亚
+lilistia,0,,莉莉丝提亚（光翼战姬ExS-TiA）,106,《光翼战姬ExS-TiA》中登场的堕落形态淫魔莉莉丝提亚
 lost_child,0,迷子,走失的孩子,106,与父母或监护人走散的孩子
 lotion_play,0,,乳液play,106,把乳液涂在身上并进行性行为的玩法
 lotus_(brand),0,,莲花汽车,106,英国跑车品牌莲花汽车
@@ -23950,8 +23950,8 @@ wrist_chain,0,,手腕锁链,106,戴在手腕上的链条饰品
 yggdrasil_(sao),0,,世界树（SAO）,106,《刀剑神域》中的世界树
 you_are_my_hero!!_(project_sekai),0,,You are my hero!!（世界计划）,106,《世界计划》第160期混合团活动
 you_can_just_give_this_kind_of_thing_to_men_and_they_will_be_thrilled_(meme),0,,给男人这种东西他们会兴奋的（梗）,106,《葬送的芙莉莲》中芙莉莲拿溶解衣药水的梗图
-zidane_tribal_(cosplay),0,,吉坦·特莱巴尔（角色扮演）,106,扮演《最终幻想9》中吉坦·特莱巴尔的角色扮演
-zwei_association_west_uniform,0,,Zwei协会西部制服（边狱公司）,106,边狱公司二协会西方分部的制服
+zidane_tribal_(cosplay),0,,吉坦·特莱巴尔（角色扮演）,106,《最终幻想9》中吉坦·特莱巴尔的角色扮演
+zwei_association_west_uniform,0,,二协会西部制服（边狱公司）,106,边狱公司二协会西方分部的制服
 hand_on_own_opposite_cheek,0,跨手捧自己脸,单手抚对侧脸颊,106,用单手越过脸前轻抚自己对侧脸颊的姿势
 ravenous_suit,0,,Ravenous战甲,105,《密特罗德 Ravenous》中萨姆斯穿着的能量战甲，大腿外侧为蓝色、内侧为黑色
 scared_potter?_(meme),0,,害怕吗，波特？（梗）,105,源自2002年电影《哈利·波特与密室》马尔福决斗前挑衅哈利的经典台词梗
@@ -24039,7 +24039,7 @@ wings_over_eyes,0,,翅膀遮眼,105,用翅膀遮住自己或他人的眼睛
 wolf_cub,0,,幼狼,105,年幼的狼，体型较小的幼崽
 world_eaters,0,,吞世者,105,《战锤40K》星际战士的吞世者战团
 wriggle_day,0,,莉格露日,105,东方Project角色日的6月4日，源自「虫」的谐音
-hylian_text_(ocarina_of_time),0,hylian_(ocarina_of_time)|时之笛海利亚文,海利亚文字（时之笛）,105,《塞尔达传说：时之笛》与《梅祖拉的假面》中使用的对应假名与数字的海利亚文字
+hylian_text_(ocarina_of_time),0,hylian_(ocarina_of_time)|时之笛海利亚文,海利亚文字（时之笛）,105,《塞尔达传说：时之笛》与《姆吉拉的假面》中使用的对应假名与数字的海利亚文字
 scoring_(sports),0,进球|体育得分,得分（体育）,105,在体育比赛或竞技游戏中取得分数或进球的行为
 bunching_another's_hair,0,帮别人拢双马尾,手拢他人长发,105,用手将另一名角色的头发拢起以做出双马尾等特定发型的动作
 primary_colors,0,红黄蓝配色,三原色配色,105,由红、黄、蓝三原色构成的明亮色彩搭配方案
@@ -24098,13 +24098,13 @@ multiple_panties,0,,多个内裤,104,图中出现多件内裤，不必都穿着
 nimble_fabric,0,,闪避布,104,《东方Project》鬼人正邪使用的紫色格子布道具，可短暂隐身
 olympic_rings,0,,奥林匹克环,104,奥林匹克运动会五色相连的圆环标志
 palm_tree_print,0,,棕榈树印花,104,印有棕榈树图案的衣物或布料
-pareo_swimsuit_(fire_emblem_engage),0,,纱笼泳装（火焰之纹章 Engage）,104,《火焰之纹章Engage》的纱笼泳装
+pareo_swimsuit_(fire_emblem_engage),0,,纱笼泳装（火焰之纹章 Engage）,104,《火焰之纹章 Engage》的纱笼泳装
 pasties_removed,0,,取下乳贴,104,乳贴被取下、露出乳头的状态
 paw_cutout,0,,爪印镂空,104,衣服上开成爪印形状的镂空
 penis_slip,0,,阴茎滑出,104,阴茎从衣物中滑出的情形
 pentagram_hair_ornament,0,,五芒星发饰,104,五芒星形状的发饰或发夹
 red_penis,0,,红色阴茎,104,呈红色的阴茎；身体其余部分也是红色皮肤时不使用此标签
-sage_outfit_(fire_emblem_engage),0,,贤者装（火焰之纹章 Engage）,104,火焰之纹章Engage中贤者职业的通用服装
+sage_outfit_(fire_emblem_engage),0,,贤者装（火焰之纹章 Engage）,104,《火焰之纹章 Engage》中贤者职业的通用服装
 single-shoulder_bikini,0,,单肩比基尼,104,斜向领口、只覆盖一侧肩膀的比基尼上衣
 solid_eye,0,,固体眼（合金装备4）,104,合金装备4中老蛇使用的电脑眼罩
 star_guardian_pet,0,,星之守护者宠物（英雄联盟）,104,星之守护者皮肤系列中随行的使魔
@@ -24134,8 +24134,8 @@ high_heel_dress_shoes,0,,高跟正装鞋,103,结合牛津鞋、乐福鞋等复�
 8-bit,0,,8位,103,模仿早期8位主机粗糙像素画面的画风
 absolution_(genshin_impact),0,,赦罪（原神）,103,原神中克洛琳德的专属武器赦罪
 acceptor,0,,接收器（古立特）,103,电光超人古立特中用于变身的道具
-aether_(genshin_impact)_(cosplay),0,,空（原神）（角色扮演）,103,扮演原神空的角色扮演
-ako_(blue_archive)_(cosplay),0,,天雨亚子（蔚蓝档案）（角色扮演）,103,扮演蔚蓝档案天雨亚子的角色扮演
+aether_(genshin_impact)_(cosplay),0,,空（原神）（角色扮演）,103,原神空的角色扮演
+ako_(blue_archive)_(cosplay),0,,天雨亚子（蔚蓝档案）（角色扮演）,103,蔚蓝档案天雨亚子的角色扮演
 arthropod,0,,节肢动物,103,昆虫、甲壳类、蛛形类等节肢动物
 bloody_footprints,0,,血脚印,103,地面留下的带血脚印
 blue_hijab,0,,蓝色希贾布,103,蓝色的希贾布头巾
@@ -24210,13 +24210,13 @@ waist_hold,0,,扶腰,103,抱住对方腰部的动作
 wake_(wave),0,,尾流,103,船只或物体在水中划过留下的尾迹
 wink_heart,0,,眨眼爱心,103,眨眼时伴随爱心符号
 wipers,0,,雨刷,103,清除挡风玻璃上雨雪的雨刷
-wood_blade_(deltarune),0,,木剑（Deltarune）,103,Deltarune中出现的木制剑形武器
+wood_blade_(deltarune),0,,木剑（三角符文）,103,《三角符文》中出现的木制剑形武器
 wrapping_paper,0,,包装纸,103,包装或遮盖礼物的纸，也可作背景出现
 tongue_sucking,0,吮舌|tongue_suck,吸吮舌头,103,在亲吻或亲密互动中吸吮对方舌头的动作
 holoctober_2025,0,2025年十月hololive企划,Holoctober 2025,103,画师按Airani Iofifteen发布的2025年10月每日主题表创作的hololive同人图
 brown_garter_belt,0,,棕色吊袜腰带,102,系在腰间、用吊带固定袜子的棕色腰带
 kita_high_school_uniform_(tsui_no_sora_(remake)),0,,北高制服（终之空 重制版）,102,《终之空 重制版》中北高学生穿着的校服
-house_lamine_(fire_emblem),0,ラミーヌー家|拉明家,拉弥努家（火焰之纹章）,102,《火焰之纹章 万紫千红》中的八大势力之一，以迪特里希为首
+house_lamine_(fire_emblem),0,ラミーヌー家|拉明家,拉弥努家（火焰之纹章）,102,《火焰之纹章 万缕千丝》中的八大势力之一，以迪特里希为首
 2024_attempted_assassination_of_donald_trump,0,2024_assassination_attempt_of_donald_trump,2024特朗普遇刺未遂,102,2024年7月特朗普在竞选集会上遇刺未遂
 ambush,0,伏兵,伏击,102,利用隐蔽进行的伏击
 animal_on_weapon,0,,武器上的动物,102,停在武器上的动物
@@ -24298,7 +24298,7 @@ venus_love_me_chain,0,,维纳斯爱我链,102,水手金星用锁链或心形光�
 waterfall_shower,0,bathing_in_waterfall,瀑布淋浴,102,利用瀑布水流当作淋浴
 white_blood,0,,白色血液,102,白色而非红色的血液，不适用于黑白图
 white_tongue,0,,白色舌头,102,颜色为白色的舌头
-wing_ribbon,0,,翅膀丝带,102,翅膀形状或系在翅膀上的丝带
+wing_ribbon,0,翅膀丝带,翅膀缎带,102,翅膀形状或系在翅膀上的缎带
 vspo!_matching_outfit,0,VSPO! Fes 2025演出服,VSPO!全员制式服装,102,由画师加川壱互（Kagawa Ichigo）为VSPO!设计的3D统一偶像服，分休闲、酷炫、可爱三款
 ridertaur,0,兽头人身半人马,骑乘态半兽体,102,保留动物头部、人类上半身长在动物头顶、背部或臀部的半人半兽幻想生物
 fingerless_sleeves,0,,露指袖套,101,延伸覆盖手背且露出手指的长袖或袖套设计
@@ -24340,14 +24340,14 @@ gun_gun_cut,0,,变身放大镜头,101,奥特曼变身时手臂前伸变大的镜
 han_juri_(cosplay),0,,韩蛛俐（角色扮演）,101,扮演街头霸王的韩蛛俐
 head_between_knees,0,,头夹在两膝间,101,头夹在双膝之间
 holding_slingshot,0,,手持弹弓,101,手里握着发射弹丸的弹弓
-houraisan_kaguya_(cosplay),0,,蓬莱山辉夜（角色扮演）,101,扮演《东方Project》蓬莱山辉夜的角色扮演
+houraisan_kaguya_(cosplay),0,,蓬莱山辉夜（角色扮演）,101,《东方Project》蓬莱山辉夜的角色扮演
 ironclad,0,,铁甲舰,101,19世纪下半叶的铁甲蒸汽战舰
 ishikawa_ken_(style),0,,石川贤画风,101,模仿石川贤的画风
 katsu_curry,0,,猪排咖喱,101,配炸肉排的咖喱饭
 kneehighs_pull,0,,拉扯及膝袜,101,用手拉扯及膝袜
 leg_brace,0,,腿支架,101,支撑腿部的支架
 loose_panties,0,,松垮的内裤,101,没有系紧但仍穿在身上的内裤
-marciana_(nikke)_(cosplay),0,,玛律恰那（妮姬）（角色扮演）,101,扮演《妮姬》角色Marciana的角色扮演
+marciana_(nikke)_(cosplay),0,,玛尔恰娜（胜利女神：妮姬）（角色扮演）,101,《胜利女神：妮姬》中玛尔恰娜的角色扮演
 marmot_ears,0,,土拨鼠耳朵,101,角色长有土拨鼠样式的兽耳
 marumage,0,,丸髷,101,日本已婚女性传统的圆形发髻丸髷
 mikuru_beam,0,,实玖瑠光束,101,《凉宫春日的忧郁》朝比奈实玖瑠的光束武器及其发射姿势
@@ -24393,7 +24393,7 @@ embroidered_garter_belt,0,绣花吊袜带,刺绣吊袜腰带,101,带有刺绣花
 holding_camera_sideways,0,横拿相机竖拍,侧握相机,101,将相机侧过来握持拍摄的姿势，常会遮住一只眼睛
 generation_of_miracles,0,キセキの世代,奇迹的世代（黑子的篮球）,101,《黑子的篮球》中帝光中学篮球部的五位天才主力与幻之第六人黑子哲也组成的团队
 2nd_live_tour_~blooming_with_ooo~,0,,第二次巡演 ~Blooming with OOO~（莲之空）,100,莲之空女学院学园偶像俱乐部第二次巡演
-ada_wong_(cosplay),0,,艾达·王（角色扮演）,100,扮演生化危机艾达·王的角色扮演
+ada_wong_(cosplay),0,,艾达·王（角色扮演）,100,生化危机艾达·王的角色扮演
 adjusting_apron,0,,整理围裙,100,用手整理身上围裙的位置或系带
 air_pump,0,inflator|打气筒|气筒,气泵,100,给轮胎或气球等充气的打气筒
 ame-no-sakahoko_(fate),0,天逆𫓴,天逆鉾（Fate）,100,宇津见绘里濑作为枪兵所持的宝具天逆鉾
@@ -24417,7 +24417,7 @@ decal,0,,贴花,100,贴在车辆或武器上的图案贴花
 denji_(chainsaw_man)_(cosplay),0,,电次（电锯人）（角色扮演）,100,扮演《电锯人》的电次
 destroyer_(eve_online),0,,驱逐舰（EVE Online）,100,《EVE Online》中反护卫舰的脆弱高火力飞船
 diagonal-striped_hat,0,,斜条纹帽,100,带斜条纹的帽子
-diamond_dust_(girls_band_cry),0,,钻石星尘（哭泣少女乐队）,100,《少女乐队哭泣》中河原木桃香等人组成的钻石星尘
+diamond_dust_(girls_band_cry),0,,钻石星尘（哭泣少女乐队）,100,《哭泣少女乐队》中河原木桃香等人组成的钻石星尘
 diamond_ring,0,钻戒,钻石戒指,100,戒面镶嵌钻石的戒指
 digitama,0,digiegg|digimon_egg,数码蛋,100,能孵化出数码宝贝的蛋
 easy_breezy,0,easybreezy,Easy Breezy,100,动画映像研片头曲及其恶搞
@@ -24439,7 +24439,7 @@ hobble_skirt,0,,束脚长裙,100,下摆极窄、膝盖以下收紧的长裙
 holding_puzzle_piece,0,,手持拼图块,100,手里拿着拼图块
 holding_rosary,0,拿着念珠,手持玫瑰念珠,100,手里拿着玫瑰念珠
 holding_skeleton,0,,手持骨架,100,手里拿着骷髅骨架
-imadake_dabuchi_tabemi_(cosplay),0,,麦当劳限定达布奇（角色扮演）,100,扮演麦当劳限定角色Imadake Dabuchi Tabemi的角色扮演
+imadake_dabuchi_tabemi_(cosplay),0,,今吃双层芝士美（角色扮演）,100,麦当劳限定角色今吃双层芝士美的角色扮演
 imminent_grope,0,,即将被摸,100,即将被袭胸或摸身的瞬间
 jasmine_(flower),0,素馨属|茉莉|茉莉花,茉莉花（花）,100,白色的茉莉花朵，香气浓郁，常用来熏茶
 kamakura_(city),0,镰仓|镰仓市,镰仓（城市）,100,日本神奈川县的镰仓市
@@ -24448,7 +24448,7 @@ leopard_2,0,leopard_2_(tank),豹2,100,德国豹2主战坦克
 lipstick_writing,0,,口红写字,100,用口红写出的文字
 liver,0,,肝脏,100,帮助消化的楔形器官肝脏
 lungmen_logo,0,,龙门标志,100,明日方舟龙门城的标志
-mari_(blue_archive)_(cosplay),0,,伊落玛丽（蔚蓝档案）（角色扮演）,100,扮演《蔚蓝档案》伊落玛丽的角色扮演
+mari_(blue_archive)_(cosplay),0,,伊落玛丽（蔚蓝档案）（角色扮演）,100,《蔚蓝档案》伊落玛丽的角色扮演
 medium_support_(meme),0,,中度支撑（梗）,100,源自展示黑色条纹背心的两个模特胸像的梗图
 nail_file,0,,指甲锉,100,修整指甲边缘和形状用的锉刀
 never_give_up_cooking!_(project_sekai),0,,永不放弃烹饪！（世界计划）,100,《世界计划》第87期活动永不放弃烹饪
@@ -24515,11 +24515,11 @@ clitoris_leash,0,clit_leash|阴蒂拉绳,阴蒂拉绳,99,系在阴蒂上的绳�
 crossed_weapons,0,,交叉武器,99,两件武器交叉成十字
 dolls_kissing,0,,娃娃接吻,99,两个玩偶被凑在一起接吻
 dp-27,0,dp-28,DP-27机枪,99,苏联捷格加廖夫轻机枪
-emilia_(re:zero)_(cosplay),0,,艾米莉娅（Re:从零开始的异世界生活）（角色扮演）,99,扮演《Re:从零开始的异世界生活》中艾米莉娅的 cosplay
+emilia_(re:zero)_(cosplay),0,,爱蜜莉雅（Re:从零开始的异世界生活）（角色扮演）,99,《Re:从零开始的异世界生活》中爱蜜莉雅的角色扮演
 exceeds_uniform,0,,Exceeds制服（魔法少女奈叶）,99,《魔法少女奈叶Exceeds》中登场的制服
 executioner's_sword,0,,断头剑,99,刃身平直、末端不收尖的处刑用剑
 floating_weapon_behind_back,0,,背后的漂浮武器,99,漂浮在角色背后的武器
-fraid,0,,受惊,99,原创虚构生物设定《Anatomia》（作者 Secret）中的开放物种 Fraid
+fraid,0,,Fraid,99,原创虚构生物设定《Anatomia》（作者 Secret）中的开放物种 Fraid
 fuzzy_handcuffs,0,,毛绒手铐,99,包覆人造毛皮的柔软手铐
 gamilas,0,,加米拉斯,99,蓝色皮肤的外星种族加米拉斯及其母星与帝国
 gigachad_(meme),0,,Gigachad（梗）,99,基于模特照片走红的极端阳刚形象梗
@@ -24528,7 +24528,7 @@ gundam_aerial_slap_(meme),0,,风灵巴掌（梗）,99,水星的魔女中血手�
 holding_glass_shard,0,,手持玻璃碎片,99,手里拿着玻璃碎片
 holding_iv_stand,0,,手持输液架,99,手里拿着输液架
 holding_makeup_palette,0,,手持彩妆盘,99,手里拿着彩妆盘
-hoshino_(blue_archive)_(cosplay),0,,小鸟游星野（蔚蓝档案）（角色扮演）,99,扮演《蔚蓝档案》小鸟游星野的角色扮演
+hoshino_(blue_archive)_(cosplay),0,,小鸟游星野（蔚蓝档案）（角色扮演）,99,《蔚蓝档案》小鸟游星野的角色扮演
 hyadain_no_kakakata_kataomoi_-_c,0,,Hyadain的单单单☆单相思-C,99,《日常》的第一首片头曲
 hypnoshades_(splatoon),0,,催眠墨镜（斯普拉遁）,99,《斯普拉遁2》中萤被洗脑时的造型所戴墨镜
 imperial_war_flag,0,,帝国战旗,99,德意志帝国军队使用的帝国战旗
@@ -24553,11 +24553,11 @@ moon_with_face,0,,有脸的月亮,99,画有面孔的月亮
 mt._silver,0,mountsilver|mt.silver,白银山,99,《宝可梦》城都地区的白银山
 multi-strapped_swimsuit,0,,多系带泳衣,99,带多条绑带的泳衣
 multiple_caterpillar_tracks,0,,多条履带,99,地面车辆或机器人有三条以上履带
-murakumo_(kancolle)_(cosplay),0,,丛云（舰队Collection）（角色扮演）,99,扮演舰队Collection中丛云的角色扮演
+murakumo_(kancolle)_(cosplay),0,,丛云（舰队Collection）（角色扮演）,99,舰队Collection中丛云的角色扮演
 naka_(kancolle)_(cosplay),0,,那珂（舰队Collection）（角色扮演）,99,舰队Collection中那珂的角色扮演
 nazi_flag,0,,纳粹国旗,99,红底白圆黑卐字的纳粹党旗
 nice_boat_(meme),0,,好船（梗）,99,源自《School Days》最终话停播事件的梗，指好船
-nipple_ribbon,0,,乳头丝带,99,系在乳头上的丝带
+nipple_ribbon,0,乳头丝带,乳头缎带,99,系在乳头上的缎带
 noogie,0,,拳头磨头,99,用拳头摩擦他人头顶的欺负行为
 ohagi_(food),0,,牡丹饼,99,用红豆沙包裹米饭制成的日式甜点牡丹饼
 one-armed_hug,0,,单臂拥抱,99,只用一条手臂抱住对方的拥抱
@@ -24599,7 +24599,7 @@ uwasa_(madoka_magica),0,uwasa_(magia_record),谣言（魔法纪录）,99,魔法�
 wet_ground,0,,湿地面,99,被雨水或液体打湿的地面
 white_lotus,0,,白莲花,99,花瓣洁白的荷花，也常象征清纯
 wolf_head,0,,狼头,99,狼的头部，也可指兽人角色的狼首
-alcina_dimitrescu_(cosplay),0,,蒂米特雷斯库夫人（角色扮演）,98,扮演生化危机蒂米特雷斯库夫人的角色扮演
+alcina_dimitrescu_(cosplay),0,,蒂米特雷斯库夫人（角色扮演）,98,生化危机蒂米特雷斯库夫人的角色扮演
 alternate_art_style,0,,不同画风,98,与平时不同的画风
 asahina_mikuru_(cosplay),0,,朝比奈实玖瑠（角色扮演）,98,《凉宫春日的忧郁》朝比奈实玖瑠的角色扮演
 banana_hair_ornament,0,,香蕉发饰,98,单根或一串香蕉形状的发饰
@@ -24629,7 +24629,7 @@ green_nightgown,0,,绿色睡裙,98,女性睡觉时穿的绿色长睡裙
 helicopter_tail,0,propeller_tail,直升机尾巴,98,像直升机旋翼一样转动的尾巴，如塔尔斯
 highlighter_(makeup),0,,高光（化妆）,98,打在面颊、鼻梁等高处的白色高光
 holding_stake,0,,手持木桩,98,手里握着一根木桩
-ibuki_suika_(cosplay),0,,伊吹萃香（角色扮演）,98,扮演《东方Project》伊吹萃香的角色扮演
+ibuki_suika_(cosplay),0,,伊吹萃香（角色扮演）,98,《东方Project》伊吹萃香的角色扮演
 imaishi_hiroyuki_(style),0,,今石洋之（风格）,98,模仿动画导演今石洋之风格的画风
 ionioi_hetairoi_(fate),0,,王之军势（Fate）,98,Fate中伊斯坎达尔的固有结界宝具
 italian_brainrot_ai_animals_(meme),0,italianbrainrot,意大利AI缝合动物（梗）,98,意大利语配音的AI动物融合猎奇梗图
@@ -24703,7 +24703,7 @@ covered_knees,0,,衣物下的膝盖,97,紧身衣物下可辨出的膝盖缝隙
 dashed_border,0,,虚线边框,97,由虚线构成的边框
 dolphin_print,0,,海豚印花,97,印有海豚图案的服饰
 drawing_on_dirt,0,,在泥土上画画,97,用手指或树枝在泥土上画
-dvddvd_(meme),0,dvddvd,DVDDVD（梗）,97,源自同人志场景的DVD咒语梗
+dvddvd_(meme),0,dvddvd,DVDDVD（梗）,97,源自Atori K成人短篇漫画《姉DVD》中角色高喊「D・V・D!!」起哄场景的网络梗
 en'enra,0,,烟烟罗,97,由烟雾形成的日本妖怪烟烟罗
 eternal_tiare,0,,永恒权杖（美少女战士）,97,永恒水手月亮施展星光蜜月治疗之吻的权杖
 fan_print,0,,扇形印花,97,衣物上印有扇子图案
@@ -24717,9 +24717,9 @@ hat_flaps,0,,帽耳垂片,97,帽子两侧垂下的护耳片
 holding_blindfold,0,,握住眼罩,97,手里拿着未戴上的眼罩
 holding_game_cartridge,0,,手持游戏卡带,97,手里拿着游戏卡带
 holding_shorts,0,,拿着短裤,97,手里拿着脱下的短裤
-howl_(howl_no_ugoku_shiro)_(cosplay),0,,哈尔（哈尔的移动城堡）（角色扮演）,97,扮演《哈尔的移动城堡》哈尔的角色扮演
+howl_(howl_no_ugoku_shiro)_(cosplay),0,,哈尔（哈尔的移动城堡）（角色扮演）,97,《哈尔的移动城堡》哈尔的角色扮演
 huge_antenna_hair,0,,天线状巨发,97,像天线一样夸张竖起的长发
-hunter_(bloodborne)_(cosplay),0,,血源猎人（角色扮演）,97,扮演《血源诅咒》猎人的角色扮演
+hunter_(bloodborne)_(cosplay),0,,血源猎人（角色扮演）,97,《血源诅咒》猎人的角色扮演
 i-beam,0,,工字梁,97,横截面呈工字形的钢材工字梁
 ichigo_junior_high_uniform,0,一五学园中等部,莓中学制服,97,《甜梦猫》中莓中学的学校制服
 irken_uniform,0,,Irken制服,97,Irken族所穿的制服
@@ -24766,7 +24766,7 @@ white_tailcoat,0,,白色燕尾服,97,后摆长如燕尾的白色礼服外套
 whoop_catsuit,0,,WOOHP紧身衣,97,间谍少女组中WOOHP特工所穿的紧身衣
 ^v^,0,,^v^,96,闭眼配v形嘴的笑脸
 barbarian_set_(zelda),0,蛮族装备,野蛮人套装（塞尔达传说）,96,《塞尔达传说》旷野之息中的野蛮人套装
-bayonetta_(cosplay),0,,贝优妮塔（角色扮演）,96,扮演《猎天使魔女》贝优妮塔的角色扮演
+bayonetta_(cosplay),0,,贝优妮塔（角色扮演）,96,《猎天使魔女》贝优妮塔的角色扮演
 bite_mark_on_face,0,,脸上咬痕,96,脸上留下的咬痕
 black_gorget,0,,黑色颈甲,96,护住喉咙部位的黑色颈甲
 blu-ray,0,blu-ray_disc,蓝光光盘,96,容量约为DVD五倍的蓝光光盘
@@ -24824,13 +24824,13 @@ lupin_dive,0,,鲁邦式脱衣飞扑,96,鲁邦三世从衣服中跃出扑向目�
 magazine_ejection,0,,弹匣脱落,96,弹匣从枪身上脱落分离
 malaysian_secondary_school_uniform,0,,马来西亚中学制服,96,马来西亚中学校服，女生选项包括背带裙配衬衫，或马来传统长上衣配长裙
 marble_floor,0,,大理石地板,96,大理石铺成的地板
-marie_rose_(cosplay),0,,玛丽萝丝（角色扮演）,96,扮演《死或生》玛丽萝丝的角色扮演
+marie_rose_(cosplay),0,,玛丽·萝丝（角色扮演）,96,《死或生》玛丽·萝丝的角色扮演
 mirialan,0,,米里艾兰人,96,《星球大战》中绿皮肤、面部有几何纹身的类人种族
 mofumofuen_(idolmaster),0,mofumofuen,もふもふえん（偶像大师）,96,《偶像大师SideM》中戴动物兜帽的少年偶像组合
 mordred_(fate)_(cosplay),0,,莫德雷德（Fate）（角色扮演）,96,《Fate》系列莫德雷德这一角色的角色扮演
 multi-strapped_dress,0,,多系带连衣裙,96,带多条绑带的连衣裙
 mutual_handjob,0,,互相手交,96,两名以上伴侣同时互相手淫
-nagato_(kancolle)_(cosplay),0,,长门（舰队Collection）（角色扮演）,96,扮演舰队Collection中长门的角色扮演
+nagato_(kancolle)_(cosplay),0,,长门（舰队Collection）（角色扮演）,96,舰队Collection中长门的角色扮演
 necktie_over_shoulder,0,,领带搭肩,96,领带被甩搭到肩上的穿法
 nethermare,0,,冥界母马,96,字面意为下界的母马，多见于奇幻题材的马形生物
 nick_wilde_(cosplay),0,,尼克·王尔德（角色扮演）,96,《疯狂动物城》尼克·王尔德的角色扮演
@@ -25035,7 +25035,7 @@ object_on_pectorals,0,,胸肌上的物品,94,放在角色胸肌上的物品
 oenothera_(flower),0,,月见草（花）,94,月见草，又称晚樱草的开花植物
 old_nail_(hollow_knight),0,,旧骨钉（空洞骑士）,94,《空洞骑士》中小骑士的初始骨钉
 oota_kuniyoshi_face_(meme),0,,太田邦义脸（梗）,94,模仿太田邦义哭泣表情的恶搞
-padlocked_choker,0,,挂锁颈链,94,以挂锁作坠饰、紧贴颈部的颈链
+padlocked_choker,0,挂锁颈链,挂锁项圈,94,以挂锁作坠饰、紧贴颈部的项圈
 partisan_(weapon),0,,矛戟,94,矛头两侧带突出部、便于格挡的长柄武器
 pen_spinning,0,,转笔,94,用手指转动笔的动作
 plaid_leg_warmers,0,,格纹护腿,94,带格纹图案的护腿套
@@ -25065,7 +25065,7 @@ username,0,,用户名,94,画面中出现的用户名或账号名称
 various_blushing_faces,0,,各种脸红表情,94,Pixiv上把多种脸红表情画在一起的挑战
 vdv,0,russian_airborne_troops|soviet_airborne_troops,俄罗斯空降兵,94,俄罗斯空降兵部队
 velvet_room,0,,天鹅绒房间,94,女神异闻录系列中蓝丝绒装饰的谜之房间
-vertical-striped_ribbon,0,,竖条纹丝带,94,带竖条纹的丝带
+vertical-striped_ribbon,0,竖条纹丝带,竖条纹缎带,94,带竖条纹的缎带
 watchtower,0,guard_tower|guardtower|watch_tower|望楼,岗楼,94,军队或警察用于警戒瞭望的塔楼
 yasuhiko_yoshikazu_(style),0,,安彦良和画风,94,模仿动画人设师安彦良和风格的画作
 yumizuki_imperial_high_school_uniform,0,,弓月帝国高中校服,94,《恶魔召唤师 葛叶雷道》系列中弓月之君高等师范学校的校服
@@ -25111,7 +25111,7 @@ group_costume_switch,0,,群体换装,93,三人以上角色在同一次互换中�
 gumball,0,gumballs,口香糖球,93,小球状的口香糖，常见于口香糖机
 handjob_under_clothes,0,,衣下手交,93,在衣服下给对方手交
 hands_on_another's_hands,0,,双手放在他人手上,93,双手搭在他人手上
-hasshaku-sama_(cosplay),0,,八尺大人（角色扮演）,93,扮演都市传说八尺大人的cosplay
+hasshaku-sama_(cosplay),0,,八尺大人（角色扮演）,93,都市传说八尺大人的角色扮演
 hat_on_chest,0,,胸口放帽子,93,摘下帽子按在胸前
 heavy_ball,0,,沉重球,93,宝可梦中的沉重球，适合捕捉体重大的宝可梦
 hennin,0,,尖顶女帽,93,中世纪欧洲贵族女性戴的高尖顶帽
@@ -25167,7 +25167,7 @@ welding,0,溶接,焊接,93,用高温把金属件熔接在一起的操作
 white_blanket,0,,白色毯子,93,铺盖在床上、颜色为白色的毯子
 yellow_bonnet,0,,黄色软帽,93,用系带固定、罩住头部的黄色软帽
 yellow_pillow,0,,黄色枕头,93,呈黄色的柔软枕头
-yuigaoka_music_program_school_uniform,0,,结丘女子高中音乐科校服,93,《LoveLive!Superstar!!》结丘女子高中音乐科校服
+yuigaoka_music_program_school_uniform,0,,结丘女子高中音乐科校服,93,《Love Live! Superstar!!》结丘女子高中音乐科校服
 z-move,0,,Z招式,93,《宝可梦》中需要Z纯晶和Z手环发动的Z招式
 zaft_(gundam),0,,ZAFT（高达SEED）,93,《高达SEED》中的军事组织ZAFT
 zombie_costume,0,,僵尸装,93,装扮成僵尸的服装
@@ -25271,7 +25271,7 @@ what's_in_my_bag,0,the_contents_of_my_bag,包里有什么,92,展示角色随身�
 wizardriver,0,,Wizard驱动器（假面骑士Wizard）,92,假面骑士Wizard的变身腰带
 yagokoro_eirin_(cosplay),0,,八意永琳（角色扮演）,92,《东方Project》角色八意永琳的Cosplay
 yoshida_akihiko_(style),0,,吉田明彦画风,92,模仿吉田明彦画风的风格标签
-akagi_(kancolle)_(cosplay),0,,赤城（舰队Collection）（角色扮演）,91,扮演舰队Collection赤城的角色扮演
+akagi_(kancolle)_(cosplay),0,,赤城（舰队Collection）（角色扮演）,91,舰队Collection赤城的角色扮演
 anthias_(fish),0,,拟花鮨（鱼）,91,红粉色热带鱼拟花鮨
 antique_seraphim_(blue_archive),0,,古代炽天使（蔚蓝档案）,91,《蔚蓝档案》活动故事中的偶像组合；全员穿对应服装出现且同样受到画面关注时使用
 applying_another's_manicure,0,,给他人做美甲,91,为他人修剪并涂指甲油的美甲动作
@@ -25308,7 +25308,7 @@ headband_over_one_eye,0,,遮住单眼的头带,91,头带斜戴遮住一只眼睛
 holding_christmas_tree,0,,手持圣诞树,91,手里拿着圣诞树
 holding_pendant,0,,手持吊坠,91,手里拿着吊坠，多为项链坠饰
 holding_tree,0,,手持树木,91,手中举着一棵树
-hsien-ko_(cosplay),0,,雷雷（角色扮演）,91,扮演《恶魔战士》雷雷的角色扮演
+hsien-ko_(cosplay),0,雷雷（角色扮演）,泪泪（角色扮演）,91,《恶魔战士》泪泪的角色扮演
 huge_ass_lying_on_couch_pose_(meme),0,,巨臀趴沙发姿势（梗）,91,黑丝巨臀趴沙发背对镜头的重绘梗
 in_hot_air_balloon,0,,在热气球里,91,角色明显乘在热气球中
 instrument_hair_ornament,0,,乐器发饰,91,乐器形状的发饰
@@ -25316,7 +25316,7 @@ joke,0,,玩笑,91,玩笑或搞笑的言行
 kosho_academy_school_uniform,0,koushou_academy|koushou_academy_school_uniform,耕书学园校服,91,《魔法纪录》耕书学园的校服
 light_bulb_above_head,0,,头顶灯泡,91,头顶出现灯泡表示灵光一现
 log_cabin,0,,木屋,91,用原木搭建的小木屋
-mankanshoku_mako_(cosplay),0,,满舰饰真子（角色扮演）,91,扮演《斩服少女》满舰饰真子的角色扮演
+mankanshoku_mako_(cosplay),0,,满舰饰真子（角色扮演）,91,《斩服少女》满舰饰真子的角色扮演
 manzai,0,漫才,漫才,91,日本由吐槽与装傻两人搭档表演的漫才
 marimo,0,球藻,球藻,91,形成绿色绒球状的球藻，见于日本阿寒湖等地
 minamoto_no_raikou_(fate)_(cosplay),0,,源赖光（Fate）（角色扮演）,91,Fate/Grand Order源赖光的角色扮演
@@ -25350,20 +25350,20 @@ three-finger_salute,0,,三指礼,91,举起三根手指的敬礼手势
 too_many_condoms,0,,避孕套过多,91,数量夸张的避孕套
 too_many_hearts,0,,太多的心,91,画面中至少四个以上的爱心
 torn_underwear,0,,撕裂的内衣,91,被撕开、出现破口的内衣
-transgender_flag_print,0,,跨性别旗图案,91,印有类似跨性别旗图案的衣物或物品
+transgender_flag_print,0,跨性别旗图案,跨性别旗印花,91,印有类似跨性别旗图案的衣物或物品
 ugoitenai_no_ni_atsui_yo_(meme),0,ugoi_tenainoni_atsui_yo,ugoitenai no ni atsui yo（梗）,91,源自《蔚蓝档案》星野泳装语音的梗
 very_long_cape,0,,超长斗篷,91,长及地面甚至拖地的斗篷
 white_santa_costume,0,,白色圣诞老人服装,91,白色的圣诞老人装
 yellow_liquid,0,,黄色液体,91,画面中呈黄色的液体
 yellow_nipples,0,,黄色乳头,91,乳头呈黄色，受光线影响易与橙色混淆
 actress,0,女优,女演员,90,在舞台或影视中表演的女性
-amate_yuzuriha_(cosplay),0,,天手让叶（角色扮演）,90,扮演天手让叶的角色扮演
+amate_yuzuriha_(cosplay),0,,天手让叶（角色扮演）,90,天手让叶的角色扮演
 art_vs_artist,0,,画师对比画,90,画师以自己真人照片为参考所作的自画像对比
 assembling,0,,组装,90,把机械装置组装成完整形态的过程
 blade_catching,0,空手接白刃,接住刀刃,90,接住刀刃，通常徒手，有时使用其他身体部位
 bookshelf_pov,0,,书架POV,90,从书架内部向外看的视角
 bow_headband,0,,蝴蝶结发带,90,带蝴蝶结的头带
-boxbinder,0,,箱型束胸衣,90,箱型的束胸背心
+boxbinder,0,,箱型束臂具,90,将双臂反绑固定在背后呈方形的BDSM拘束具
 bucket_spill,0,,桶倾倒洒出液体,90,桶倾倒导致其中的液体洒出，液体不限于水
 burnt_hair,0,,烧焦的头发,90,被烧焦或燎焦的头发
 card_with_aura,0,,带有光环的卡,90,带发光光晕的卡牌
@@ -25407,7 +25407,7 @@ ladybug_girl,0,,瓢虫娘,90,具有瓢虫特征的女孩
 layered_armor,0,,叠层盔甲,90,由多层甲片重叠构成的铠甲
 leg_on_another's_leg,0,,腿搭在他人腿上,90,一条腿搭在另一角色的腿上
 letter_banner,0,,字母横幅,90,串起来拼出词语的字母装饰
-liberator_(exs-tia),0,,解放者（ExS-Tia）,90,《黄翼战姬ExS-TiA》中的堕落形态解放者
+liberator_(exs-tia),0,,解放者（ExS-Tia）,90,《光翼战姬ExS-TiA》中的堕落形态解放者
 lockpick,0,,开锁工具,90,用来撬开门锁的工具
 mejiro_mcqueen_(umamusume)_(cosplay),0,,目白麦昆（赛马娘）（角色扮演）,90,《赛马娘》中目白麦昆的角色扮演
 mesa,0,,台地,90,四周为陡崖、顶部平坦开阔的台状山
@@ -25417,7 +25417,7 @@ miclone,0,,微型天顶星人,90,《超时空要塞》中人类大小的天顶�
 mossberg_500,0,,莫斯伯格500霰弹枪,90,莫斯伯格500泵动霰弹枪
 muji_body_fitting_sofa,0,,无印良品体感沙发,90,无印良品走红的体感沙发豆袋
 multiple_reverse_traps,0,,多名伪郎,90,同一张图中有多名女扮男装的伪郎
-musashi_(kancolle)_(cosplay),0,,武藏（舰队Collection）（角色扮演）,90,扮演舰队Collection中武藏的角色扮演
+musashi_(kancolle)_(cosplay),0,,武藏（舰队Collection）（角色扮演）,90,舰队Collection中武藏的角色扮演
 obscured,0,,被遮住,90,物体或视线被遮挡而看不清的状态
 old_tales_(nikke),0,,旧日传说（妮姬）,90,《胜利女神：妮姬》中灰姑娘等人组成的旧日传说小队；全员出现时使用
 on_ice,0,,在冰上,90,角色站在或躺在冰面上
@@ -25453,7 +25453,7 @@ v.w.p_(kamitsubaki_studio),0,,V.W.P（神椿工作室）,90,神椿工作室的�
 whimsy_twee,0,,奇幻童趣风,90,2020年代TikTok流行的童趣DIY美学风格
 wrap_towel,0,,裹身浴巾,90,日本儿童用的斗篷式浴巾，颈部收紧、前襟有扣
 yoshida_yuuko_(cosplay),0,,吉田优子（角色扮演）,90,《街角魔族》吉田优子的角色扮演
-zuikaku_(kancolle)_(cosplay),0,,瑞鹤（舰队Collection）（角色扮演）,90,扮演《舰队Collection》中瑞鹤的角色扮演
+zuikaku_(kancolle)_(cosplay),0,,瑞鹤（舰队Collection）（角色扮演）,90,《舰队Collection》中瑞鹤的角色扮演
 7_colored_flowers_(deltarune),0,,七色花（三角符文）,89,三角符文第五章的主要反派团体
 almond_tofu_(genshin_impact),0,,杏仁豆腐（原神）,89,原神中的料理杏仁豆腐，实为布丁
 amegakure_symbol,0,,雨隐村标志（火影忍者）,89,火影忍者雨隐村的标志
@@ -25481,7 +25481,7 @@ dirty_legwear,0,,弄脏的袜类,89,弄脏的袜类等腿部服饰
 divine_markings,0,,神性纹样,89,象征神性的身体纹样
 diving_board,0,,跳水板,89,泳池边供人跳水的跳板
 duo_chromatic,0,,双色调,89,以双色调或两种主色构成的画面
-elysia_(honkai_impact)_(cosplay),0,,爱莉希雅（崩坏3）（角色扮演）,89,扮演崩坏3中爱莉希雅的cosplay
+elysia_(honkai_impact)_(cosplay),0,,爱莉希雅（崩坏3）（角色扮演）,89,《崩坏3》中爱莉希雅的角色扮演
 energy_scythe,0,,能量镰刀,89,由能量构成的镰刀
 enoshima_electric_railway,0,,江之岛电铁,89,连接镰仓与藤泽的江之岛电铁线路
 esrb,0,,ESRB分级,89,美国娱乐软件分级委员会的游戏年龄分级标志
@@ -25602,7 +25602,7 @@ maxillary_rictus,0,,上颌口角膜,88,动物嘴角上下颌相接处的膜状�
 mini_piano,0,,迷你钢琴,88,尺寸很小的钢琴
 miracreation_(original),0,,Miracreation原创服装,88,Miracreation的原始服装设计，莲之空成员所穿
 money-shaped_pupils,0,,金钱符号形瞳孔,88,瞳孔呈美元或人民币等货币符号形状
-mysterious_heroine_xx_(fate)_(cosplay),0,,谜之女主角XX（Fate）（角色扮演）,88,扮演谜之女主角XX的角色扮演
+mysterious_heroine_xx_(fate)_(cosplay),0,,谜之女主角XX（Fate）（角色扮演）,88,谜之女主角XX的角色扮演
 necktie_in_pocket,0,,口袋里的领带,88,领带塞在口袋里
 nes,0,,任天堂NES,88,任天堂红白机的欧美版NES主机
 net_ball,0,,捕网球,88,宝可梦精灵球的一种，对水属性和虫属性宝可梦效果更好
@@ -25648,7 +25648,7 @@ type_10_(tank),0,10式戦车,10式坦克,88,日本陆上自卫队的10式主战�
 uchiha_sasuke_(cosplay),0,,宇智波佐助（角色扮演）,88,《火影忍者》宇智波佐助的角色扮演
 umbrella_corporation_logo,0,,保护伞公司标志,88,《生化危机》中保护伞公司的红白伞形标志
 wiping_another's_face,0,,替他人擦脸,88,替他人擦拭脸部
-ahnenerbe_shop_uniform,0,,安宁爱尔博咖啡店制服（型月）,87,型月世界安能艾贝咖啡店的制服
+ahnenerbe_shop_uniform,0,,安宁爱尔博咖啡店制服（型月）,87,型月世界安宁爱尔博咖啡店的制服
 anastasia_(lostbelt)_(fate/grand_order),0,,阿纳斯塔西娅（异闻带）（FGO）,87,《FGO》第一异闻带：永久冻土帝国阿纳斯塔西娅
 autopenetration,0,,自体插入,87,用自己的阴茎或尾巴等插入自己
 awake,0,,苏醒,87,从睡眠中醒来的状态
@@ -25686,7 +25686,7 @@ holding_bubble,0,,托着泡泡,87,手上托着轻飘的泡泡
 holding_cotton_swab,0,,手持棉签,87,手里捏着棉签
 hole_in_hand,0,,手上的洞,87,手上出现贯穿的洞
 hundred-footed_death_maggot_(e.g.o),0,,百足死亡蝇蛆（E.G.O）,87,《边狱公司》中从蜈蚣使徒异想体提取的E.G.O
-ikamusume_(cosplay),0,,乌贼娘（角色扮演）,87,扮演《侵略！乌贼娘》乌贼娘的角色扮演
+ikamusume_(cosplay),0,,乌贼娘（角色扮演）,87,《侵略！乌贼娘》乌贼娘的角色扮演
 imac,0,,iMac,87,苹果公司推出的iMac一体式电脑
 imminent_eating,0,,即将进食,87,食物已送到嘴边、马上要开始吃的瞬间
 imminent_throw,0,,即将投掷,87,准备或正在投掷物品
@@ -25699,7 +25699,7 @@ lightning_bolt_necklace,0,,闪电项链,87,带闪电符号吊坠的项链
 limousine,0,,豪华轿车,87,由司机驾驶、驾驶舱与乘客舱有隔断的豪华车辆，常见加长款
 macaron_background,0,,马卡龙背景,87,以马卡龙为背景元素的构图
 mad_burnish,0,,疯狂燃烧者,87,Promare中纵火的疯狂燃烧者组织
-maginot_military_uniform,0,,Maginot军服,87,《少女与战车》中马奇诺女子学院的军服
+maginot_military_uniform,0,Maginot军服,Maginot军装,87,《少女与战车》中马奇诺女子学院的军装
 meruru_(oreimo)_(cosplay),0,,美露露（我的妹妹哪有这么可爱）（角色扮演）,87,《我的妹妹哪有这么可爱》中星尘魔女美露露的角色扮演
 mess_kit,0,饭盒,野战餐具,87,士兵或露营者户外做饭用的成套餐具与炊具
 mismatched_arms,0,,左右手臂不一致,87,角色左右手臂的外观或颜色不一致
@@ -25792,7 +25792,7 @@ large_head_wings,0,,头部大翅膀,86,长在头部且尺寸很大的翅膀
 lawnmower,0,,割草机,86,修剪草坪的割草机
 lipstick_mark_on_pussy,0,,阴部口红印,86,阴部上的口红印
 magatama_print,0,,勾玉印花,86,衣物上印有勾玉图案
-maribel_hearn_(cosplay),0,,玛艾露贝莉·赫恩（角色扮演）,86,扮演《东方Project》玛艾露贝莉·赫恩的角色扮演
+maribel_hearn_(cosplay),0,,玛艾露贝莉·赫恩（角色扮演）,86,《东方Project》玛艾露贝莉·赫恩的角色扮演
 masa_ni_(meme),0,,正是外道（梗）,86,黄底加上「正是外道」文字的婴儿图梗
 mig-29,0,,MiG-29战斗机,86,苏联米高扬设计局的MiG-29短程喷气战斗机
 milo_and_akouo,0,,Milo和Akouo,86,《RWBY》中Pyrrha Nikos的变形长枪与圆盾
@@ -25845,7 +25845,7 @@ a-rise,0,,A-RISE（Love Live!）,85,Love Live!中UTX高中的学园偶像组合
 ak-105,0,,AK-105步枪,85,俄罗斯AK-105短突击步枪
 ak-alfa,0,,AK-Alfa步枪,85,以色列CAA公司设计的AK-Alfa步枪
 ammonite,0,,菊石,85,古生代至中生代繁盛的菊石
-angewomon_(cosplay),0,,天女兽（角色扮演）,85,扮演数码宝贝天女兽的角色扮演
+angewomon_(cosplay),0,,天女兽（角色扮演）,85,数码宝贝天女兽的角色扮演
 animal-themed_vehicle,0,,动物主题载具,85,外观模仿动物的车辆
 animal_scarf,0,,动物围巾,85,模仿动物或由真动物制成的围巾
 anzio_ironworks_20mm_rifle,0,,安齐奥20毫米反器材步枪,85,美国安齐奥20毫米反器材步枪
@@ -25866,7 +25866,7 @@ crying_cat_(meme),0,,哭泣的猫（梗）,85,以看似在哭的猫照片为基�
 cut-away,0,,剖面透视,85,局部剖开或透明以显示内部结构的画法
 d3a,0,,九九式舰爆,85,二战日本海军的九九式舰上爆击机
 dark_foreground,0,,黑暗的前景,85,前景被压暗处理的构图
-doctor_(arknights)_(cosplay),0,,博士（明日方舟）（角色扮演）,85,扮演明日方舟博士的cosplay
+doctor_(arknights)_(cosplay),0,,博士（明日方舟）（角色扮演）,85,《明日方舟》中博士的角色扮演
 ducking,0,,低头躲闪,85,弯腰低头以躲避攻击或飞物
 duel_(yu-gi-oh!),0,,决斗（游戏王）,85,游戏王中两人用卡组进行的对局
 electric_locomotive,0,,电力机车,85,靠电力驱动的机车
@@ -25994,10 +25994,10 @@ hoof_gloves,0,,蹄形手套,84,蹄子形状的手套
 hoshi_no_sanzang-chan_tenjiku_ni_iku,0,,星之三藏酱 天竺行,84,《Fate/Grand Order》中以三藏西行为题材的活动
 how_to_hold_x_(meme),0,,X的拿法（梗）,84,讲解如何握住某物的示意图梗
 huddle,0,,聚成一团,84,多人紧挨着挤作一团
-ijigen_fes_idolmaster_love_live!_utagassen,0,,异次元Fes 偶像大师★♥LoveLive!歌合战,84,2023年偶像大师与Love Live的联合演唱会异次元Fes
+ijigen_fes_idolmaster_love_live!_utagassen,0,,异次元Fes 偶像大师★♥Love Live!歌合战,84,2023年偶像大师与Love Live的联合演唱会异次元Fes
 implied_peeing,0,,暗示排尿,84,画面暗示角色正在排尿
 indian_flag,0,,印度国旗,84,印度国旗，橙白绿三色横条带蓝色法轮
-inoue_takina_(cosplay),0,,井上泷奈（角色扮演）,84,扮演井上泷奈的角色扮演
+inoue_takina_(cosplay),0,,井上泷奈（角色扮演）,84,井上泷奈的角色扮演
 jaguar_(car),0,,捷豹汽车,84,英国汽车品牌捷豹
 kel-tec_ksg,0,,Kel-Tec KSG霰弹枪,84,配有双管式弹仓的泵动霰弹枪
 knighting,0,,册封骑士,84,用剑轻拍肩部授予骑士称号的仪式
@@ -26009,7 +26009,7 @@ lobster_claw,0,,龙虾爪,84,龙虾头部前端的大螯钳
 lobster_girl,0,,龙虾娘,84,具有龙虾特征的节肢类女孩
 maigo_no_te_wo_hiku_sono_saki_wa_(project_sekai),0,guiding_a_lost_child_to_what_lies_beyond_(project_sekai)|what_lies_beyond_guiding_a_lost_child_(project_sekai),maigo no te wo hiku sono saki wa（世界计划）,84,《世界计划》第61期活动，以25时组合为主
 maihama_minami_high_school_uniform,0,,舞滨南高中制服,84,《ZEGAPAIN》中千叶县立舞滨南高中的校服
-marilyn_monroe_(cosplay),0,,玛丽莲·梦露（角色扮演）,84,扮演玛丽莲·梦露的角色扮演，常配白裙与风吹裙摆
+marilyn_monroe_(cosplay),0,,玛丽莲·梦露（角色扮演）,84,玛丽莲·梦露的角色扮演，常配白裙与风吹裙摆
 marlin_(fish),0,,旗鱼（鱼）,84,旗鱼，吻部细长如枪的大型海鱼
 maus_(tank),0,panzer_viii_maus|panzerkampfwagen_viii_maus|pzkpfw_viii_maus,鼠式坦克,84,二战德国超重型坦克原型车，史上最重的装甲战斗车辆
 ming_dynasty,0,大明,明朝,84,1368至1644年统治中国的最后一个汉族王朝
@@ -26033,7 +26033,7 @@ shell_print,0,seashell_print,贝壳印花,84,印有贝壳图案的衣物或布�
 shelter,0,,庇护所,84,供人躲避风雨或危险的地方
 shimushu_pose,0,,Shimushu姿势,84,《舰队Collection》占守的姿势梗
 shoulder_necklace,0,,肩项链,84,绕过肩膀而非锁骨佩戴的项链
-silicon_creature_(blame!),0,,硅基生命体（特工次世代）,84,《BLAME!》中与人类为敌的硅基生命体
+silicon_creature_(blame!),0,,硅基生命体（BLAME!）,84,《BLAME!》中与人类为敌的硅基生命体
 sprinkling,0,,洒落,84,把粉末或液体撒在物体上
 strawberry_jam,0,,草莓果酱,84,用草莓熬制的果酱
 super_leaf,0,,超级树叶,84,马力欧系列中赋予浣熊耳尾的强化道具
@@ -26063,7 +26063,7 @@ auditorium,0,,礼堂,83,可容纳数百人、面向舞台的阶梯式礼堂
 aventail,0,,锁子甲护颈,83,挂在头盔下、遮住颈部与肩部的锁子甲帘
 basilisk,0,,蛇怪,83,欧洲传说中蛇中之王的蛇怪
 bird_on_lap,0,,鸟在腿上,83,鸟停在坐着的人的腿上
-bismarck_(kancolle)_(cosplay),0,,俾斯麦（舰队Collection）（角色扮演）,83,扮演《舰队Collection》俾斯麦的角色扮演
+bismarck_(kancolle)_(cosplay),0,,俾斯麦（舰队Collection）（角色扮演）,83,《舰队Collection》俾斯麦的角色扮演
 biting_another's_clothes,0,,咬他人衣服,83,用嘴咬住他人的衣服
 black_hijab,0,,黑色穆斯林头巾,83,黑色的穆斯林头巾
 blade_of_mercy,0,,慈悲之刃,83,《血源诅咒》中艾琳使用的慈悲之刃
@@ -26149,7 +26149,7 @@ red_telephone_box_(british),0,,英国红色电话亭,83,英国街头标志性的
 ring_light,0,,环形补光灯,83,相机用的环形补光灯
 ringing_artifacts,0,,过锐化白边,83,过度锐化导致画面出现白色描边
 ryuuguu_komachi_(idolmaster),0,,龙宫小町,83,偶像大师中由水濑伊织等三人组成的偶像组合
-saint_snow,0,,圣雪,83,LoveLive! Sunshine!!中由鹿角姐妹组成的偶像组合
+saint_snow,0,,圣雪,83,《Love Live! Sunshine!!》中由鹿角姐妹组成的偶像组合
 sangheili,0,elite_(halo),桑赫利人（光环）,83,《光环》系列中被称为精英的类人外星种族
 scratching_ass,0,,挠屁股,83,用手挠自己的屁股
 shadowed,0,,被阴影覆盖,83,画面或角色被阴影覆盖
@@ -26296,7 +26296,7 @@ argyle_cloak,0,,菱格披风,81,带菱形格纹的披风
 asuna_(sao)_(cosplay),0,,亚丝娜（角色扮演）,81,《刀剑神域》亚丝娜的角色扮演
 b5n,0,,九七式舰攻,81,二战日本海军九七式舰上攻击机
 banana_in_mouth,0,,嘴里叼香蕉,81,嘴里叼着一根香蕉
-beatrice_(umineko)_(cosplay),0,,贝阿朵莉切（海猫鸣泣之时）（角色扮演）,81,扮演《海猫鸣泣之时》贝阿朵莉切的角色扮演
+beatrice_(umineko)_(cosplay),0,,贝阿朵莉切（海猫鸣泣之时）（角色扮演）,81,《海猫鸣泣之时》贝阿朵莉切的角色扮演
 bouncing_bulge,0,,弹动的凸起,81,裤裆凸起随动作弹动
 brown_veil,0,,棕色面纱,81,棕色面纱，遮住面部或头部的薄纱
 buster_bros!!!,0,busterbros|busterbros!!!,Buster Bros!!!（催眠麦克风）,81,《催眠麦克风》中代表池袋的三兄弟组合
@@ -26375,7 +26375,7 @@ retweet_chicks,0,,转发小鸡,81,按转发数画等量小鸡的推特绘画活�
 ribbed_pants,0,,罗纹长裤,81,带罗纹纹理的长裤
 salamanders_(warhammer),0,,火蜥蜴（战锤40K）,81,《战锤40K》星际战士的火蜥蜴战团，原体为伏尔甘
 sam_porter_bridges_(cosplay),0,,山姆·波特·布里吉斯（角色扮演）,81,《死亡搁浅》山姆·波特·布里吉斯的角色扮演
-selene_(pokemon)_(cosplay),0,,美月（宝可梦）（角色扮演）,81,扮演《宝可梦》中美月的cosplay
+selene_(pokemon)_(cosplay),0,,美月（宝可梦）（角色扮演）,81,《宝可梦》中美月的角色扮演
 sex_hair,0,,湿发绺贴肤,81,湿发绺贴在皮肤上的状态，可由水或汗造成，不要求与性爱有关
 shared_hat,0,,共享帽子,81,两个角色共用一顶帽子
 shoulder_hair,0,,垂肩发,81,垂落在肩膀前面的头发
@@ -26405,13 +26405,13 @@ watashi_kininarimasu,0,,我很好奇（千反田爱瑠）,81,千反田爱瑠的�
 wing_umbrella,0,,翅膀挡雨,81,用大翅膀为自己或他人挡雨
 yoke_(bdsm),0,,枷式束缚具,81,连接颈圈与手腕的横杆式束缚具
 yuudachi_kai_ni_(kancolle)_(cosplay),0,,夕立改二（舰队Collection）（角色扮演）,81,《舰队Collection》夕立改二的角色扮演
-zero_(code_geass)_(cosplay),0,,Zero（叛逆的鲁鲁修）（角色扮演）,81,扮演《叛逆的鲁鲁修》中Zero一角的角色扮演
+zero_(code_geass)_(cosplay),0,,Zero（叛逆的鲁鲁修）（角色扮演）,81,《叛逆的鲁鲁修》中Zero一角的角色扮演
 dwarf_(dq10),0,,矮人（勇者斗恶龙10）,80,《勇者斗恶龙10》中的可玩种族，身材矮小敦实、擅长机械与锻造工艺的矮人
 0th_generation_(hololive),0,,hololive零期生,80,hololive最初期成员组成的官方组合
 adjusting_belt,0,,整理腰带,80,用手调整腰带的位置或松紧
 against_object,0,,靠着物体,80,靠、贴或被压在物体上的姿势
 alcohol_enema,0,anal_wine|butt_chug,酒精灌肠,80,经直肠摄入酒精的行为
-amaurot,0,,亚马乌罗提,80,最终幻想XIV中的都市阿玛乌罗提
+amaurot,0,,亚马乌罗提,80,《最终幻想XIV》中的都市亚马乌罗提
 angel_day,0,,天使日（10月4日）,80,10月4日因谐音而成为的天使日
 animal_on_ass,0,,动物在屁股上,80,停在屁股上的动物
 appletrend,0,,苹果核梗,80,两人脸分别叠在正面苹果核两侧的梗图
@@ -26445,7 +26445,7 @@ heishou_pack-you_branch_(identity)_(project_moon),0,,黑兽组·酉支部（人�
 holding_cassette,0,,手持磁带,80,手里拿着盒式磁带
 hololive_christmas_outfit,0,,hololive圣诞服装,80,hololive官方圣诞服装，红色迷你圣诞帽配红色项圈
 horned_headphones,0,,带角耳机,80,附有装饰角的耳机
-hoshino_ai_(cosplay),0,,星野爱（角色扮演）,80,扮演《我推的孩子》星野爱的角色扮演
+hoshino_ai_(cosplay),0,,星野爱（角色扮演）,80,《我推的孩子》星野爱的角色扮演
 hummer,0,,悍马（品牌）,80,1992年创立、以大型越野车闻名的美国品牌
 illusion_cake,0,everything_is_cake_(meme),伪装蛋糕,80,外形伪装成其他物品的错觉蛋糕
 kasumi_(kancolle)_(cosplay),0,,霞（舰队Collection）（角色扮演）,80,霞（舰队Collection）的角色扮演
@@ -26453,7 +26453,7 @@ kirby's_house,0,,卡比的房子,80,《星之卡比》系列中卡比的房子
 kitauji_quartet,0,,北宇治四重奏（吹响！上低音号）,80,《吹响！上低音号》中的四人好友组合；须四位角色全部出现
 labrador_retriever,0,,拉布拉多猎犬,80,拉布拉多寻回犬这一犬种
 led,0,,LED灯,80,通电发光的发光二极管
-liberation_(fire_emblem),0,,里贝拉西翁（火焰之纹章 Engage）,80,《火焰之纹章Engage》主角琉尔的专属武器
+liberation_(fire_emblem),0,,里贝拉西翁（火焰之纹章 Engage）,80,《火焰之纹章 Engage》主角琉尔的专属武器
 lightning_elemental,0,,雷元素生物,80,由雷电等能量构成的无形体生物
 liquid_insides,0,,液态内部,80,外壳坚硬而内部为液体的角色
 lobotomy_corporation_logo,0,,脑叶公司标志,80,脑叶公司的标志
@@ -26488,7 +26488,7 @@ star_maebari,0,,星形前贴,80,星形的前贴（遮阴贴）
 striped_hood,0,,条纹兜帽,80,带条纹图案的兜帽
 tail_bondage,0,,尾巴束缚,80,用尾巴捆绑束缚他人
 taurus_curve,0,,Taurus Curve手枪,80,巴西Taurus公司生产的紧凑型.380口径隐藏携带手枪
-tda_model_(mikumikudance),0,vocaloid_(tda-type_ver),TDA式模型（MMD）,80,使用MMD模型作者TDA风格制作的Vocaloid插画
+tda_model_(mikumikudance),0,vocaloid_(tda-type_ver),TDA式模型（MMD）,80,使用MMD模型作者TDA风格制作的VOCALOID插画
 too_many_in_mouth,0,,嘴里太多,80,嘴里塞了过多东西的角色
 toramaru_shou_(cosplay),0,,寅丸星（角色扮演）,80,《东方Project》中寅丸星的角色扮演
 touhou_11th_popularity_poll,0,,东方Project第11回人气投票,80,基于第11回东方Project人气投票结果创作的图
@@ -26560,13 +26560,13 @@ lecturing,0,,讲课,79,向他人讲解或说教
 lensless_glasses,0,,无镜片眼镜,79,只有镜框没有镜片的眼镜
 lon_lon_milk,0,,隆隆牛奶,79,《塞尔达传说》中隆隆牧场的牛奶
 m6a_seiran,0,,晴岚攻击机,79,日本为潜艇搭载设计的晴岚水上攻击机
-makise_kurisu_(cosplay),0,,牧濑红莉栖（角色扮演）,79,扮演《命运石之门》牧濑红莉栖的角色扮演
+makise_kurisu_(cosplay),0,,牧濑红莉栖（角色扮演）,79,《命运石之门》牧濑红莉栖的角色扮演
 mario_hat,0,,马力欧帽,79,马力欧标志性的红色帽子
 mason_jar,0,,梅森罐,79,带螺旋密封盖的玻璃罐，原本用于食品腌制保存
 mecha_on_girl,0,,机甲与女性性交,79,机甲或机器人与女性角色发生性行为
 mihoyo_icon_parody,0,,米哈游图标恶搞,79,恶搞米哈游App图标的图片，多为半身构图配简洁背景
 mixed_wings,0,,混合翅膀,79,同一角色身上有多个不同种类的翅膀
-morito_(sidonia_no_kishi),0,卫人,卫人（希德尼娅的骑士）,79,《希德尼娅的骑士》中的载人战斗机械莫里托
+morito_(sidonia_no_kishi),0,卫人,卫人（希德尼娅的骑士）,79,《希德尼娅的骑士》中的载人战斗机械卫人
 multicolored_eyeshadow,0,,多色眼影,79,有两种以上颜色的眼影
 nexus_casual_(idolmaster),0,,Nexus便服（偶像大师）,79,《偶像大师SP》的默认便服，也作为《Live for You!》的服装登场
 no_(gesture),0,,否定（手势）,79,表示拒绝或让人停下的手势
@@ -26649,7 +26649,7 @@ digimon_on_head,0,,头顶数码兽,78,头顶上趴着一只数码宝贝
 dog_on_lap,0,,膝上小狗,78,狗坐在角色的腿上
 dragon_install,0,,龙装,78,罪恶装备中Sol激活齿轮之力的必杀技
 drink_me,0,,喝我,78,写有喝我字样的饮料
-elsa_(frozen)_(cosplay),0,,艾莎（角色扮演）,78,扮演冰雪奇缘中艾莎的cosplay
+elsa_(frozen)_(cosplay),0,,艾莎（角色扮演）,78,《冰雪奇缘》中艾莎的角色扮演
 ensis_exorcizans,0,,驱魔之剑（魔法老师）,78,《魔法老师》中神乐坂明日菜使用的武器 Ensis Exorcizans
 face_in_armpit,0,,脸埋腋下,78,脸埋进对方腋下
 fencing_suit,0,,击剑服,78,击剑运动穿着的防护服
@@ -26733,12 +26733,12 @@ wrists_bound_apart,0,separated_wrists,双腕分开束缚,78,两个手腕被分�
 40mm_grenade,0,,40毫米榴弹,77,40毫米口径的榴弹发射器弹药
 ;i,0,,;i,77,一只眼闭合的I形鼓颊嘴
 absolut_vodka,0,,绝对伏特加,77,瑞典伏特加品牌绝对伏特加
-akiyama_mio_(cosplay),0,,秋山澪（角色扮演）,77,扮演轻音少女秋山澪的角色扮演
+akiyama_mio_(cosplay),0,,秋山澪（角色扮演）,77,轻音少女秋山澪的角色扮演
 alice_gear,0,,ALICE装具,77,美军1973年研发的ALICE装具系统
 annihilation_(nikke),0,,歼灭（妮姬）,77,妮姬中妮恩使用的霰弹枪
 aria_(zenless_zone_zero)_(cosplay),0,,艾莉亚（绝区零）（角色扮演）,77,《绝区零》角色艾莉亚的角色扮演
 azoth_knife,0,,Azoth刀,77,《Fate》中可增幅魔力的阿佐特短刀
-azumanga_daioh's_gym_uniform,0,,《阿滋漫画大王》体操服,77,《阿滋漫画大王》中的学校体操服
+azumanga_daioh's_gym_uniform,0,,《阿兹漫画大王》体操服,77,《阿兹漫画大王》中的学校体操服
 bee_print,0,,蜜蜂印花,77,印有蜜蜂图案的衣物
 bilibili_watermark,0,,哔哩哔哩水印,77,从哔哩哔哩下载视频带的水印
 black_leash,0,,黑色牵绳,77,牵引用的黑色牵绳
@@ -26761,7 +26761,7 @@ double_neck_guitar,0,,双颈吉他,77,有两根琴颈的吉他
 dream_ball,0,,梦境球,77,宝可梦的梦境球
 eating_contest,0,,饮食比赛,77,比赛谁吃得最多的大胃王赛
 embroidered_legwear,0,,绣花袜类,77,带绣花的袜类等腿部服饰
-emiya_shirou_(cosplay),0,,卫宫士郎（角色扮演）,77,扮演Fate中卫宫士郎的cosplay
+emiya_shirou_(cosplay),0,,卫宫士郎（角色扮演）,77,《Fate》系列中卫宫士郎的角色扮演
 erdrick's_shield,0,,洛特之盾（勇者斗恶龙）,77,《勇者斗恶龙》勇者洛特的传说之盾
 fingering_gesture,0,,指交暗示手势,77,暗示指交的性暗示手势
 g_corp._(identity)_(project_moon),0,,G公司（人格）（边狱公司）,77,《边狱公司》中G公司相关的人格
@@ -26773,7 +26773,7 @@ haidate,0,,佩楯,77,武士穿在大腿部位的佩楯护甲
 hand_in_underwear,0,,手伸入内衣,77,手伸进内衣里
 hawaiian_pizza,0,,夏威夷披萨,77,加了菠萝的夏威夷披萨
 holding_tape_measure,0,,手持卷尺,77,手里拿着软卷尺或钢卷尺
-igawa_asagi_(cosplay),0,,井河阿萨姬（角色扮演）,77,扮演《对魔忍》系列井河阿萨姬（井河浅葱）的角色扮演
+igawa_asagi_(cosplay),0,,井河阿莎姬（角色扮演）,77,《对魔忍》系列井河阿莎姬（井河浅葱）的角色扮演
 illyasviel_von_einzbern_(cosplay),0,,伊莉雅丝菲尔·冯·爱因兹贝伦（角色扮演）,77,扮演《Fate》系列伊莉雅丝菲尔·冯·爱因兹贝伦
 imi_galil,0,galil,加利尔步枪,77,以色列IMI于1972年列装的加利尔突击步枪
 inflatable_duck,0,,充气鸭子,77,鸭子造型的充气玩具
@@ -26859,7 +26859,7 @@ calico_m950,0,,卡利科M950,76,美国卡利科公司9毫米冲锋枪
 certificate,0,,证书,76,证明资格或事实的证书
 collarbone_tattoo,0,,锁骨纹身,76,位于锁骨上的纹身
 curry_udon,0,,咖喱乌冬,76,以咖喱汤底煮成的乌冬面
-eishin_flash_(umamusume)_(cosplay),0,,荣进闪耀（赛马娘）（角色扮演）,76,扮演赛马娘中荣进闪耀的cosplay
+eishin_flash_(umamusume)_(cosplay),0,,荣进闪耀（赛马娘）（角色扮演）,76,《赛马娘》中荣进闪耀的角色扮演
 eyeball_hat_ornament,0,,眼球帽饰,76,眼球形状的帽饰
 father-son_kamehameha,0,,父子龟派气功（龙珠）,76,亲子共同施展龟派气功，源于悟饭与悟空的场景，恶搞也可使用其他亲子组合
 fishnet_shorts,0,,渔网短裤,76,渔网材质的短裤
@@ -27018,7 +27018,7 @@ mihoshi_middle_school_uniform,0,観星中学校,观星中学校服,75,《星光�
 mille-feuille,0,,拿破仑千层酥,75,三层酥皮夹两层奶油、表面撒糖粉的千层酥
 minazuki_(bankai),0,,皆尽（卍解）,75,《死神》中卯之花烈的卍解皆尽
 mk_14_ebr,0,,MK 14 EBR步枪,75,由M14现代化改装而来、带手枪握把与伸缩托的步枪
-morion,0,,莫里昂盔,75,16至17世纪西班牙等地使用的莫里恩头盔
+morion,0,,莫里昂盔,75,16至17世纪西班牙等地使用的莫里昂头盔
 mortar_shell,0,,迫击炮弹,75,由迫击炮发射的炮弹
 muay_thai,0,,泰拳,75,泰国国技拳术，以肘膝和缠抱技术著称
 multicolored_apron,0,,多色围裙,75,有两种以上颜色的围裙
@@ -27080,14 +27080,14 @@ xbox_(original),0,,初代Xbox,75,微软推出的初代Xbox游戏机
 acorn_hair_ornament,0,,橡子发饰,74,橡子形状的发饰
 action_camera,0,gopro,运动相机,74,用于拍摄运动画面的小型运动相机
 aerosol,0,,气雾剂,74,喷雾罐中喷出的气雾
-akatsuki_(kancolle)_(cosplay),0,,晓（舰队Collection）（角色扮演）,74,扮演舰队Collection晓的角色扮演
+akatsuki_(kancolle)_(cosplay),0,,晓（舰队Collection）（角色扮演）,74,舰队Collection晓的角色扮演
 akms,0,,AKMS步枪,74,采用下折式枪托的AKMS步枪
 alcohol_burner,0,,酒精灯,74,实验室加热用的酒精灯
 animatech_(league),0,animatech_(league_of_legends),幻灵战队（英雄联盟）,74,英雄联盟的动画主题皮肤系列
 babydoll_tug,0,,向下拉娃娃裙,74,把娃娃裙下摆往下拉以遮住裆部
 bassoon,0,,巴松管,74,双簧木管乐器巴松管
 batik,0,,蜡染,74,源自爪哇、用蜡染工艺制作的布料
-belfast_(azur_lane)_(cosplay),0,,贝尔法斯特（碧蓝航线）（角色扮演）,74,扮演《碧蓝航线》贝尔法斯特的角色扮演
+belfast_(azur_lane)_(cosplay),0,,贝尔法斯特（碧蓝航线）（角色扮演）,74,《碧蓝航线》贝尔法斯特的角色扮演
 blacked_male,0,,blacked男性,74,身上带blacked标记以表示偏好的男性
 blue_claws,0,,蓝色爪子,74,手指尖呈蓝色的爪
 bodyboard,0,趴板|身体冲浪板,冲浪趴板,74,冲浪用的趴板，跪或趴着使用
@@ -27102,7 +27102,7 @@ cure_blossom_(cosplay),0,,花蕾天使（角色扮演）,74,扮演《Heartcatch�
 dashboard,0,,汽车仪表盘,74,汽车驾驶座前方的仪表盘
 diarrhea,0,下痢,腹泻,74,频繁排出水样粪便的腹泻
 doll_on_shoulder,0,,肩上的玩偶,74,坐在肩上的玩偶
-edelgard_von_hresvelg_(cosplay),0,,艾黛尔贾特·冯·弗雷斯贝尔古（角色扮演）,74,扮演火焰之纹章中艾黛尔贾特的cosplay
+edelgard_von_hresvelg_(cosplay),0,,艾黛尔贾特·冯·弗雷斯贝尔古（角色扮演）,74,《火焰之纹章》中艾黛尔贾特的角色扮演
 energy_hair,0,,能量头发,74,由闪电或火等能量构成的头发
 eternal_moon_article,0,,永恒月亮胸针（美少女战士）,74,永恒水手月亮变身时使用的带翼心形胸针
 etherlite,0,,以太之线（Fate）,74,《Fate》中希翁使用的形似丝线的以太线
@@ -27141,10 +27141,10 @@ liella!_second_generation,0,liella!_2nd_generation,Liella!第二代,74,《Love L
 long_face,0,narrow_face,长脸,74,比常见日式画风更长更窄的脸型
 m202_flash,0,m202,M202燃烧火箭发射器,74,美军四管燃烧火箭发射器M202
 madoromi_no_yakusoku,0,,打盹的约定（冰菓）,74,冰菓第一首片尾曲的相关场景
-march_hare_(alice_in_wonderland)_(cosplay),0,,三月兔（爱丽丝梦游仙境）（角色扮演）,74,扮演《爱丽丝梦游仙境》三月兔的角色扮演
+march_hare_(alice_in_wonderland)_(cosplay),0,,三月兔（爱丽丝梦游仙境）（角色扮演）,74,《爱丽丝梦游仙境》三月兔的角色扮演
 mariachi,0,,墨西哥马里亚奇音乐,74,源于墨西哥的传统音乐类型
 marine_angelfish,0,,神仙鱼,74,盖刺鱼科的海水神仙鱼，体侧扁色彩鲜艳
-maru-yu_(kancolle)_(cosplay),0,,丸优（舰队Collection）（角色扮演）,74,扮演《舰队Collection》中丸优的角色扮演
+maru-yu_(kancolle)_(cosplay),0,,丸优（舰队Collection）（角色扮演）,74,《舰队Collection》中丸优的角色扮演
 melting_tail,0,,融化的尾巴,74,看起来正在融化滴落的尾巴
 miike_tenta_mitsuyo_(fate),0,,三池典太光世（Fate）,74,Fate中天草四郎所持、原属柳生十兵卫的名刀三池典太光世
 mikimoto_haruhiko_(style),0,美树本晴彦,美树本晴彦画风,74,模仿1980年代动画人物设计美树本晴彦的画风
@@ -27212,7 +27212,7 @@ wet_buruma,0,,湿透的运动短裤,74,被水浸湿的日式运动短裤
 wet_pavement,0,,湿路,74,被雨水等打湿、比干燥时更反光的路面
 witches_5,0,,女巫5,74,美少女战士第三部中隶属死亡变种的女巫五人组
 wrap_skirt,0,,围裹裙,74,把整块布料绕腰身裹好穿上的裙子
-yoitomake_(food),0,,蓝靛果酱蛋糕卷,74,北海道苫小牧特产、加哈斯卡果酱的蛋糕卷
+yoitomake_(food),0,,蓝靛果酱蛋糕卷,74,北海道苫小牧特产、加蓝靛果果酱的蛋糕卷
 yugoslavia,0,,南斯拉夫,74,巴尔干半岛的前国家南斯拉夫
 zushiri_(nijisanji),0,,ZuShiRi（彩虹社）,74,彩虹社由葛叶、椎名唯华、莉莉姆组成的官方组合
 acorn_(palico_armor),0,,橡子（随从猫装备）,73,怪物猎人随从猫的初始橡子装备
@@ -27222,7 +27222,7 @@ antler_ring,0,,鹿角环,73,挂在鹿角上的环
 arashiyama_squad's_uniform,0,,岚山小队制服（境界触发者）,73,《境界触发者》岚山小队的队服
 arm_vines,0,,手臂藤蔓,73,缠绕在手臂上的藤蔓
 bamboozler_14_(splatoon),0,,14式竹筒枪（斯普拉遁）,73,《斯普拉遁》中竹制的14式竹筒枪
-barbara_(genshin_impact)_(cosplay),0,,芭芭拉（原神）（角色扮演）,73,扮演《原神》中芭芭拉的角色扮演
+barbara_(genshin_impact)_(cosplay),0,,芭芭拉（原神）（角色扮演）,73,《原神》中芭芭拉的角色扮演
 barber_chair,0,,理发椅,73,理发店供顾客坐的椅子
 bat_signal,0,,蝙蝠信号,73,投向天空召唤蝙蝠侠的蝙蝠标志探照灯
 bicep_curl,0,,二头肌弯举,73,弯举手臂锻炼肱二头肌的动作
@@ -27240,7 +27240,7 @@ crystal_night_party_(idolmaster),0,,水晶之夜（偶像大师）,73,《偶像�
 cunny_(meme),0,,cunny（梗）,73,幼女阴部的隐语，常以cute and funny作委婉说法
 death_box_(apex_legends),0,,死亡之箱（Apex英雄）,73,《Apex英雄》玩家死亡后留下的可拾取物资箱
 dodge_viper,0,,道奇蝰蛇,73,道奇公司生产的跑车
-doomguy_(cosplay),0,,毁灭战士（角色扮演）,73,扮演毁灭战士主角的cosplay
+doomguy_(cosplay),0,,毁灭战士（角色扮演）,73,《毁灭战士》主角的角色扮演
 dragon_on_head,0,,龙在头上,73,头上顶着一条龙
 dreadnought_(warhammer_40k),0,,无畏机甲,73,战锤40K中装载重伤星际战士的步行机甲
 event_follow-up,0,,播出跟进插画,73,跟随动画等作品各集播出进度发布的插画
@@ -27281,7 +27281,7 @@ leaf_leotard,0,,叶子紧身衣,73,用叶子制成的紧身连衣裤
 leather_footwear,0,,皮革鞋类,73,皮革制成的鞋类
 lenny_face,0,,Lenny表情,73,表示心照不宣暗示的颜文字( ͡° ͜ʖ ͡°)
 looking_at_panties,0,,看着内裤,73,角色把视线投向内裤
-male_futanari,0,malefuta,男性futanari,73,身体为男性、同时具有男女生殖器的角色
+male_futanari,0,malefuta,男性扶她,73,身体为男性、同时具有男女生殖器的角色
 manatee,0,dugong,海牛,73,海牛，生活在浅海的草食性哺乳动物
 mini_hair_bow,0,,迷你发结,73,发夹上或直接嵌在头发上的小蝴蝶结装饰
 mondragon_rifle,0,mondragon,蒙德拉贡步枪,73,墨西哥军官蒙德拉贡设计的多种步枪
@@ -27365,7 +27365,7 @@ dance_pad,0,dance_mat|dance_platform,舞蹈垫,72,音乐舞蹈游戏用的踩踏
 dassault_rafale,0,rafale,达索阵风,72,法国达索公司研制的阵风多用途战斗机
 death_devil_(k-on!),0,deathdevil,死亡恶魔（轻音少女）,72,《轻音少女》中山中佐和子高中时组建的虚构重金属乐队
 dodge_charger,0,,道奇战马,72,道奇公司生产的大型肌肉车
-elegg_(nikke)_(cosplay),0,,艾雷格（角色扮演）,72,扮演妮姬中艾雷格的cosplay
+elegg_(nikke)_(cosplay),0,艾雷格（角色扮演）,伊莱格（胜利女神：妮姬）（角色扮演）,72,《胜利女神：妮姬》中伊莱格的角色扮演
 elephant_hat,0,,大象帽子,72,大象造型的帽子
 empty_bowl,0,,空碗,72,被吃空、没有食物的碗
 energy_axe,0,,能量斧头,72,刀刃由能量构成的斧
@@ -27482,7 +27482,7 @@ cossack_dance,0,hopak,哥萨克舞,71,哥萨克传统的蹲踢舞霍帕克
 covered_kneepits,0,,衣物下的腿窝,71,紧身衣物下透出的腿窝
 cum_on_horns,0,,射在角上,71,精液沾在角色的角上
 darth_vader_(cosplay),0,,达斯·维达（角色扮演）,71,扮演《星球大战》的达斯·维达
-dawn_office_(identity)_(project_moon),0,,黎明事务所（边狱公司）,71,《边狱公司》中基于《废墟图书馆》黎明事务所的角色身份
+dawn_office_(identity)_(project_moon),0,,黎明事务所（人格）（边狱公司）,71,《边狱公司》中基于《废墟图书馆》黎明事务所的角色身份
 deredere,0,,娇羞黏人,71,温柔亲昵、甜蜜示爱的状态或性格，包括傲娇角色的温柔一面
 dragonfly_print,0,,蜻蜓印花,71,印有蜻蜓图案的服饰
 fangtian_ji,0,,方天画戟,71,中国长柄兵器方天画戟
@@ -27584,7 +27584,7 @@ autoscorer,0,,自动傀儡（战姬绝唱）,70,《战姬绝唱》中侍奉主�
 barley_tea,0,,大麦茶,70,用炒过的大麦煮成的茶饮
 basket_on_head,0,,头顶篮子,70,用头顶着篮子的样子
 beast_spear,0,,兽矛,70,《潮与虎》中红布缠结的兽矛
-belle_(zenless_zone_zero)_(cosplay),0,,铃（绝区零）（角色扮演）,70,扮演《绝区零》Belle的角色扮演
+belle_(zenless_zone_zero)_(cosplay),0,,铃（绝区零）（角色扮演）,70,《绝区零》中铃的角色扮演
 biting_own_hand,0,,咬自己的手,70,用牙齿咬住自己手部的动作
 bra_in_mouth,0,嘴里含着胸罩,胸罩在嘴里,70,用嘴叼着胸罩的表现
 bunker,0,,掩体,70,抵御轰炸与炮击的军用防御工事
@@ -27631,8 +27631,8 @@ hole_in_ears,0,,耳朵孔,70,耳朵上穿的孔洞
 honda_s2000,0,s2000,本田S2000,70,本田S2000，1999至2009年生产的双座敞篷跑车
 hood_over_one_eye,0,,兜帽遮单眼,70,兜帽只遮住一只眼睛
 horse_legs,0,,马腿,70,形似马腿的腿，常见于马娘等拟人化形象
-hoto_cocoa_(cosplay),0,,保登心爱（角色扮演）,70,扮演保登心爱的角色扮演
-houjuu_nue_(cosplay),0,,封兽鵺（角色扮演）,70,扮演《东方Project》封兽鵺的角色扮演
+hoto_cocoa_(cosplay),0,,保登心爱（角色扮演）,70,保登心爱的角色扮演
+houjuu_nue_(cosplay),0,,封兽鵺（角色扮演）,70,《东方Project》封兽鵺的角色扮演
 hoyolab_username,0,,HoYoLAB用户名,70,画面中出现HoYoLAB用户名
 i_am_l,0,,我是L,70,《死亡笔记》中L向夜神月表明身份的我是L场景
 idios,0,,IDIOS（彩虹社）,70,彩虹社2023年出道的VTuber组合IDIOS
@@ -27660,14 +27660,14 @@ moon_behind_head,0,,头后月亮,70,月亮正位于角色头部后方的构图
 moonlight_butterfly_(gundam),0,,月光蝶（高达）,70,《倒A高达》等机体的能量蝶翼武器
 mouth_mask_under_chin,0,,口罩拉至下巴,70,口罩被拉到下巴以下的戴法
 multiple_penetration,0,,多重插入,70,三个以上物体同时插入同一孔洞
-murasa_minamitsu_(cosplay),0,,村纱水蜜（角色扮演）,70,扮演东方Project中村纱水蜜的角色扮演
+murasa_minamitsu_(cosplay),0,,村纱水蜜（角色扮演）,70,东方Project中村纱水蜜的角色扮演
 musical_note_brooch,0,,音符胸针,70,音符形状的胸针
 nagato_(battleship),0,,长门（战舰）,70,日本海军长门级战列舰的首舰
 nazi_war_ensign,0,,纳粹战旗,70,1935至1945年纳粹德国使用的战旗
 negi_suppository,0,,葱塞剂,70,把葱插入肛门、阴道或尿道的玩法
 new_california_republic,0,ncr,新加州共和国,70,《辐射》系列中的新加州共和国
 newman,0,,纽曼族,70,《梦幻之星》系列中尖耳、智力出众的类精灵种族
-no_ribbon,0,,没有丝带,70,没有佩戴丝带装饰
+no_ribbon,0,没有丝带,没有缎带,70,没有佩戴缎带装饰
 nokotan_entering_a_classroom_(meme),0,,鹿乃子进教室（梗）,70,鹿乃子用鹿角撞破门墙进教室的梗
 oculus_headset,0,,Oculus头显,70,Reality Labs出品的Oculus系列虚拟现实头显
 palestine,0,palestyna,巴勒斯坦,70,地中海东岸的巴勒斯坦地区
@@ -27734,18 +27734,18 @@ candied_ajilenakh_nut_(genshin_impact),0,,蜜酿枣椰（原神）,69,《原神�
 canis_major_(constellation),0,,大犬座（星座）,69,南天星座大犬座
 chain_necktie,0,,链条款领带,69,链条造型的领带
 chest_spike,0,,胸前尖刺,69,胸前突出的尖刺
-chocolate_chip,0,chocolate,巧克力豆,69,用于烘焙的小块巧克力豆
+chocolate_chip,0,,巧克力豆,69,用于烘焙的小块巧克力豆
 church_bell,0,,教堂钟,69,教堂中用于召集礼拜的大钟
 column_lineup_background,0,,柱状排列背景,69,背景呈分栏状但角色不受边界限制
 cow_mask,0,,牛面具,69,带牛特征的面具
-creeper_(cosplay),0,,苦力怕（角色扮演）,69,扮演《我的世界》苦力怕的角色扮演
+creeper_(cosplay),0,,苦力怕（角色扮演）,69,《我的世界》苦力怕的角色扮演
 cube_earrings,0,,方块耳环,69,骰子般立方体形状的耳环
 deception,0,,欺骗,69,使人相信虚假信息的欺骗行为
 deuman,0,duman,杜曼（梦幻之星）,69,《梦幻之星》系列中苍白肤色、异色瞳的人形种族
 dhyana_mudra,0,,禅定印,69,佛教中表示冥想的禅定印手势
 doodle_background,0,,涂鸦背景,69,由随手涂鸦构成的背景
 double-headed_eagle,0,,双头鹰,69,有两个头的鹰形纹章
-eimi_(blue_archive)_(cosplay),0,,和泉元英美（蔚蓝档案）（角色扮演）,69,扮演蔚蓝档案中和泉元英美的cosplay
+eimi_(blue_archive)_(cosplay),0,,和泉元艾米（蔚蓝档案）（角色扮演）,69,《蔚蓝档案》中和泉元艾米的角色扮演
 etoile_brilliant_(idolmaster),0,,Étoile Brilliant（偶像大师）,69,《偶像大师 百万现场》星光歌剧院的官方异装
 feet_in_food,0,feet-burger,脚踩食物,69,脚踩在食物上或伸进食物里
 final_smash,0,,最终绝招,69,《任天堂明星大乱斗》中击碎必杀球后发动的必杀技
@@ -27772,7 +27772,7 @@ justice_task_force_member_(blue_archive)_(cosplay),0,,正义实现委员会成�
 kataphrakt_(aldnoah.zero),0,katafurakuto,重装骑士机甲（Aldnoah.Zero）,69,《ALDNOAH.ZERO》中的机甲
 kirakira_patisserie_uniform,0,,Kirakira Patisserie制服,69,《KIRAKIRA☆光之美少女 A La Mode》中甜品店KIRAKIRA Patisserie（闪闪甜点铺）的店员制服
 knee_sleeve,0,,护膝套,69,紧裹在膝盖上提供支撑的护套
-komaru_(himouto!_umaru-chan)_(cosplay),0,,小困（干物妹！小埋）（角色扮演）,69,小丸子形态（干物妹小埋）的角色扮演
+komaru_(himouto!_umaru-chan)_(cosplay),0,,小困（干物妹！小埋）（角色扮演）,69,《干物妹！小埋》小困形态的角色扮演
 ladybug_(original)_(love_live!),0,,Ladybug原始服装（莲之空）,69,《莲之空》中Ladybug的原始服装设计
 lancer_(gears_of_war),0,,骑兵突击步枪（战争机器）,69,《战争机器》中带链锯的突击步枪
 lariat,0,,套索肘击,69,摔角中以手臂击打或勾住对手上胸和颈部并将其放倒的招式
@@ -27802,7 +27802,7 @@ plait,0,,编发,69,把头发编成辫子的发型
 planted_shield,0,,插地盾,69,下缘抵地或插进地面、当作临时墙的盾牌
 polka_dot_sarong,0,,圆点纱笼,69,带圆点图案的纱笼
 presenting_stomach,0,,展示腹部,69,故意露出或向观看者展示腹部
-printemps_(love_live!),0,printemps,Printemps（LoveLive!）,69,LoveLive!中由高坂穗乃果、南小鸟、小泉花阳组成的组合
+printemps_(love_live!),0,printemps,Printemps（Love Live!）,69,《Love Live!》中由高坂穗乃果、南小鸟、小泉花阳组成的组合
 raven_(dc)_(cosplay),0,,渡鸦（角色扮演）,69,DC漫画角色渡鸦的角色扮演
 red_changpao,0,,红色长衫,69,红色的长衫（长袍）
 robot_horse,0,,机械马,69,马形状的机器人
@@ -27871,7 +27871,7 @@ demonic_creature,0,,恶魔生物,68,兼具怪物感与恶魔特征的生物
 dragon_li_cat,0,,狸花猫,68,中国培育的狸花猫
 duel_avatar,0,,决斗化身,68,加速世界中玩家在游戏里的虚拟化身
 dystopia,0,,反乌托邦,68,反乌托邦式的黑暗压抑世界
-emperor_penguin_(kemono_friends)_(cosplay),0,,帝企鹅（兽娘动物园）（角色扮演）,68,扮演兽娘动物园中帝企鹅的cosplay
+emperor_penguin_(kemono_friends)_(cosplay),0,,帝企鹅（兽娘动物园）（角色扮演）,68,《兽娘动物园》中帝企鹅的角色扮演
 exploded_cosmetics,0,,散置化妆品,68,化妆品在角色周围悬浮或散放的构图
 exs-slave,0,,ExS奴隶,68,名称含ExS的奴隶角色
 fish_on_head,0,,头上的鱼,68,鱼放在角色的头顶上
@@ -27918,7 +27918,7 @@ malaysia,0,,马来西亚,68,与东南亚国家马来西亚相关的场景或元�
 mankai,0,満开,满开,68,《结城友奈是勇者》中勇者获得短时间强力能力的状态，最初伴随名为散华的身体机能献祭
 mikagura_uniform,0,,御神乐制服（闪乱神乐）,68,《闪乱神乐》系列中的御神乐制服
 mochidoru_(plush),0,,麻糬娃娃（堂吉诃德）,68,日本堂吉诃德连锁销售的布偶系列，因与hololive合作知名
-monday,0,月曜日,周一,68,一周中最令人畏惧、最不想面对的一天
+monday,0,月曜日,周一,68,一周中的第一天（星期一）
 mouse_hair_ornament,0,,老鼠发饰,68,老鼠形状的发饰
 multicolored_jumpsuit,0,,多色连体服,68,有两种以上颜色的连体服
 mystery_box,0,,神秘箱,68,让人伸手进去凭触觉猜物件的游戏箱
@@ -27980,7 +27980,7 @@ vertical-striped_hat,0,,竖条纹帽子,68,带竖条纹的帽子
 virtual_boy,0,,Virtual Boy,68,任天堂1995年推出的红色单色显示桌面台式3D游戏机
 wife_and_wife_and_wife,0,,三人百合夫妇,68,三名女性互为妻子的组合
 wireless_mouse,0,,无线鼠标,68,无需连线、靠接收器通信的鼠标
-zero_two_(darling_in_the_franxx)_(cosplay),0,,零二（DARLING in the FRANXX）（角色扮演）,68,扮演《DARLING in the FRANXX》中零二的角色扮演
+zero_two_(darling_in_the_franxx)_(cosplay),0,,零二（DARLING in the FRANXX）（角色扮演）,68,《DARLING in the FRANXX》中零二的角色扮演
 zig-zag_pattern,0,,之字纹,68,呈之字形折线的图案
 >:p,0,,>:p,67,眉毛下压、舌头伸出的表情符号
 aisle,0,,过道,67,座位、货架等非通行区域之间的狭窄通道
@@ -28008,7 +28008,7 @@ crossed_knees,0,,交叉双膝,67,双膝交叠并拢的坐姿
 cuck_chair_(meme),0,,绿帽椅（梗）,67,酒店房里正对床的椅子，被调侃为绿帽位
 cum_on_picture,0,cum_tribute,射在照片上,67,精液沾在照片或画作上
 diamond_hands,0,,菱形手势,67,双手以食指和拇指，或食指和中指组成菱形的手势
-djeeta_(granblue_fantasy)_(cosplay),0,,姬塔（角色扮演）,67,扮演碧蓝幻想中姬塔的cosplay
+djeeta_(granblue_fantasy)_(cosplay),0,,姬塔（角色扮演）,67,《碧蓝幻想》中姬塔的角色扮演
 duel_academy_uniform_(yu-gi-oh!_5d's),0,,决斗学院制服（游戏王5D's）,67,游戏王5D's中决斗学院的校服
 endless_eight,0,,漫无止境的八月,67,凉宫春日中无限循环的八月篇
 energy_field,0,,能量力场,67,能量形成的力场
@@ -28040,7 +28040,7 @@ hylian_set_(zelda),0,,海利亚套装（塞尔达传说）,67,《旷野之息》
 ice_cream_cone_on_head,0,,头顶冰淇淋筒,67,倒扣在头顶的冰淇淋蛋筒
 imagawayaki,0,,今川烧,67,在特制模具中烤制的夹馅日式点心，馅料常为红豆沙，也有其他甜咸口味
 implied_strap-on,0,,暗示穿戴式假阳具,67,画面暗示使用了穿戴式假阳具
-instance_domination,0,,实例控制（SSSS.电光机王）,67,《SSSS.Dynazenon》中手比V形举到眼前的姿势
+instance_domination,0,,实例控制（SSSS.电光机王）,67,《SSSS.电光机王》中手比V形举到眼前的姿势
 ishidaki,0,石抱,石抱刑,67,让人跪在棱板上并压石头的日本刑讯
 jack_of_clubs_(playing_card),0,jack_of_clubs_(card),梅花J,67,扑克牌中以梅花为花色的J牌
 jelly_drink,0,,果冻饮料,67,含果冻块的饮料
@@ -28052,7 +28052,7 @@ leather_chair,0,,皮椅,67,皮革面料的椅子
 licking_tears,0,licking_tear,舔眼泪,67,用舌头舔去他人脸上或眼中的泪水
 lightning_hair,0,,闪电发,67,呈闪电形状或带闪电纹的头发
 long_fall_boots_(portal),0,,长距坠落靴（传送门）,67,《传送门2》中可无伤坠落的靴子
-love_live!_victory_flag,0,,LoveLive!优胜旗,67,LoveLive!全国大赛冠军获得的优胜旗
+love_live!_victory_flag,0,,Love Live!优胜旗,67,《Love Live!》全国大赛冠军获得的优胜旗
 lunacy_(limbus_company),0,,狂气（边狱公司）,67,边狱公司的抽卡货币狂气，形如脊椎玫瑰
 mamool_ja,0,,玛姆加族（最终幻想系列）,67,《最终幻想》系列中的蜥蜴型兽人蛮族
 mentos,0,,曼妥思,67,曼妥思品牌的薄荷味压片糖果
@@ -28254,7 +28254,7 @@ youtube_shorts,0,,YouTube短视频,66,YouTube短视频功能的标志或竖屏�
 zero_(inazuma_eleven),0,,零（闪电十一人）,66,《闪电十一人GO》中由两球队合并而成的足球队
 zora_set_(zelda),0,,卓拉套装（塞尔达传说）,66,《旷野之息》和《王国之泪》中的卓拉族防具套装
 1994,0,平成6年,1994年,65,图中写有1994年字样
-amane_kanata_(cosplay),0,,天音彼方（角色扮演）,65,扮演hololive天音彼方的角色扮演
+amane_kanata_(cosplay),0,,天音彼方（角色扮演）,65,hololive天音彼方的角色扮演
 aqua_nipples,0,,水色乳头,65,水色（蓝绿色）的乳头
 arm_spikes,0,,手臂尖刺,65,手臂上长出的尖刺
 bay,0,,海湾,65,海岸线凹入形成的海湾
@@ -28278,7 +28278,7 @@ cynthia_(pokemon)_(cosplay),0,,竹兰（宝可梦）（角色扮演）,65,扮演
 dark_territory_(sao),0,,黑暗领域（刀剑神域）,65,《刀剑神域》中危险的黑暗区域
 diploma_folder,0,,证书夹,65,存放毕业证书的文件夹
 distant,0,,远景,65,远景或极远景的取景
-elphelt_valentine_(cosplay),0,,艾尔菲尔特·瓦伦泰（角色扮演）,65,扮演罪恶装备中艾尔菲尔特的cosplay
+elphelt_valentine_(cosplay),0,,艾尔菲尔特·瓦伦泰（角色扮演）,65,《罪恶装备》中艾尔菲尔特的角色扮演
 expressive_wings,0,,表情翅膀,65,表达角色情绪或想法的翅膀
 face_stretching,0,,扯脸,65,用手把他人脸颊向两侧拉扯
 feathered_helmet,0,,羽毛头盔,65,带羽毛装饰的头盔
@@ -28321,8 +28321,8 @@ licking_lemon,0,,舔柠檬,65,用舌头舔柠檬，多因酸味而露出表情
 life_points,0,,生命值（游戏王）,65,《游戏王》中决斗者的生命值
 liftoff,0,,升空,65,飞行器离地升空的瞬间
 looking_through_magnifying_glass,0,,透过放大镜看,65,透过放大镜观察
-manhattan_cafe_(umamusume)_(cosplay),0,,曼城茶座（赛马娘）（角色扮演）,65,扮演《赛马娘》曼城茶座的角色扮演
-manya_(dq4)_(cosplay),0,,米妮雅（勇者斗恶龙4）（角色扮演）,65,扮演《勇者斗恶龙4》米妮雅的角色扮演
+manhattan_cafe_(umamusume)_(cosplay),0,,曼城茶座（赛马娘）（角色扮演）,65,《赛马娘》曼城茶座的角色扮演
+manya_(dq4)_(cosplay),0,,玛妮雅（勇者斗恶龙4）（角色扮演）,65,《勇者斗恶龙4》玛妮雅的角色扮演
 mashin,0,,魔神（魔法骑士雷阿斯）,65,《魔法骑士雷阿斯》中守护瑟费罗的三魔神
 mask_of_truth,0,,真实面具（塞尔达传说）,65,《塞尔达传说》中形似希卡纹章的真实面具
 monkey_bars,0,,攀爬架,65,游乐场中由两侧框架与横杆组成的攀爬器械
@@ -28393,7 +28393,7 @@ alien_print,0,,外星人印花,64,外星人图案的印花
 alphabet_blocks,0,,积木字母块,64,印有字母的立方体积木
 alternate_piercings,0,,穿孔变化,64,角色身上与平时不同的穿孔饰品
 alternate_tattoo,0,,纹身变化,64,角色身上与平时不同的纹身
-angel_(kof)_(cosplay),0,,安琪儿（拳皇）（角色扮演）,64,扮演拳皇安琪儿的角色扮演
+angel_(kof)_(cosplay),0,,安琪儿（拳皇）（角色扮演）,64,拳皇安琪儿的角色扮演
 asexual_flag,0,asexual|asexual_pride|asexuality,无性恋旗,64,无性恋群体的标志旗帜
 auriga_(constellation),0,,御夫座（星座）,64,北天星座御夫座，最亮星为五车二
 ayanami_barrage_(meme),0,,绫波放鱼雷（梗）,64,《碧蓝航线》绫波「发射鱼雷」的恶搞图
@@ -28476,7 +28476,7 @@ locked,0,,已上锁,64,被锁住而无法打开的状态
 loss_(meme),0,loss.jpg,Loss（梗）,64,源自Ctrl+Alt+Del漫画流产情节的失落梗
 m43_field_cap,0,,M43野战帽,64,德军二战使用的M43野战帽
 majiwaru_senritsu_tomoru_nukumori_(project_sekai),0,intersecting_melodies_glowing_warmth_(project_sekai)|the_warmth_of_intersecting_melodies_(project_sekai),majiwaru senritsu tomoru nukumori（世界计划）,64,《世界计划》第42期活动，为混合组合活动
-male_byleth_(fire_emblem)_(cosplay),0,,男性贝雷特（火焰之纹章）（角色扮演）,64,扮演《火焰之纹章：风花雪月》男主角贝雷特的角色扮演
+male_byleth_(fire_emblem)_(cosplay),0,,男性贝雷特（火焰之纹章）（角色扮演）,64,《火焰之纹章：风花雪月》男主角贝雷特的角色扮演
 manhattan_cafe_holding_a_fish_(meme),0,,曼城茶座举鱼（梗）,64,赛马娘曼城茶座举起大金枪鱼的梗
 manta_ray_girl,0,,蝠鲼娘,64,具有蝠鲼特征、带翼状鳍的拟人女性角色
 marmot_tail,0,,土拨鼠尾巴,64,角色长有土拨鼠的短尾巴
@@ -28484,7 +28484,7 @@ maternity_dress,0,,孕妇装,64,孕妇穿着的连衣裙
 mechanical,0,,机械的,64,含义模糊的机械相关标签，应改用更具体的机械部位标签
 mini_person_on_head,0,,头上的小人,64,头顶上站或坐着一个极小的人物
 monster!_devil_(idolmaster),0,,Monster! Devil（偶像大师）,64,《偶像大师 百万现场》的官方另类服装怪物恶魔
-murasaki_shion_(cosplay),0,,紫咲诗音（角色扮演）,64,扮演紫咲诗音的角色扮演
+murasaki_shion_(cosplay),0,,紫咲诗音（角色扮演）,64,紫咲诗音的角色扮演
 naruto_run,0,,火影忍者奔跑,64,上身向前倾、双臂后伸的忍者跑姿
 neptune_(neptunia)_(cosplay),0,,妮普禔努（角色扮演）,64,海王星系列中妮普禔努的角色扮演
 newgrounds_username,0,,Newgrounds用户名,64,指向画师Newgrounds账号的文字标注
@@ -28548,7 +28548,7 @@ white_hands,0,,白色的手,64,肤色或涂装呈白色的双手
 wilt_and_blush,0,,Wilt与Blush（RWBY武器）,64,RWBY中亚当·陶鲁斯的红刃刀与兼作枪和刀鞘的武器
 adonis_(flower),0,,侧金盏花（花）,63,毛茛科侧金盏花属的花
 afrika_korps,0,,非洲军团,63,二战德国非洲军团
-anchovy_(girls_und_panzer)_(cosplay),0,,安丘比（少女与战车）（角色扮演）,63,扮演少女与战车安丘比的角色扮演
+anchovy_(girls_und_panzer)_(cosplay),0,,安丘比（少女与战车）（角色扮演）,63,少女与战车安丘比的角色扮演
 animal_sticker,0,,动物贴纸,63,动物图案的贴纸
 argyle_cardigan,0,,菱格开衫,63,带菱形格纹的开衫
 assassination,0,,刺杀,63,在对方未察觉时将其杀害的行为
@@ -28688,7 +28688,7 @@ x_hat_ornament,0,,X形帽饰,63,帽子上的X形装饰
 zesty_sonic_(meme),0,freaky_sonic|zesty_sonic,Zesty Sonic（迷因）,63,索尼克舔唇搓手的3D动画迷因及其衍生图
 against_windowsill,0,,靠窗台,62,倚靠窗台的姿势
 american_flag_swimsuit,0,,美国国旗泳衣,62,印有美国国旗图案的连体泳衣
-amiya_(arknights)_(cosplay),0,,阿米娅（明日方舟）（角色扮演）,62,扮演明日方舟阿米娅的角色扮演
+amiya_(arknights)_(cosplay),0,,阿米娅（明日方舟）（角色扮演）,62,明日方舟阿米娅的角色扮演
 animal_holding_leash,0,feral_holding_leash,动物牵绳,62,动物用嘴或爪拿着牵引绳
 apricorn,0,,球果,62,《宝可梦》中用来制作精灵球的果实
 aqua_leg_warmers,0,,水色护腿套,62,水色（蓝绿色）的护腿套
@@ -28770,7 +28770,7 @@ latex_jacket,0,,乳胶夹克,62,用乳胶制成的夹克
 licking_another,0,,舔他人,62,用舌头舔另一个角色身体的动作
 lucy_(cyberpunk)_(cosplay),0,,露西（角色扮演）,62,赛博朋克露西的角色扮演
 makai_family_(touhou),0,,魔界家族（东方Project）,62,《东方Project》中魔界相关角色组成的群组；至少三名成员出现
-makoto_nanaya_(cosplay),0,,真琴·娜娜亚（苍翼默示录）（角色扮演）,62,扮演《苍翼默示录》中真琴·娜娜亚的角色扮演
+makoto_nanaya_(cosplay),0,,真琴·娜娜亚（苍翼默示录）（角色扮演）,62,《苍翼默示录》中真琴·娜娜亚的角色扮演
 malay_text,0,malay,马来文字,62,画面中出现马来语文字
 mega_man_(character)_(cosplay),0,,洛克人（角色扮演）,62,《洛克人》中洛克人的角色扮演
 midgar_academy_school_uniform,0,,米德加学园校服,62,《想要成为影之实力者》中米德加学园的校服
@@ -28911,7 +28911,7 @@ diagonal-striped_legwear,0,,斜条纹腿饰,61,斜条纹图案的袜子等腿饰
 diet_coke_and_mentos_(meme),0,,健怡可乐曼妥思喷泉（梗）,61,健怡可乐加曼妥思喷出可乐喷泉的网络梗
 dragon_skull,0,,龙头骨,61,龙的头部骨骼，呈骷髅状
 durex,0,,杜蕾斯,61,避孕套品牌杜蕾斯
-eliwood_(fire_emblem)_(cosplay),0,,艾利乌德（火焰之纹章）（角色扮演）,61,扮演火焰之纹章中艾尔伍德的cosplay
+eliwood_(fire_emblem)_(cosplay),0,,艾利乌德（火焰之纹章）（角色扮演）,61,《火焰之纹章》中艾利乌德的角色扮演
 elmo_training_outfit,0,,艾尔莫训练装（少女前线2）,61,在艾尔莫载具内训练时人形穿着的服装
 face_chain,0,,面部链饰,61,横跨脸颊和鼻梁的面部链饰
 famicom_cartridge,0,,红白机卡带,61,红白机使用的游戏卡带
@@ -28944,7 +28944,7 @@ how_to_draw_an_owl_(meme),0,how_to_draw_an_owl,如何画猫头鹰（梗）,61,�
 howa_type_20,0,20式小铳,丰和20式步枪,61,日本自卫队采用的丰和20式5.56毫米突击步枪
 inflatable_wings,0,,充气翅膀,61,充气材质的翅膀
 insertion_threshold_(meme),0,,插入忍耐阈值（梗）,61,角色对某物数量递增作出不同反应的梗图
-it's_not_you._sit_down,0,it's_not_you_sit_down,不是你，坐下（阿滋漫画大王）,61,《阿滋漫画大王》中「不是你，坐下」的台词
+it's_not_you._sit_down,0,it's_not_you_sit_down,不是你，坐下（阿兹漫画大王）,61,《阿兹漫画大王》中「不是你，坐下」的台词
 jumpscare,0,,惊吓镜头,61,突然出现吓人影像的惊吓桥段
 jungle_style,0,coupled_magazines_(weapon),丛林风格,61,把两个以上弹匣并排绑在一起的装弹方式
 jusenkyou_guide_(cosplay),0,,咒泉乡向导（乱马1/2）（角色扮演）,61,《乱马1/2》咒泉乡向导的角色扮演
@@ -28966,17 +28966,17 @@ m1904_mastiff,0,,M1904獒犬霰弹枪,61,Apex Legends中的M1904獒犬霰弹枪
 maetenkan,0,,前天冠,61,巫女祭祀或献舞时戴在额前的冠饰，常插有花饰
 magazine_rack,0,,杂志架,61,用来摆放杂志的架子
 magnhild,0,,马格尼尔德,61,RWBY中诺拉使用的战锤榴弹发射器
-marie_(splatoon)_(cosplay),0,,小萤（斯普拉遁）（角色扮演）,61,扮演《斯普拉遁》中乌贼姐妹成员的角色扮演
+marie_(splatoon)_(cosplay),0,,小萤（斯普拉遁）（角色扮演）,61,《斯普拉遁》中乌贼姐妹成员小萤的角色扮演
 mechanical_dress,0,,机械连衣裙,61,带有机械构造或机械风格的连衣裙
 megawatt_(arms),0,,兆瓦（武器）,61,任天堂《ARMS》中的重型电属性拳套
 melee_weapon_(warframe),0,,近战武器（Warframe）,61,《Warframe》中剑、棍等所有近战武器的统称
 milking_cow,0,,挤奶牛,61,按压奶牛乳房使其泌乳的挤奶行为
 miyako_yoshika_(cosplay),0,,宫古芳香（角色扮演）,61,《东方Project》宫古芳香的角色扮演
 mouth_visible_through_hair,0,,透过头发可见嘴,61,透过头发仍能看见嘴部
-mysterious_heroine_x_(fate)_(cosplay),0,,谜之女主角X（FGO）（角色扮演）,61,扮演谜之女主角X的角色扮演
-nagae_iku_(cosplay),0,,永江衣玖（角色扮演）,61,扮演东方Project永江衣玖的角色扮演
+mysterious_heroine_x_(fate)_(cosplay),0,,谜之女主角X（FGO）（角色扮演）,61,谜之女主角X的角色扮演
+nagae_iku_(cosplay),0,,永江衣玖（角色扮演）,61,东方Project永江衣玖的角色扮演
 nagamaki,0,,长卷,61,柄特别长、用于对抗骑兵的日本长柄刀
-nahida_(genshin_impact)_(cosplay),0,,纳西妲（原神）（角色扮演）,61,扮演原神纳西妲的角色扮演
+nahida_(genshin_impact)_(cosplay),0,,纳西妲（原神）（角色扮演）,61,原神纳西妲的角色扮演
 neapolitan_ice_cream,0,neapolitan,那不勒斯冰淇淋,61,香草、巧克力、草莓三色拼合的冰淇淋
 ninjutsu,0,,忍术,61,含义模糊的标签；忍者角色见ninja，忍术手印见kuji-in
 nissan_350z,0,350z,日产350Z,61,日产Fairlady Z第五代车型350Z
@@ -28999,7 +28999,7 @@ pomf,0,,pomf（拟声词）,61,作品中出现 pomf 拟声文字；衍生模因�
 portugal,0,葡国,葡萄牙,61,欧洲西南部国家葡萄牙，首都里斯本
 presenting_legs,0,,展示腿,61,以挑逗方式向观看者展示自己的腿
 prosthetic_fingers,0,,假手指,61,替代缺失手指的假指
-r3birth_(love_live!),0,r3birth,R3birth（LoveLive!）,61,《LoveLive!》虹咲学园的三人组合R3BIRTH
+r3birth_(love_live!),0,r3birth,R3BIRTH（Love Live!）,61,《Love Live!》虹咲学园的三人组合R3BIRTH
 ribbon-trimmed_babydoll,0,,缎带边娃娃装,61,边缘带缎带镶边的娃娃装
 ride_booker,0,,骑士卡盒（Decade武器）,61,假面骑士Decade的主要武器，可变形为枪与剑
 road_closed_to_vehicles_sign,0,,禁止车辆通行标志,61,禁止车辆通行的路标
@@ -29027,12 +29027,12 @@ viet_lolita,0,,越南洛丽塔,61,越南传统服饰与洛丽塔风格结合的�
 welding_torch,0,,焊枪,61,用于气焊或加热金属的焊枪
 wet_male_swimwear,0,,湿透男性泳装,61,被水浸湿的男性泳装
 wig_on_non-human,0,,非人类戴假发,61,本无头发的动物、怪物或机器人戴着假发
-xingchen_(cosplay),0,,星尘（角色扮演）,61,Vocaloid虚拟歌手星尘的Cosplay
+xingchen_(cosplay),0,,星尘（角色扮演）,61,VOCALOID虚拟歌手星尘的Cosplay
 yakusoku_no_passerelle_(project_sekai),0,,约定的天桥（世界计划）,61,《世界计划》第202期混合焦点活动
 zelretch_sword,0,宝石剑|宝石剣,宝石剑泽尔里奇,61,《Fate》中泽尔里奇所持的宝石剑型魔术礼装
 mermay_2024,0,,Mermay 2024,60,2024年5月开展的美人鱼主题绘画创作活动
 15-nin_no_richiteki_na_megane-tachi,0,,15人的理性眼镜们,60,FGO中15位眼镜知识分子登场的活动
-a2_(nier:automata)_(cosplay),0,,A2（尼尔：机械纪元）（角色扮演）,60,扮演尼尔：机械纪元中A2的角色扮演
+a2_(nier:automata)_(cosplay),0,,A2（尼尔：机械纪元）（角色扮演）,60,尼尔：机械纪元中A2的角色扮演
 aircraft_turret,0,,机载炮塔,60,飞机上的机枪或机炮炮塔
 all-terrain_vehicle,0,quad_bike|全地形対応車,全地形车,60,可跨多种地形、跨坐驾驶的四轮越野车
 anima_(honkai:_nexus_anima),0,,幻灵（崩坏：因缘精灵）,60,《崩坏：因缘精灵》中一同战斗的伙伴
@@ -29070,7 +29070,7 @@ dragoon_(kirby),0,,德拉贡（星之卡比）,60,星之卡比空中骑乘中的
 etorofu_(kancolle)_(cosplay),0,,择捉（舰队Collection）（角色扮演）,60,《舰队Collection》择捉的角色扮演
 face_on_another's_chest,0,,脸贴他人胸口,60,脸贴在他人胸口
 faceless_hood,0,,无面兜帽,60,遮住脸部、看不到面目的兜帽
-fanghunt_office_(identity)_(project_moon),0,,猎牙事务所（边狱公司）,60,《边狱公司》中猎牙事务所相关的人格
+fanghunt_office_(identity)_(project_moon),0,,猎牙事务所（人格）（边狱公司）,60,《边狱公司》中猎牙事务所相关的人格
 figures_taking_selfie_(meme),0,,手办自拍（梗）,60,两个手办贴近手机镜头假装自拍的梗
 forced_dressing,0,,强迫穿衣,60,被强迫或劝服后穿上不情愿穿的衣服；尚未穿上时另用 imminent_forced_dressing
 from_ground,0,,从地面,60,从地面向上看的视角
@@ -29107,7 +29107,7 @@ lepus_(constellation),0,,天兔座（星座）,60,南天星座天兔座
 live_tucker_reaction_(meme),0,live_slug_reaction_(meme),塔克现场反应（梗）,60,美国主播塔克·卡尔森惊讶反应的梗图
 lombax,0,,隆巴克斯,60,《瑞奇与叮当》中的猫形人形种族
 m110_sass,0,m110,M110狙击步枪,60,奈特公司生产的M110半自动狙击步枪
-marcille_donato_(cosplay),0,,玛露希尔·多纳托（角色扮演）,60,扮演《迷宫饭》玛露希尔·多纳托的角色扮演
+marcille_donato_(cosplay),0,,玛露希尔·多纳托（角色扮演）,60,《迷宫饭》玛露希尔·多纳托的角色扮演
 marsh_badge,0,,沼泽徽章,60,《宝可梦》中击败娜姿获得的沼泽徽章
 mechanical_heart,0,,机械心脏,60,心脏为机械构造的角色
 michiyuki,0,,道行,60,方领、带包扣和按扣的日式和服外套
@@ -29135,7 +29135,7 @@ pp-19-01_vityaz,0,pp-19-01,维特亚兹冲锋枪,60,俄罗斯卡拉什尼科夫�
 puffin,0,,海雀,60,北大西洋的海雀
 race_queen_two-piece,0,,赛车女郎两件套,60,赛车女郎穿着的两件式服装
 rainbow_badge,0,,彩虹徽章,60,击败莉佳后获得的宝可梦彩虹徽章
-rainbow_ribbon,0,,彩虹丝带,60,彩虹色丝带，常用于发饰或装饰
+rainbow_ribbon,0,彩虹丝带,彩虹缎带,60,彩虹色缎带，常用于发饰或装饰
 ranni_the_witch_(cosplay),0,,菈妮（角色扮演）,60,《艾尔登法环》魔女菈妮的角色扮演
 red_ginger_(flower),0,,红姜花（花）,60,热带植物红姜花开出的红色花序
 reimu's_growing_gohei_(meme),0,,灵梦御币变长（梗）,60,博丽灵梦的御币每作越来越长的梗
@@ -29169,7 +29169,7 @@ too_many_cigarettes,0,,香烟过多,60,嘴里叼着过多香烟的角色
 touching_another's_chastity_cage,0,,触摸他人的贞操笼,60,用身体部位触碰他人佩戴中的贞操笼
 twitching_testicles,0,,抽动的睾丸,60,睾丸抽动颤动，多表示兴奋
 ucc_coffee,0,ucc,UCC咖啡,60,日本上岛咖啡公司出品的UCC品牌咖啡
-uso_da,0,,是假的！,60,出自寒蝉鸣泣之时的「骗人的！」台词梗
+uso_da,0,是假的！,骗人的！,60,出自寒蝉鸣泣之时的「骗人的！」台词梗
 vaio,0,,VAIO,60,索尼创立后独立的电脑品牌VAIO
 veil_over_one_eye,0,,纱遮单眼,60,面纱只遮住一只眼睛
 vepr-12,0,,Vepr-12霰弹枪,60,俄罗斯基于RPK改进的半自动霰弹枪
@@ -29254,7 +29254,7 @@ komino_masahiko_(style),0,,komino masahiko画风,59,模仿小美野雅彦的画�
 lactic_acid_bacteria,0,,乳酸菌,59,《蔷薇少女》中水银灯提到的乳酸菌饮料梗
 let's_draw_short-haired_hinanawi_tenshi,0,,画短发比那名居天子（梗）,59,源自Pixiv的短发天子绘画企划
 lucky_channel,0,,幸运频道,59,幸运星中由小神晶和白石稔主持的节目环节
-male_robin_(fire_emblem)_(cosplay),0,,男性鲁弗雷（火焰之纹章）（角色扮演）,59,扮演《火焰之纹章：觉醒》男主角鲁弗雷的角色扮演
+male_robin_(fire_emblem)_(cosplay),0,,鲁弗莱（男）（火焰之纹章）（角色扮演）,59,《火焰之纹章：觉醒》男主角鲁弗莱的角色扮演
 manchu_clothes,0,,满族服装,59,中国满族的传统服饰，又称旗装
 manuscript_paper,0,,稿纸,59,写文章用的方格稿纸
 mao_suit,0,,中山装,59,中山装，亦称毛装
@@ -29323,7 +29323,7 @@ zi-o_ridewatch,0,,Zi-O表盘,59,《假面骑士Zi-O》中用于变身的表盘�
 1950s_(style),0,50s,1950年代（风格）,58,模仿 1950 年代流行绘画风格的作品
 ackchyually_(meme),0,actually_(meme),Ackchyually（梗）,58,讽刺书呆子式纠错的「Actually」错拼梗
 against_chair,0,,靠在椅子上,58,倚靠椅子的姿势
-akuma_homura_(cosplay),0,,恶魔焰（角色扮演）,58,扮演叛逆的物语中恶魔焰的角色扮演
+akuma_homura_(cosplay),0,,恶魔焰（角色扮演）,58,叛逆的物语中恶魔焰的角色扮演
 alpaca_hair_ornament,0,,羊驼发饰,58,羊驼形状的发饰
 apricot_blossom,0,,杏花,58,杏树春季绽放的花
 arm_holster,0,,臂挂枪套,58,固定在手臂上的枪套
@@ -29336,7 +29336,7 @@ attack_points,0,,攻击点数,58,攻击点数，游戏数值或图示
 autocycle,0,,三轮汽车式车辆,58,带汽车式转向与座椅的三轮摩托
 ballerino,0,,男芭蕾舞者,58,表演芭蕾舞的男性舞者
 bell_piercing,0,,铃铛穿环,58,铃铛造型的穿刺饰品
-belle_(disney)_(cosplay),0,,贝儿（迪士尼）（角色扮演）,58,扮演迪士尼贝儿的角色扮演
+belle_(disney)_(cosplay),0,,贝儿（迪士尼）（角色扮演）,58,迪士尼贝儿的角色扮演
 bouncing_belly,0,,弹动的肚子,58,腹部弹动，动画中常见
 bowl_boat,0,,碗当船,58,把碗当作小船载人
 breast_crush,0,,胸部挤压,58,用胸部压住或夹住对方
@@ -29421,7 +29421,7 @@ miracle_belltier,0,,奇迹贝尔蒂尔（Miracle Belltier）,58,《Suite光之�
 mizuki_nana_(cosplay),0,,水树奈奈（角色扮演）,58,声优水树奈奈的角色扮演
 monomi_(danganronpa)_(cosplay),0,,黑白美（弹丸论破）（角色扮演）,58,《弹丸论破》黑白美的角色扮演
 moon_background,0,,月亮背景,58,以月亮作为画面背景的构图
-nagisa_kaworu_(cosplay),0,,渚薰（角色扮演）,58,扮演渚薰的角色扮演
+nagisa_kaworu_(cosplay),0,,渚薰（角色扮演）,58,渚薰的角色扮演
 nikujaga_(food),0,,日式土豆炖肉（食物）,58,用肉、土豆和洋葱炖煮的日式料理
 no_lips,0,,没有嘴唇,58,角色没有画出嘴唇
 north_korean_flag,0,,朝鲜国旗,58,朝鲜民主主义人民共和国的国旗
@@ -29508,19 +29508,19 @@ we_can_do_it!,0,,我们能做到！（海报）,58,二战时期米勒创作的�
 winter_daphne,0,,瑞香（花）,58,冬季开花、香气浓郁的瑞香花
 za_warudo,0,,ZA WARUDO（梗）,58,JOJO中迪奥替身「世界」相关的梗
 puklipo,0,プクリポ,普库里坡,57,《勇者斗恶龙10》中的可玩种族，居住在普库兰德大陆的「花之民」
-aether_foundation_employee_(cosplay),0,,以太基金会职员（角色扮演）,57,扮演宝可梦以太基金会职员的角色扮演
+aether_foundation_employee_(cosplay),0,,以太基金会员工（宝可梦）（角色扮演）,57,《宝可梦》中以太基金会员工的角色扮演
 after_tribadism,0,磨鲍后,磨豆腐后,57,磨豆腐刚结束后的场景
-ahri_(league)_(cosplay),0,,阿狸（英雄联盟）（角色扮演）,57,扮演英雄联盟阿狸的角色扮演
+ahri_(league)_(cosplay),0,,阿狸（英雄联盟）（角色扮演）,57,英雄联盟阿狸的角色扮演
 airfield,0,,简易机场,57,供飞机起降和维护的机场场地
 alaskan_klee_kai,0,,阿拉斯加Klee Kai,57,阿拉斯加克利凯犬
 ankle_holster,0,,脚踝皮套,57,系在脚踝上的枪套
 archetype_inception_(fate/grand_order),0,新霊長後継戦,奏章Ⅲ 原型启动（FGO）,57,《FGO》第三奏章，以MoonCancer职阶为中心的异闻
 arcueid_brunestud_(cosplay),0,,爱尔奎特·布伦史塔德（角色扮演）,57,《月姬》爱尔奎特·布伦史塔德的角色扮演
-argyle_ribbon,0,,菱格丝带,57,带菱形格纹的丝带
+argyle_ribbon,0,菱格丝带,菱格缎带,57,带菱形格纹的缎带
 ashen_wolves_(fire_emblem),0,,灰狼学级（火焰之纹章）,57,《火焰之纹章 风花雪月》中全员到齐才用的灰狼学级
 ass_clap,0,,臀击,57,反复使两侧臀瓣碰撞并产生抖动
 bamboo_branch,0,,竹枝,57,砍下的细竹枝，带较多竹叶
-beelstarmon_(cosplay),0,,贝尔斯塔兽（角色扮演）,57,扮演数码兽贝尔斯塔兽的角色扮演
+beelstarmon_(cosplay),0,,贝尔斯塔兽（角色扮演）,57,数码兽贝尔斯塔兽的角色扮演
 blacksteel_worldwide_logo,0,,黑钢国际标志,57,《明日方舟》黑钢国际的标志
 blade_of_grass,0,,草之刃,57,外形类似草叶的刀刃
 bodybuilder,0,,健美运动员,57,以健美运动为主题的画面
@@ -29549,7 +29549,7 @@ cracked_skull,0,,有裂纹的头骨,57,出现裂纹但未破碎的头骨
 cross_pin,0,,十字别针,57,十字形状的别针
 crouch_start,0,,蹲踞式起跑,57,田径赛起跑时采用的蹲踞式姿势
 curse,0,,诅咒,57,施加于人使其遭遇不幸的魔法
-cyaron!_(love_live!),0,cyaron!|cyaron_(love_live!),CYaRon!（LoveLive!）,57,《Love Live! Sunshine!!》中高海千歌等三人的组合CYaRon!
+cyaron!_(love_live!),0,cyaron!|cyaron_(love_live!),CYaRon!（Love Live!）,57,《Love Live! Sunshine!!》中高海千歌等三人的组合CYaRon!
 czech_flag,0,,捷克旗,57,捷克共和国国旗，蓝三角加白红两横条
 daiguren_hyourinmaru_(bankai),0,,大红莲冰轮丸（卍解）,57,《死神》日番谷冬狮郎卍解的大红莲冰轮丸
 dalmatian_print,0,,斑点狗纹印花,57,仿斑点狗花纹的黑白斑点图案
@@ -29557,12 +29557,12 @@ dandruff,0,头垢|头皮屑,头皮屑,57,从头皮脱落的白色皮屑
 delphinus_(constellation),0,,海豚座（星座）,57,北天小星座海豚座
 diaper_changing,0,,换尿布,57,把脏尿布换成新尿布的行为
 disclaimer,0,,免责声明,57,声明免责或说明内容性质的文字
-distortion_world,0,,毁坏的世界,57,宝可梦白金中骑拉帝纳所在的异空间
+distortion_world,0,,毁坏的世界,57,《宝可梦 白金》中骑拉帝纳所在的异空间
 double-decker_hamburger_bun,0,,双层汉堡面包胚,57,被切成三层的汉堡面包
 druid,0,,德鲁伊,57,擅长自然魔法的德鲁伊
 earth_badge,0,,地球徽章,57,击败常磐市道馆获得的绿色徽章
 eden_gross_cooking_reaction_(meme),0,,Eden Gross 做饭视频反应（梗）,57,源自做菜视频的厨子出镜对比梗
-edogawa_conan_(cosplay),0,,江户川柯南（角色扮演）,57,扮演名侦探柯南中柯南的cosplay
+edogawa_conan_(cosplay),0,,江户川柯南（角色扮演）,57,《名侦探柯南》中柯南的角色扮演
 eve_(stellar_blade)_(cosplay),0,,伊芙（剑星）（角色扮演）,57,《剑星》主角伊芙的角色扮演
 evol_driver,0,,进化驱动器（假面骑士Build）,57,《假面骑士Build》中Evolto使用的腰带
 fatass_teto_(meme),0,,胖特特（梗）,57,直接引用胖重音特特玩偶或相关词句的梗；一般的胖梗使用 fat_joke
@@ -29583,7 +29583,7 @@ hat_over_one_ear,0,,帽子压住一只耳,57,帽子压住一侧耳朵
 helix,0,,三维螺旋,57,三维的螺旋结构，如弹簧或螺旋楼梯
 holding_lute,0,,手持鲁特琴,57,手里拿着鲁特琴
 holostars_idol_uniform_(2nd_act),0,,holostars偶像服（2nd Act）,57,HOLOSTARS 2nd ACT GREAT VOYAGE to UNIVERSE的官方偶像服
-hook_office_(identity)_(project_moon),0,,钩事务所（边狱公司）,57,《边狱公司》中以钩事务所为背景的镜像人格
+hook_office_(identity)_(project_moon),0,,钩事务所（人格）（边狱公司）,57,《边狱公司》中以钩事务所为背景的镜像人格
 hs2000,0,springfield_armory_xd-m,HS2000手枪,57,克罗地亚HS Produkt生产的聚合物击针式手枪
 hyundai,0,,现代（汽车）,57,韩国现代集团及其汽车部门
 imminent_bukkake,0,,即将颜射,57,即将被大量精液泼洒
@@ -29615,7 +29615,7 @@ montsuki,0,纹付|纹付羽织袴,纹付羽织,57,带有家纹的正式黑色羽
 muleta,0,,斗牛士红布,57,斗牛士用来引逗公牛的红布
 multicolored_bag,0,,多彩包,57,有多种颜色的包袋
 muscle_growth,0,筋肉成長,肌肉增长,57,肌肉在短时间内明显增大
-mystia_lorelei_(cosplay),0,,米斯蒂娅·萝蕾拉（角色扮演）,57,扮演东方Project米斯蒂娅·萝蕾拉的角色扮演
+mystia_lorelei_(cosplay),0,,米斯蒂娅·萝蕾拉（角色扮演）,57,东方Project米斯蒂娅·萝蕾拉的角色扮演
 nagai_gou_(style),0,永井豪,永井豪（画风）,57,模仿永井豪画风的作品
 nazrin_day,0,,娜兹玲之日,57,7月20日因名字谐音被定为娜兹玲之日
 new_york_city_police_department,0,nypd,纽约市警察局,57,负责纽约市治安的警察机构
@@ -29694,7 +29694,7 @@ akiman_pose,0,,Akiman姿势（梗）,56,秋曼所绘春丽与不知火舞的胸�
 alpha_legion,0,alphalegion,阿尔法军团,56,战锤40K中的阿尔法军团
 american_civil_war,0,南北戦争,美国内战,56,1861至1865年的美国南北战争
 amused,0,,逗乐,56,觉得有趣、被逗乐的表情
-amy_rose_(cosplay),0,,艾咪·罗斯（角色扮演）,56,扮演刺猬索尼克艾咪·罗斯的角色扮演
+amy_rose_(cosplay),0,,艾咪·罗斯（角色扮演）,56,刺猬索尼克艾咪·罗斯的角色扮演
 animal_band_panties,0,,动物乐队内裤,56,印有动物乐队图案的内裤
 apprentice_chef_(twisted_wonderland),0,,见习厨师装（扭曲仙境）,56,《扭曲仙境》料理课的厨师制服，颜色对应各寮
 apron_pocket,0,,围裙口袋,56,围裙上的口袋
@@ -29728,7 +29728,7 @@ egg_earrings,0,,鸡蛋耳环,56,鸡蛋形状的耳环
 egg_tart,0,,蛋挞,56,以蛋液布丁为馅的蛋挞
 electric_shock_(nikke),0,,电击（妮姬）,56,妮姬中以电子设备研发为主的部队
 empire_state_building,0,,帝国大厦,56,纽约的摩天大楼帝国大厦
-evolved_virgin_killer_sweater,0,,进化版处男杀手毛衣,56,处男杀手毛衣的变体，短款配骨盆帘
+evolved_virgin_killer_sweater,0,进化版处男杀手毛衣,进化版童贞杀手毛衣,56,童贞杀手毛衣的变体，短款配骨盆帘
 eye_banner_(trend),0,league_of_legends_eye_focus_banner,眼部横幅（趋势）,56,按3:1比例画角色眼部特写作推特横幅的趋势
 fbi_badge,0,,FBI徽章,56,美国联邦调查局的警徽
 festoon_(necklace),0,,垂花项链,56,主链上垂挂宝石装饰的项链
@@ -29759,14 +29759,14 @@ inflatable_torpedo,0,,充气鱼雷,56,鱼雷造型的充气玩具
 itunes_card,0,,iTunes卡,56,苹果iTunes商店的充值礼品卡
 jet_squelcher_(splatoon),0,,喷射清洁枪（斯普拉遁）,56,《斯普拉遁》中的喷射清洁枪
 kasugano_sakura_(cosplay),0,,春日野樱（角色扮演）,56,春日野樱的角色扮演
-kiritsusei_juuji_academy_school_uniform,0,kiritsusei_juuji_academy_uniform,kiritsusei juuji学园校服,56,kiritsusei juuji学园的校服
+kiritsusei_juuji_academy_school_uniform,0,kiritsusei_juuji_academy_uniform,基立星十字学院校服,56,《闪乱神乐》中基立星十字学院的校服
 koala_ears,0,,考拉耳朵,56,考拉形状的兽耳
 kono_dio_da_(meme),0,kono_dio_da,kono dio da（梗）,56,JOJO中「是我DIO」的梗
 kotatsnail,0,,被炉蜗牛,56,头露在被炉外、像蜗牛一样拖着被炉移动
 ksvk_12.7,0,,KSVK 12.7狙击枪,56,俄罗斯KSVK 12.7毫米大口径狙击步枪
 kunchim2_cat_transformation_template_(meme),0,,kunchim2猫咪变身模板,56,画师kunchim2创作的猫化变身绘画模板
 kv-1,0,,KV-1坦克,56,苏联二战初期的KV-1重型坦克
-kyouwa_school_uniform,0,共和学园,Kyouwa女子学园校服,56,《公主连结》中Kyouwa女子高中的校服
+kyouwa_school_uniform,0,共和学园,共和学院校服,56,《公主连结》中共和学院的校服
 lattice_mast,0,,桁架桅杆,56,由网格状钢架组成的桅杆
 leaning_on_ball,0,,靠在球上,56,靠在球类或球形物体上
 leggings_under_skirt,0,,裙下打底裤,56,在裙子内穿着的紧身裤
@@ -29775,7 +29775,7 @@ mafia_(holostars),0,,黑手党（Holostars）,56,Holostars 的两人组合，两
 mago_berry,0,,芒芒果（宝可梦）,56,宝可梦系列中的芒芒果树果，可少量回复体力
 mahou_shoujo_kikou_~prisma_codes~,0,,魔法少女纪行 ～Prisma Codes～,56,Fate/Grand Order与《魔法少女伊莉雅》联动的活动
 majima_everywhere,0,,真岛无处不在（如龙极）,56,《如龙 极》中真岛吾朗随处埋伏桐生的梗
-march_7th_(honkai:_star_rail)_(cosplay),0,,三月七（崩坏：星穹铁道）（角色扮演）,56,扮演《崩坏：星穹铁道》三月七的角色扮演
+march_7th_(honkai:_star_rail)_(cosplay),0,,三月七（崩坏：星穹铁道）（角色扮演）,56,《崩坏：星穹铁道》三月七的角色扮演
 matt_groening_(style),0,,马特·格罗宁（风格）,56,模仿马特·格罗宁画风的绘画，以大圆眼和黄色皮肤为特征
 mexican_flag_print,0,,墨西哥国旗印花,56,带有类似墨西哥国旗图案印花的衣物或物品
 microphone_between_breasts,0,,乳间麦克风,56,被夹在双乳之间的麦克风
@@ -29830,7 +29830,7 @@ tail_stand,0,,以尾巴站立,56,用尾巴支撑身体代替双腿站立
 takizakura_school_uniform,0,,泷樱学园校服,56,《Love Live!学园偶像音乐剧》泷樱女子学园的校服
 tenor_saxophone,0,,次中音萨克斯管,56,音域低于中音萨克斯的降B调萨克斯管
 trolley_problem,0,,电车难题,56,关于电车轨道抉择的伦理学思想实验
-tsubakisakuhana_school_uniform,0,,椿咲花学园校服,56,Love Live!校园偶像音乐剧中椿咲花女高制服
+tsubakisakuhana_school_uniform,0,,椿咲花学园校服,56,《Love Live! 学园偶像音乐剧》中椿咲花女子高中的制服
 umbrella_sword,0,,伞剑,56,伞中暗藏剑刃的隐蔽武器
 us_navy_(emblem),0,,美国海军（徽章）,56,美国海军的徽章标志
 velcro,0,,魔术贴,56,由钩面与毛面粘合的魔术贴
@@ -29925,7 +29925,7 @@ iron_sting_(genshin_impact),0,,铁蜂刺（原神）,55,原神中的单手剑铁
 island_turtle,0,,岛龟,55,背部或身体承载微型世界的巨大龟类，也包括常被误认为岛屿的阿斯皮多凯隆
 izumi_sagiri_(cosplay),0,,和泉纱雾（角色扮演）,55,和泉纱雾的角色扮演
 jagged_sclera,0,,锯齿状眼白,55,眼白边缘呈锯齿状
-jalapeno_pepper,0,jalapeno_(chili),墨西哥辣椒,55,墨西哥料理常用的辣椒哈拉皮纽
+jalapeno_pepper,0,jalapeno_(chili),墨西哥辣椒,55,墨西哥料理中常用的中度辛辣青辣椒
 joya_no_kane,0,,除夜钟声,55,除夕夜寺院敲响一百零八下的除夜钟
 junko_(touhou)_(cosplay),0,,纯狐（东方Project）（角色扮演）,55,纯狐（东方Project）的角色扮演
 kamado_tanjirou_(cosplay),0,,灶门炭治郎（角色扮演）,55,灶门炭治郎的角色扮演
@@ -29979,7 +29979,7 @@ rubber_duck_hair_ornament,0,,橡皮鸭发饰,55,小鸭形状的发饰或发夹
 sailor_uranus_(cosplay),0,,水手天王星（角色扮演）,55,扮演美少女战士中的水手天王星
 schedule,0,时间割,日程,55,列出各项活动日期或时间的表格
 scorpion_pose,0,,蝎子式,55,瑜伽中在手倒立或前臂支撑下弓背屈腿的蝎子式姿势
-scout_(tf2)_(cosplay),0,,侦察兵（军团要塞2）（角色扮演）,55,扮演《军团要塞2》中侦察兵的cosplay
+scout_(tf2)_(cosplay),0,,侦察兵（军团要塞2）（角色扮演）,55,《军团要塞2》中侦察兵的角色扮演
 serrated_knife,0,,锯齿刀,55,刀身为锯齿状的刀子
 setsubun_shuen_emaki,0,節分酒宴絵巻_鬼楽百重塔|節分酒宴絵巻鬼楽百重塔,节分酒宴绘卷（FGO）,55,《Fate/Grand Order》中的节分限时活动
 shashka,0,,恰西克马刀,55,无护手的单刃哥萨克马刀
@@ -30032,7 +30032,7 @@ zuo_wang_dao,0,,坐忘道,55,《道诡异仙》中以麻将牌为代号的独特
 9/11,0,,9·11事件,54,2001年9月11日美国恐怖袭击事件
 advent_card,0,,降临卡（假面骑士龙骑）,54,假面骑士龙骑中由降临卡盒取出的卡片
 ah-1_cobra,0,ah-1,AH-1眼镜蛇,54,美国AH-1眼镜蛇攻击直升机
-akali_(league)_(cosplay),0,,阿卡丽（英雄联盟）（角色扮演）,54,扮演英雄联盟阿卡丽的角色扮演
+akali_(league)_(cosplay),0,,阿卡丽（英雄联盟）（角色扮演）,54,英雄联盟阿卡丽的角色扮演
 allagan_tomestone,0,,亚拉戈神典石,54,最终幻想XIV中的亚拉戈神典石
 alternate_tail_color,0,,尾巴颜色变化,54,尾巴颜色与平时不同
 amemiya_taiyou_(mixi_max_zhuge_kongming),0,,雨宫太阳（化身融合·诸葛孔明）,54,雨宫太阳与诸葛孔明进行化身融合的形态
@@ -30073,7 +30073,7 @@ double_shaka_sign,0,,双手夏卡手势,54,双手同时比出夏卡手势
 dvd_player,0,,DVD播放机,54,播放DVD光盘的设备
 dytica_(nijisanji),0,dytica,Dytica（彩虹社）,54,彩虹社 VTuber 组合；四名成员被刻意分为一组时使用
 eden-gumi,0,eden_(nijisanji)|eden_gumi,伊甸组,54,彩虹社 VTuber 组合；图或说明提及名称、原五人同组或剩余四人同组时使用
-edward_elric_(cosplay),0,,爱德华·艾尔利克（角色扮演）,54,扮演钢之炼金术师中爱德华的cosplay
+edward_elric_(cosplay),0,,爱德华·艾尔利克（角色扮演）,54,《钢之炼金术师》中爱德华的角色扮演
 elf_hat,0,,精灵帽,54,圣诞精灵戴的尖顶帽
 etwahl,0,,叆华,54,《英雄联盟》索娜所持的神秘弦乐器
 eyes_over_blush,0,,腮红盖过眼睛,54,腮红位置偏高、覆盖到眼睛上的画法
@@ -30101,7 +30101,7 @@ holding_ghost,0,,手持幽灵,54,手里托着或抱着幽灵
 holding_sheep,0,,抱着羊,54,手里抱着绵羊或小羊
 holding_tank_shell,0,,手持炮弹,54,手中抱着坦克炮弹
 humidifier,0,,加湿器,54,增加室内空气湿度的加湿器
-i-401_(kancolle)_(cosplay),0,,伊401（舰队Collection）（角色扮演）,54,扮演《舰队Collection》伊401的角色扮演
+i-401_(kancolle)_(cosplay),0,,伊401（舰队Collection）（角色扮演）,54,《舰队Collection》伊401的角色扮演
 imijikarishi_valentine,0,,非比寻常的情人节（FGO）,54,《Fate/Grand Order》2020年情人节活动《紫式部与5位辣妹军团》
 imminent_threesome,0,,即将三人行,54,即将开始三人性行为
 indonesian_elementary_school_uniform,0,,印尼小学校服,54,印度尼西亚小学生的校服
@@ -30168,7 +30168,7 @@ skeletal_body,0,,骨骼身体,54,躯体为骨骼而头部正常的角色，至�
 smashing_guitar,0,,砸吉他,54,把吉他摔砸破坏的行为
 smoked_cheese,0,,烟熏奶酪,54,经烟熏处理的奶酪
 sonic_boom_(speed),0,,音爆,54,物体超音速飞行产生的音爆激波
-sonoda_umi_(cosplay),0,,园田海未（角色扮演）,54,《LoveLive!》园田海未的角色扮演
+sonoda_umi_(cosplay),0,,园田海未（角色扮演）,54,《Love Live!》园田海未的角色扮演
 spinning_cat_(meme),0,,旋转猫（梗）,54,围绕麦克斯韦猫的旋转或静止模因图
 star_bra,0,,星形胸罩,54,带星形装饰的胸罩
 star_color_pendant,0,,星彩吊坠,54,星光闪亮光之美少女的变身道具星彩吊坠
@@ -30288,12 +30288,12 @@ licking_own_arm,0,,舔自己手臂,53,用舌头舔自己手臂的动作
 licking_own_foot,0,,舔自己的脚,53,用舌头舔自己脚的动作
 liebe_girls_academy_school_uniform,0,,Liebe女子学园校服,53,《我的百合乃工作是也！》中咖啡店员工穿着、依据虚构学校校服设计的制服
 longship,0,drakkar,长舰,53,维京人使用的狭长帆船，又称德拉克船
-majima_goro_(cosplay),0,,真岛吾朗（角色扮演）,53,扮演《如龙》系列真岛吾朗的角色扮演
+majima_goro_(cosplay),0,,真岛吾朗（角色扮演）,53,《如龙》系列真岛吾朗的角色扮演
 maru_ni_juumonji_(crest),0,,丸中十字纹,53,圆形中央带十字的丸中十字家纹
-mash_kyrielight_(enma-tei_uniform)_(cosplay),0,,玛修·基列莱特（阎魔亭制服）（角色扮演）,53,扮演《FGO》玛修阎魔亭制服造型的角色扮演
+mash_kyrielight_(enma-tei_uniform)_(cosplay),0,,玛修·基列莱特（阎魔亭制服）（角色扮演）,53,《FGO》玛修阎魔亭制服造型的角色扮演
 mastercard,0,,万事达卡,53,美国支付卡公司，标志为红黄两个交叠圆圈
 maya_kai_ni_(kancolle)_(cosplay),0,,摩耶改二（舰队Collection）（角色扮演）,53,《舰队Collection》中摩耶改二的角色扮演
-mclaren_p1,0,,迈凯轮P1,53,英国迈凯轮生产的混合动力超级跑车
+mclaren_p1,0,迈凯轮P1,迈凯伦P1,53,英国迈凯轮生产的混合动力超级跑车
 mcm_(brand),0,mcm,MCM（品牌）,53,德国奢侈时尚品牌，以印满标志的铆钉背包闻名
 metal_jaw,0,,金属下颚,53,由金属构成的机械下颚
 minmatar_logo_(eve_online),0,,米玛塔尔标志（EVE Online）,53,《EVE Online》米玛塔尔共和国的标志
@@ -30306,7 +30306,7 @@ mussel,0,,贻贝,53,贻贝等双壳类海产
 neck_snap,0,,扭断脖子,53,扭断脖子的动作
 newt,0,,水螈,53,蝾螈类中水生的有尾两栖动物
 nidaime_wa_alter-chan,0,,二代目是Alter酱,53,《Fate/Grand Order》2016年圣诞活动「二代目是Alter酱」相关
-night_awls_(identity)_(project_moon),0,,Night Awls（人格）（边狱公司）,53,《边狱公司》中罪人加入 Night Awls 的镜世界人格；原型帮派登场于《废墟图书馆》
+night_awls_(identity)_(project_moon),0,,夜锥组（人格）（边狱公司）,53,《边狱公司》中罪人加入夜锥组（Night Awls）的镜世界人格；原型帮派登场于《废墟图书馆》
 nightborne_(warcraft),0,,夜之子（魔兽世界）,53,《魔兽世界》中的精灵种族夜之子
 no_stopping_sign,0,驻停车禁止,禁止停靠标志,53,表示该路段禁止车辆停靠的交通标志
 no_veil,0,,无头纱,53,角色没有佩戴头纱或面纱
@@ -30351,7 +30351,7 @@ study_distraction,0,,学习分心,53,本应辅导或一起学习却反而让人�
 subachocolunatan_(hololive),0,,Subachocolunatan（hololive）,53,hololive 组合；所有成员及／或各自吉祥物同组时使用
 sunsettia_(genshin_impact),0,,日落果（原神）,53,《原神》中提瓦特各地树上成组生长的橙色果实
 sweating_speech_bubble,0,,对话气泡里的汗珠,53,对话框里画着汗珠的漫画表现
-switch_(ensemble_stars!),0,switch,Switch（偶像梦幻祭）,53,偶像梦幻祭中逆先夏目率领的三人偶像组合
+switch_(ensemble_stars!),0,,Switch（偶像梦幻祭）,53,偶像梦幻祭中逆先夏目率领的三人偶像组合
 t-90,0,,T-90坦克,53,基于T-72改良的俄罗斯现役主战坦克
 tail_rape,0,,尾巴强奸,53,用尾巴对他人实施性侵犯
 tandem_bicycle,0,,串联自行车,53,可供两人以上前后骑乘的自行车
@@ -30365,7 +30365,7 @@ tone_(kancolle)_(cosplay),0,,利根（舰队Collection）（角色扮演）,53,�
 tooth_hair_ornament,0,,牙齿发饰,53,牙齿形状的发饰或发夹
 toothache,0,,牙疼,53,角色牙疼、捂着腮帮的样子
 toy_tank,0,,玩具坦克,53,坦克造型的玩具
-transparent_ribbon,0,,透明丝带,53,透明材质的丝带
+transparent_ribbon,0,透明丝带,透明缎带,53,透明材质的缎带
 triangle_bra,0,,三角杯文胸,53,三角杯形状的文胸
 tsurikichi_obasan,0,,钓鱼阿姨,53,源自钓鱼杂志封面的二叶频道迷因角色
 twin_blades_of_levianta,0,,列维安塔双剑,53,列维安塔王国的仪式双剑，后被改铸成剪刀
@@ -30390,7 +30390,7 @@ badger_boy,0,,獾男孩,52,带獾特征的男孩
 baking_my_long_distance_bf_into_a_cookie_because_i_miss_him_(meme),0,,把异地男友烤进饼干里（梗）,52,把思念的异地男友烤进饼干里的梗
 barrel_shroud,0,,枪管护筒,52,包在枪管外侧、带散热孔的护筒
 belly_press,0,,肚子贴压,52,把肚子压在某物或某人身上
-big_boss_(cosplay),0,,Big Boss（合金装备）（角色扮演）,52,扮演《合金装备》Big Boss的角色扮演
+big_boss_(cosplay),0,,Big Boss（合金装备）（角色扮演）,52,《合金装备》Big Boss的角色扮演
 black_bear,0,,黑色的熊,52,毛色为黑色的熊
 black_swan_(bird),0,,黑天鹅,52,羽毛为黑色的黑天鹅
 black_tulip,0,,黑色郁金香,52,花朵为黑色的郁金香
@@ -30465,12 +30465,12 @@ holding_weapon_with_feet,0,,用脚持武器,52,用脚趾夹住或持着武器
 holding_with_tentacle,0,,触手卷持,52,用触手卷着东西
 human_sacrifice,0,,人祭,52,把人作为祭品献给神明的行为
 icelandic_flag,0,,冰岛国旗,52,冰岛国旗，蓝底白边红十字
-ideon_gauge,0,,艾德仪,52,《传说巨神伊迪安》中测量伊迪力量的圆形仪表
+ideon_gauge,0,,伊迪安计量表,52,《传说巨神伊迪安》中测量伊迪力量的圆形仪表
 inhaler,0,,吸入器,52,向肺部和气管给药、常用于哮喘的吸入器
 irisviel_von_einzbern_(halloween_princess)_(cosplay),0,,爱丽丝菲尔·冯·爱因兹贝伦（万圣节公主）（角色扮演）,52,爱丽丝菲尔万圣节公主装的角色扮演
 italian_army,0,,意大利陆军,52,意大利陆军及其标志、装备、制服
 jamaican_flag,0,,牙买加国旗,52,牙买加的黑绿黄三色对角交叉国旗
-jeanne_d'arc_alter_(swimsuit_berserker)_(fate)_(cosplay),0,,贞德〔Alter〕（泳装狂阶）（角色扮演）,52,扮演《FGO》贞德〔Alter〕泳装狂阶的角色扮演
+jeanne_d'arc_alter_(swimsuit_berserker)_(fate)_(cosplay),0,,贞德〔Alter〕（泳装狂阶）（角色扮演）,52,《FGO》贞德〔Alter〕泳装狂阶的角色扮演
 jizaikagi,0,,自在钩,52,围炉里上方悬挂锅具的自在钩
 kagerou_(kancolle)_(cosplay),0,,阳炎（舰队Collection）（角色扮演）,52,阳炎（舰队Collection）的角色扮演
 karaoke_hasu_no_sora,0,,莲之空卡拉OK（Love Live!）,52,《莲之空女学院》成员翻唱互唱歌曲的企划
@@ -30486,7 +30486,7 @@ lightning_crotch_(meme),0,lightning_crotch,闪电裆（梗）,52,源自体育漫
 live_for_venus_(idolmaster),0,,Live for Venus（偶像大师）,52,《偶像大师Live for You!》中的演唱会服装
 lonely_lonely_dance_(meme),0,,Lonely Lonely舞（梗）,52,2025年AI生成视频中北部玄驹摇晃双臂的舞蹈梗
 magic_circle_floating_ahead_hand,0,,手中悬浮的魔法阵,52,魔法阵悬浮在角色张开的手前
-maginot_school_uniform,0,,马奇诺学园校服,52,马奇诺学园的校服
+maginot_school_uniform,0,,马奇诺学园校服,52,《少女与战车》中马奇诺女子学院的校服
 maliketh's_black_blade,0,,玛利喀斯的黑剑,52,《艾尔登法环》中玛利喀斯使用的黑色大剑
 maltese,0,,马耳他犬,52,全身白色长毛的小型玩赏犬，即马耳他犬
 math_lady_(meme),0,confused_lady|math_lady,数学女士（梗）,52,源自剧集《Senhora do Destino》中思考数学而困惑的梗图
@@ -30498,8 +30498,8 @@ miwa_squad's_uniform,0,,三轮小队制服（境界触发者）,52,《境界触�
 molar_office_(identity)_(project_moon),0,,磨牙事务所（人格）（边狱公司）,52,《边狱公司》罪人在磨牙事务所的镜世界人格
 mononobe_no_futo_(cosplay),0,,物部布都（角色扮演）,52,《东方Project》物部布都的角色扮演
 multiple_armlets,0,,多个臂环,52,同一条手臂上佩戴多个臂环
-murasame_(kancolle)_(cosplay),0,,村雨（舰队Collection）（角色扮演）,52,扮演舰队Collection中村雨的角色扮演
-mushoku_toumeisai,0,mushoku_tomei_sai|无色透名|无色透名祭|无色透名祭2|无色透名祭3|无色透名美术馆,无色透名祭,52,Vocaloid创作者匿名发布无MV无插画新曲的活动
+murasame_(kancolle)_(cosplay),0,,村雨（舰队Collection）（角色扮演）,52,舰队Collection中村雨的角色扮演
+mushoku_toumeisai,0,mushoku_tomei_sai|无色透名|无色透名祭|无色透名祭2|无色透名祭3|无色透名美术馆,无色透名祭,52,VOCALOID创作者匿名发布无MV无插画新曲的活动
 n1k,0,,强风水上战斗机,52,二战末期日本海军的强风水上战斗机及紫电陆基改型
 nagano_(grayparka)_(style),0,,nagano画风（grayparka）,52,模仿《吉伊卡哇》作者nagano的画风
 nai_ga_(style),0,,nai ga（画风）,52,模仿《废墟图书馆》CG与边狱公司人格画师nai ga风格的作品
@@ -30568,7 +30568,7 @@ torn_tube_top,0,,撕裂的抹胸,52,布料被撕破的抹胸
 towel_lift,0,,掀起毛巾,52,角色掀起毛巾的动作
 training_wheels,0,,自行车辅助轮,52,装在自行车后轴两侧防止儿童摔倒的辅助轮
 ueda_hajime_(style),0,UEDA HAJIME,上田肇（画风）,52,模仿上田肇画风的插图
-usuzan_school_uniform,0,,有珠山高中校服,52,有珠山高中的校服
+usuzan_school_uniform,0,,有珠山高中校服,52,《天才麻将少女》中有珠山高中的校服
 valkyrie_skirt,0,,女武神裙,52,女武神风格的裙装
 venus_chain_(sailor_moon),0,,金星链（水手月亮）,52,水手金星系在腰间的锁链
 white_tree,0,,白树,52,枝干或花叶整体呈白色的树木
@@ -30580,7 +30580,7 @@ yuffie_kisaragi_(cosplay),0,,尤菲·如月（角色扮演）,52,《最终幻想
 yui_(princess_connect!)_(cosplay),0,,优衣（公主连结）（角色扮演）,52,《公主连结》优衣的角色扮演
 zekkyou!?_ookami_no_mori_e_youkoso!_(project_sekai),0,,zekkyou!? ookami no mori e youkoso!（世界计划）,52,《世界计划》第75期活动「绝叫!?欢迎来到狼之森!」
 :v,0,,:v,51,嘴形似侧向V的表情
-agnes_digital_(umamusume)_(cosplay),0,,爱丽数码（赛马娘）（角色扮演）,51,扮演赛马娘爱丽数码的角色扮演
+agnes_digital_(umamusume)_(cosplay),0,,爱丽数码（赛马娘）（角色扮演）,51,赛马娘爱丽数码的角色扮演
 ak_5,0,ak-5,AK-5步枪,51,瑞典授权生产的Ak 5突击步枪
 amusphere,0,,AmuSphere（刀剑神域）,51,刀剑神域中的完全潜行头戴设备AmuSphere
 animal_band,0,,动物乐队,51,动物组成的乐队
@@ -30673,9 +30673,9 @@ holding_shaved_ice,0,,手持刨冰,51,手里拿着刨冰，多为一次性杯装
 holding_table,0,,手持桌子,51,双手举着整张桌子
 how_to_draw_manga_redraw_challenge_(meme),0,howtodrawmangaredraw,如何绘制漫画Redraw挑战（梗）,51,画师们重绘《How to Draw Manga》封面的挑战梗
 hull_shoes,0,,船体鞋,51,船体造型的鞋子
-ikari_gendou_(cosplay),0,,碇源堂（角色扮演）,51,扮演《新世纪福音战士》碇源堂的角色扮演
+ikari_gendou_(cosplay),0,,碇源堂（角色扮演）,51,《新世纪福音战士》碇源堂的角色扮演
 imageboard,0,,图像板,51,以图片为主的讨论版，如4chan
-imaizumi_kagerou_(cosplay),0,,今泉影狼（角色扮演）,51,扮演《东方Project》今泉影狼的角色扮演
+imaizumi_kagerou_(cosplay),0,,今泉影狼（角色扮演）,51,《东方Project》今泉影狼的角色扮演
 imminent_pegging,0,,即将进行穿戴式肛交,51,即将进行用器具插入男性的行为
 implied_injury,0,,暗示受伤,51,画面暗示角色受了伤
 improvised_instrument,0,即兴演奏,即兴乐器,51,把非乐器物品当作乐器演奏或假装演奏
@@ -30685,7 +30685,7 @@ jackhammer,0,drucklufthammer|削岩机,风镐,51,带凿子的气动或电动破�
 jerky,0,,肉干等干制零食,51,便于携带的肉干或果干零食
 killer_queen's_pose,0,killer_queen's_pose_(jojo),杀手皇后的姿势,51,《JOJO的奇妙冒险》杀手皇后的标志性姿势
 king_of_pearl_360_(idolmaster),0,,king of pearl 360（偶像大师）,51,《偶像大师》中的官方替换服装
-korg,0,,科格,51,日本电子乐器制造商Korg
+korg,0,科格,KORG,51,日本电子乐器制造商Korg
 kujo_jolyne_(cosplay),0,,空条徐伦（角色扮演）,51,《JOJO的奇妙冒险》空条徐伦的角色扮演
 kure_(city),0,,吴市（广岛）,51,日本广岛县的吴市
 la_sangre_de_sancho_(e.g.o),0,,桑丘之血（E.G.O）,51,《边狱公司》堂吉诃德的专属E.G.O
@@ -30741,7 +30741,7 @@ resistance_japan,0,,抵抗日本队（闪电十一人）,51,《闪电十一人GO
 revolcane,0,,Revolcane剑（假面骑士BLACK RX）,51,《假面骑士BLACK RX》使用的能量剑
 ribbon_print,0,,缎带印花,51,衣物上印有缎带图案
 roland_(company),0,,罗兰（公司）,51,日本电子乐器与音乐器材制造商罗兰
-sakigei_municipal_academy_school_uniform,0,,Sakigei市立学园校服,51,Sakigei市立学园的校服
+sakigei_municipal_academy_school_uniform,0,,市立咲芸学园校服,51,《闪乱神乐》中市立咲芸学园的校服
 school_connection,0,,学校联系,51,与学校相关联的内容
 scratched_paint,0,,漆面划痕,51,涂漆表面被刮出、露出底色的划痕
 sengoku_nadeko_(cosplay),0,,千石抚子（角色扮演）,51,《化物语》千石抚子的角色扮演
@@ -30780,7 +30780,7 @@ terra_branford_(cosplay),0,,蒂娜·布兰福德（角色扮演）,51,《最终�
 thick_testicle_hair,0,,浓密睾丸毛,51,阴囊上浓密的体毛
 thigh_bands,0,,大腿环带,51,环绕大腿佩戴的装饰性环带，多为布或皮革
 throwing_hat,0,,扔帽子,51,扔帽子或头饰的画面
-till_(alien_stage)_(cosplay),0,,蒂尔（Alien Stage）（角色扮演）,51,《Alien Stage》中蒂尔的角色扮演
+till_(alien_stage)_(cosplay),0,,蒂尔（异形舞台）（角色扮演）,51,《异形舞台》中蒂尔的角色扮演
 tire_swing,0,,轮胎秋千,51,用绳子把废旧轮胎吊在树上做成的秋千
 toyota_prius,0,,丰田普锐斯,51,丰田自1997年起生产的普锐斯混合动力车
 transverse_plane_cutting,0,,横断切开,51,角色被横向切成上下两半
@@ -30789,7 +30789,7 @@ umbrella_on_arm,0,,手臂挂伞,51,伞柄勾挂在手臂上的持伞方式
 usami_sumireko_(cosplay),0,,宇佐见堇子（角色扮演）,51,东方Project宇佐见堇子的角色扮演
 valz,0,,valz,51,彩虹社组合；图或说明提及 VALZ，和／或三名成员被刻意分为一组时使用
 very_long_robe,0,,超长长袍,51,下摆很长的长袍
-vocaloid_editor,0,,Vocaloid编辑器,51,Vocaloid软件的编辑界面
+vocaloid_editor,0,,VOCALOID编辑器,51,VOCALOID软件的编辑界面
 volumetric_flask,0,,容量瓶,51,长颈平底、用于定容的玻璃量瓶
 vorpal_bunny,0,,杀人兔,51,《Alice Gear Aegis》中的兔女郎服装
 waist_jewel,0,,腰饰宝石,51,位于腰部的宝石，多见于腰带正面
@@ -30818,7 +30818,7 @@ behemoth,0,,贝希摩斯,50,《圣经》中描述的巨兽贝希摩斯
 bend,0,,屈身,50,含义模糊的姿势标签，指身体弯曲
 birthday_card,0,,生日贺卡,50,祝贺生日的贺卡
 bobblehead,0,,摇头娃娃,50,头部用弹簧连接会晃动的玩偶
-broom_ribbon,0,,扫帚丝带,50,扫帚上系着缎带
+broom_ribbon,0,扫帚丝带,扫帚缎带,50,扫帚上系着缎带
 brotherhood_of_steel,0,,钢铁兄弟会,50,辐射系列中的钢铁兄弟会
 bug_hunting,0,,捉虫,50,捕捉昆虫的活动
 california,0,,加利福尼亚州,50,美国太平洋沿岸的加利福尼亚州
@@ -30836,9 +30836,9 @@ da_qian_lu,0,,大千录,50,《道诡异仙》中形似竹简的武器
 detachable_thumb,0,,可拆卸拇指,50,让拇指看似与手分离的魔术
 digital_rain,0,,数字雨,50,黑客帝国中不断下落的绿色字符雨
 divine_spirit_mausoleum,0,yumedono_daishibyou|梦殿大祀庙,神灵庙,50,《东方神灵庙》第 4 至 6 关的地点，许多灵体栖息于此，丰聪耳神子亦埋葬于此
-dizzy_(guilty_gear)_(cosplay),0,,蒂姬（罪恶装备）（角色扮演）,50,扮演罪恶装备中蒂姬的cosplay
+dizzy_(guilty_gear)_(cosplay),0,,蒂姬（罪恶装备）（角色扮演）,50,《罪恶装备》中蒂姬的角色扮演
 donbei_tempura_soba,0,,日清Donbei天妇罗荞麦面,50,日清Donbei的天妇罗荞麦面
-doraemon_(character)_(cosplay),0,,哆啦A梦（角色扮演）,50,扮演哆啦A梦的cosplay
+doraemon_(character)_(cosplay),0,,哆啦A梦（角色扮演）,50,哆啦A梦的角色扮演
 doukyuusei_2_school_uniform,0,,同级生2校服,50,同级生2中出现的校服
 drooling_blood,0,,流血口水,50,血从嘴角流出或滴落
 eula_(genshin_impact)_(cosplay),0,,优菈（原神）（角色扮演）,50,《原神》优菈的角色扮演
@@ -30864,7 +30864,7 @@ holding_headdress,0,,手持头饰,50,手里拿着华丽的头饰
 hugging_ass,0,,抱臀,50,用手抱住对方臀部或屁股的动作
 husbant_(meme),0,ouhhh..._husbant..._now_we_are_homeress...,husbant（梗）,50,源自把husband错拼成husbant的网络梗
 ice_hockey,0,,冰球,50,穿冰刀在冰面上用球杆打冰球的运动
-ikazuchi_(kancolle)_(cosplay),0,,雷（舰队Collection）（角色扮演）,50,扮演《舰队Collection》雷的角色扮演
+ikazuchi_(kancolle)_(cosplay),0,,雷（舰队Collection）（角色扮演）,50,《舰队Collection》雷的角色扮演
 inkan,0,,印章,50,代替签名盖在文件上的红色印章
 inteyvat_flower_(genshin_impact),0,,因提瓦特花（原神）,50,原神中坎瑞亚的国花因提瓦特花
 jessica_rabbit_(cosplay),0,,杰西卡兔（角色扮演）,50,杰西卡兔的角色扮演
@@ -30875,7 +30875,7 @@ las_vegas,0,,拉斯维加斯,50,以赌场闻名的美国内华达州城市
 lats,0,,背阔肌,50,背部两侧的背阔肌
 leaf_flute,0,,叶笛,50,用叶片吹奏发声的乐器
 licking_pectoral,0,,舔胸肌,50,用舌头舔对方胸肌的动作
-maruzensky_(umamusume)_(cosplay),0,,丸善斯基（赛马娘）（角色扮演）,50,扮演《赛马娘》丸善斯基的角色扮演
+maruzensky_(umamusume)_(cosplay),0,,丸善斯基（赛马娘）（角色扮演）,50,《赛马娘》丸善斯基的角色扮演
 mehve,0,,梅芙滑翔翼（风之谷）,50,《风之谷》中的单人飞翼式滑翔翼，带单发动机及滑橇起落装置
 monofin,0,,单蹼,50,将双脚套在一起、形似鲸尾的单片泳蹼
 morgan_le_fay_(fate)_(cosplay),0,,摩根（Fate）（角色扮演）,50,《Fate》系列摩根的角色扮演
@@ -30919,7 +30919,7 @@ super_saiyan_blue_evolved,0,,超蓝进化（龙珠超）,50,《龙珠超》力�
 switzerland,0,,瑞士,50,位于欧洲中部、由26个州组成的联邦制内陆国
 t-65_x-wing,0,,T-65 X翼,50,星球大战中反抗军使用的X形四翼太空战斗机
 the_gate_(fma),0,,门（FMA）,50,《钢之炼金术师》中真理之域里的真理之门
-thor_(marvel)_(cosplay),0,,雷神索尔（漫威）（角色扮演）,50,扮演漫威雷神索尔的角色扮演
+thor_(marvel)_(cosplay),0,,雷神索尔（漫威）（角色扮演）,50,漫威雷神索尔的角色扮演
 through_page,0,coming_out_of_page,穿过纸页,50,从纸张或书页中穿出
 tied_breast,0,,捆绑胸部,50,用绳或丝带缠绕勒住乳房
 tokyo_yushun,0,,东京优骏,50,日本赛马一级赛东京优骏（日本德比）
@@ -30955,7 +30955,7 @@ single_sleeve_past_wrist,0,,单只袖子盖过手腕,0,只有一只袖子长到�
 unworn_legwear,0,,未穿着的袜类,0,已废弃标签，改用unworn_socks / unworn_thighhighs / unworn_pantyhose
 holding_rod,0,,手持长杆,0,手里拿着细长的杆状物（如魔杖、天线）
 finger_gun_to_head,0,,手指枪对准头部,0,已废弃的模糊标签，Danbooru建议改用finger_gun_to_own_head或finger_gun_to_another's_head
-small_pupils,0,,小瞳孔,0,含义模糊的标签，相关标签有 constricted_pupils / slit_pupils
+small_pupils,0,,小瞳孔,0,已废弃的模糊标签，相关具体标签有 constricted_pupils / slit_pupils
 black_wetsuit,0,,黑色潜水服,0,黑色的连体潜水服
 wrapped_up,0,,被包裹,0,已废弃的模糊标签，按语境改用 gift_wrapping / bandages / bondage 等具体标签
 tied_sleeves,0,,束起的袖子,0,已废弃的模糊标签，Danbooru建议改用sleeves_tied_together或sleeve_bow等
